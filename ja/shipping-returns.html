@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="/assets/cv-frame.css?v=121c68b12605">
 <link rel="stylesheet" href="/assets/fonts/cv3-fonts.css?v=aaa19e971a4e">
 <link rel="stylesheet" href="/assets/cv3-base.css?v=60294dcaca21">
-<style data-cv3="max">:root{--max:1440px}</style>
+<style data-cv3="max">:root{--max:1680px;--cv3-gmax:1680px}</style>
 <link rel="canonical" href="https://codedvinyls.com/ja/shipping-returns.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CODEDVINYLS">
@@ -102,6 +102,7 @@ footer{background:var(--ink);color:var(--paper)}
 <link rel="stylesheet" href="/assets/cv-type.css?v=9770cfffc9db">
 <link rel="stylesheet" href="/assets/cv-body.css?v=91537a25a6aa">
 <link rel="stylesheet" href="/assets/cv3-skin.css?v=97bfc58078f5">
+<link rel="stylesheet" href="/assets/cv3-gallery.css?v=50cbba7ba076">
 <link rel="alternate" hreflang="ko" href="https://codedvinyls.com/shipping-returns.html">
 <link rel="alternate" hreflang="en" href="https://codedvinyls.com/en/shipping-returns.html">
 <link rel="alternate" hreflang="ja" href="https://codedvinyls.com/ja/shipping-returns.html">
@@ -111,13 +112,14 @@ footer{background:var(--ink);color:var(--paper)}
 <link rel="stylesheet" href="/assets/i18n_frame.css?v=ccbc67e342cb">
 <link rel="preload" href="/assets/fonts/cv-sans-ja-400.woff2" as="font" type="font/woff2" crossorigin>
 </head>
-<body class="cvf-on cvb-on cvb-legal cv3-skin">
+<body class="cvf-on cvb-on cvb-legal cv3-skin cv3-gal">
 <div class="page" id="top">
 
   <div class="cv3-strip"><div class="cv3-strip-in"><p class="cv3-strip-notice" data-cv-projection="cv3-notice"><a href="/notice/"><span class="cv3-k">お知らせ</span><span></span><span aria-hidden="true">→</span></a></p><p class="cv3-strip-hours">Hoehyeon店 · 月・火・木・金・土 13:00–19:30 · 水・日 定休日</p></div></div>
   <header class="cv3-hd">
     <a class="cv3-mark" href="/ja/"><img src="/assets/cv_wordmark_ink.svg" alt="CODEDVINYLS" width="168" height="13"></a>
-    <nav class="cv3-nav" aria-label="メニュー"><a href="/album/">アルバム</a><span class="cv3-two"><a href="/archive/">アーカイブ</a><a href="/journal/">ジャーナル</a></span><a href="/ja/store.html#visit">Hoehyeon店</a></nav>
+    <nav class="cv3-nav" id="cv3-gnav" aria-label="メニュー"><a href="/album/">アルバム</a><span class="cv3-two"><a href="/archive/">アーカイブ</a><a href="/journal/">ジャーナル</a></span><a href="/ja/store.html#visit">Hoehyeon店</a></nav>
+    <a class="cv3-mn" href="#cv3-gnav" aria-controls="cv3-gnav" aria-expanded="false">メニュー</a>
     <form class="cv3-q" action="/album/" method="get" role="search"><label><span>検索</span><input type="search" name="q" placeholder="アーティスト · アルバム · レーベル" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label></form>
     <a class="cv3-q-go" href="/album/">検索</a>
   </header><div class="signal-row">
@@ -173,7 +175,7 @@ footer{background:var(--ink);color:var(--paper)}
 
   <footer class="cv3-ft">
     <div class="cv3-ft-cols">
-      <div class="cv3-ft-col cv3-ft-store"><a class="cv3-ft-mark" href="/ja/"><img src="/assets/cv_wordmark_paper.svg" alt="CODEDVINYLS" width="140" height="11"></a><span>CODEDVINYLS Hoehyeon</span><span>Ma-yeol 3, Hoehyeon Underground Shopping Center</span><a href="https://www.instagram.com/codedvinyls/" target="_blank" rel="noopener">Instagram @codedvinyls</a></div>
+      <div class="cv3-ft-col cv3-ft-store"><a class="cv3-ft-mark" href="/ja/"><img src="/assets/cv_wordmark_ink.svg" alt="CODEDVINYLS" width="140" height="11"></a><span>CODEDVINYLS Hoehyeon</span><span>Ma-yeol 3, Hoehyeon Underground Shopping Center</span><a href="https://www.instagram.com/codedvinyls/" target="_blank" rel="noopener">Instagram @codedvinyls</a></div>
       <div class="cv3-ft-col"><span class="cv3-ft-h">見る</span><a href="/album/">アルバム</a><a href="/arrivals/">入荷</a><a href="/archive/">アーカイブ</a><a href="/journal/">ジャーナル</a><a href="/ja/store.html#visit">Hoehyeon店</a></div>
       <div class="cv3-ft-col"><a class="cv3-ft-h" href="/ja/store.html">Hoehyeon店</a></div>
       <div class="cv3-ft-col"><span class="cv3-ft-h">ご案内</span><a href="/ja/guide/grading/">グレード基準</a><a href="/guide/archival-standard/">保存管理基準</a><a href="/guide/glossary/">用語集</a><a href="/ja/store.html#online">オンライン購入</a><a href="/ja/shipping-returns.html">配送・交換・返金</a><a href="/terms.html">利用規約</a><a href="/privacy.html">プライバシーポリシー</a><a href="/ja/about.html">事業者情報</a><a href="/notice/">お知らせ</a></div>
@@ -182,5 +184,6 @@ footer{background:var(--ink);color:var(--paper)}
   </footer>
 </div>
 
+<script src="/assets/cv3-gallery.js?v=3ed819dd2075" defer></script>
 </body>
 </html>

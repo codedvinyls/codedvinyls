@@ -1,0 +1,408 @@
+/* CODEDVINYLS 갤러리 판 1단 — 톤 덮개 · 머리 한 줄 (2026-11-27)
+   시안 = online/261121_SITE_REBUILD 디자인부 산출 design_gallery_p1_v1 「톤 고침안」 · design_gallery_p2_v1 「1판 대비 바뀐 것」의 「CSS 만」 줄.
+   값의 출처 = 시안 생성기 build_gallery_v1 의 CSS · build_gallery_v2 의 CSS2 · CSS_AL2 (새로 정한 값은 줄 끝에 「시안 없음」으로 적는다).
+   마크업 = _tools/site_gallery.py (스위치 site_frame.json "gallery": "g2" · 틀 v3 위에서만). 동작 = cv3-gallery.js(휴대폰 메뉴 접기 하나).
+   · 이 파일은 덮개다 — 기존 cv3-*.css 는 한 줄도 고치지 않는다. 모든 규칙이 body.cv3-gal 로 시작한다(스위치가 꺼지면 걸리는 것 0 ·
+     거는 차례와 무관하게 이긴다). 색 값은 새로 쓰지 않는다 — cv3-base.css 의 색 토큰을 읽기만 한다. 굵기 = 400 하나.
+   · 전환 · 애니메이션 · 그림자 · 둥근 모서리 0 · 외부 주소 0. */
+
+/* ── 토큰(색 아님) ── 옆 여백 64 · 칸 사이 32(1200 이상 · 그 아래 폭은 틀 v3 값 그대로 — 시안 없음) · 쪽 이름 56 / 34 · 간격 128 · 판 카드 값 17
+   옆 여백의 쪽 폭 한계 = --cv3-gmax(★3d 1680 · 수는 site_gallery.MAX_PX 한 곳 · 머리의 <style data-cv3="max"> 가 --max 와 같은 수로 낸다 · 시험이 맞댄다).
+   --max 를 바로 읽지 않는 까닭 = 글자 옷(cv3-skin.css)이
+   body 에서 --max:none 으로 덮어, body 에 다시 적는 이 토큰이 그 값을 읽으면 계산이 깨진다(옆 여백 0). */
+body.cv3-gal{--cv3-d1:56px;--cv3-s9:128px;--cv3-pr:17px;--cv3-nh:33px}
+@media (min-width:1200px){
+  body.cv3-gal{--cv3-m:max(64px,calc((100vw - var(--cv3-gmax)) / 2 + 64px));--cv3-g:32px}
+}
+@media (max-width:600px){body.cv3-gal{--cv3-d1:34px}}
+
+/* ── 굵기 ── 400 하나(굵기 500 = 0). 글자 옷(cv3-skin.css)의 !important 줄보다 앞서야 해서 클래스를 겹쳐 쓴다 */
+body.cv3-gal.cv3-gal.cv3-gal.cv3-gal.cv3-gal.cv3-gal,
+body.cv3-gal.cv3-gal.cv3-gal.cv3-gal.cv3-gal.cv3-gal *{font-weight:400 !important}
+
+/* ── 받침 면 0 ── 자켓이 종이 위에 바로(안 여백 0 · 보더 0) */
+body.cv3-gal .cv3-card .cv3-jk,
+body.cv3-gal .cv3-tjk,
+body.cv3-gal .cv3-rjk,
+body.cv3-gal .cv3-nf .cv3-rjk,
+body.cv3-gal .cv3-lab .cv3-js span{padding:0;background:none}
+body.cv3-gal .cv3-stage,
+body.cv3-gal .cv3-thumbs button,
+body.cv3-gal .cv3-yt,
+body.cv3-gal .cv3-hero-jk,
+body.cv3-gal .cv3-hero-two .cv3-hero-jk,
+body.cv3-gal .cv3-hero-lb,
+body.cv3-gal .cv3-jc .cv3-im,
+body.cv3-gal .cv3-jrow .cv3-im,
+body.cv3-gal .cv3-jcv .cv3-im,
+body.cv3-gal .cv3-snote video{background:none}
+
+/* ══ 머리 ══ 한 줄 72 · 선 0 · 메뉴 오른쪽 · 찾기 = 오른쪽 위 끝 (시안 .hd) */
+body.cv3-gal header.cv3-hd{display:flex;flex-wrap:nowrap;align-items:center;justify-content:flex-start;column-gap:var(--cv3-s6);row-gap:0;
+  height:72px;border-bottom:0}
+body.cv3-gal header.cv3-hd .cv3-mark,body.cv3-gal header.cv3-hd .cv3-q{flex:none}
+body.cv3-gal header.cv3-hd .cv3-nav{align-items:center;justify-content:flex-start;gap:var(--cv3-s5);margin:0 0 0 auto;padding:0;border:0}
+body.cv3-gal header.cv3-hd .cv3-two{align-items:center;gap:var(--cv3-s5)}
+body.cv3-gal header.cv3-hd .cv3-nav a{padding:var(--cv3-s1) 0}
+body.cv3-gal header.cv3-hd .cv3-nav a[aria-current]::after{bottom:0}
+body.cv3-gal header.cv3-hd .cv3-q label{margin:0;padding:var(--cv3-s1) 0}
+body.cv3-gal header.cv3-hd .cv3-q-go,body.cv3-gal header.cv3-hd .cv3-mn{display:none;align-items:center;font-size:var(--cv3-ui);line-height:1.4;white-space:nowrap}
+body.cv3-gal header.cv3-hd .cv3-mn:focus-visible{outline:2px solid var(--cv3-ink);outline-offset:2px}
+/* 영어 · 일본어판 900 ~ 1199 = 메뉴 낱말이 길다 → 찾기 칸을 낱말로(앨범 목록의 찾기 칸으로 간다) — 시안 없음 */
+@media (min-width:900px) and (max-width:1199px){
+  html:lang(en) body.cv3-gal header.cv3-hd .cv3-q,html:lang(ja) body.cv3-gal header.cv3-hd .cv3-q{display:none}
+  html:lang(en) body.cv3-gal header.cv3-hd .cv3-q-go,html:lang(ja) body.cv3-gal header.cv3-hd .cv3-q-go{display:flex}
+  html:lang(en) body.cv3-gal header.cv3-hd .cv3-nav,html:lang(ja) body.cv3-gal header.cv3-hd .cv3-nav{gap:var(--cv3-s4)}
+}
+/* 899 이하 = 접는 꼴: 워드마크 · 찾기 · 메뉴 한 줄(601 ~ 899 = 72 — 시안 없음 · 600 이하 = 시안 56) · 메뉴를 누르면 낱말이 그 아래로 선다(줄 높이 44 — 시안 없음 · 틀 v3 메뉴 줄 값) */
+@media (max-width:899px){
+  body.cv3-gal header.cv3-hd{flex-wrap:wrap;height:auto;column-gap:var(--cv3-s4)}
+  body.cv3-gal header.cv3-hd .cv3-mark,body.cv3-gal header.cv3-hd .cv3-q-go,body.cv3-gal header.cv3-hd .cv3-mn{height:72px}
+  body.cv3-gal header.cv3-hd .cv3-q{display:none}
+  body.cv3-gal header.cv3-hd .cv3-q-go,body.cv3-gal header.cv3-hd .cv3-mn{display:flex}
+  body.cv3-gal header.cv3-hd .cv3-q-go{order:1;margin-left:auto}
+  body.cv3-gal header.cv3-hd .cv3-mn{order:2}
+  body.cv3-gal header.cv3-hd .cv3-nav{display:none;order:9;flex:0 0 100%;flex-direction:column;align-items:flex-start;gap:0;
+    margin:0;padding:0 0 var(--cv3-s3)}
+  body.cv3-gal header.cv3-hd .cv3-two{display:contents}
+  body.cv3-gal header.cv3-hd .cv3-nav a{height:44px;padding:0}
+  body.cv3-gal header.cv3-hd .cv3-nav a[aria-current]::after{bottom:10px}
+  body.cv3-gal header.cv3-hd.cv3-open .cv3-nav,body.cv3-gal header.cv3-hd .cv3-nav:target{display:flex}
+}
+@media (max-width:600px){
+  body.cv3-gal header.cv3-hd .cv3-mark,body.cv3-gal header.cv3-hd .cv3-q-go,body.cv3-gal header.cv3-hd .cv3-mn{height:56px}
+}
+
+/* ── 공지 줄 ── ★3g 꺼짐 꼴과 같은 자리 · 같은 쪽 범위 · 같은 꼴(틀 v3 cv3-base.css 값 그대로: 머리 위 · 높이 32 · 13px · 아랫선 · 전 쪽).
+   덮개는 이 줄에 아무 값도 얹지 않는다(1 ~ 3단의 「홈 벽 아래 한 줄」 꼴은 걷었다 — 법무 판정 전에는 공지의 자리 · 범위를 줄이지 않는다). */
+
+/* ══ 꼬리 ══ 종이 + 헤어라인(어두운 면 0 · 시안 .ft) */
+body.cv3-gal footer.cv3-ft,
+body.cv3-gal .cv3-band + footer.cv3-ft,
+body.cv3-gal .cv3-home + footer.cv3-ft{margin-top:var(--cv3-s9);border-top:1px solid var(--cv3-line);background:var(--cv3-paper);color:var(--cv3-ink2)}
+body.cv3-gal .cv3-ft .cv3-ft-h{color:var(--cv3-muted)}
+body.cv3-gal .cv3-ft-base{border-top-color:var(--cv3-line);color:var(--cv3-muted)}
+body.cv3-gal .cv3-ft .cv3-ft-plate{color:var(--cv3-muted)}
+body.cv3-gal .cv3-ft .cv3-ft-biz a{border-bottom-color:var(--cv3-line)}
+body.cv3-gal .cv3-ft .cv3-ft-base > .cv-lang a{color:var(--cv3-muted)}
+body.cv3-gal .cv3-ft .cv3-ft-base > .cv-lang a[aria-current]{color:var(--cv3-ink);border-bottom-color:var(--cv3-ink)}
+body.cv3-gal .cv3-ft .cv3-ft-base > .cv-i18n-note{color:var(--cv3-ink2)}
+body.cv3-gal .cv3-ft a:focus-visible,body.cv3-gal .cv3-ft .cv3-ft-base > .cv-lang a:focus-visible{outline-color:var(--cv3-ink)}
+@media (max-width:600px){
+  body.cv3-gal footer.cv3-ft,
+  body.cv3-gal .cv3-band + footer.cv3-ft,
+  body.cv3-gal .cv3-home + footer.cv3-ft{margin-top:var(--cv3-s8);padding-top:var(--cv3-s6)}
+}
+
+/* ── 홈 가게 글(미션) ── 종이 + 헤어라인 · 이름 명조 40 · 글 명조 17 / 1.9 둘째 글(시안 .ms) */
+body.cv3-gal .cv3-band{margin:var(--cv3-s9) 0 0;padding:var(--cv3-s7) 0 0;border-top:1px solid var(--cv3-line);background:none;color:var(--cv3-ink)}
+body.cv3-gal .cv3-band h2{grid-column:1;font-family:var(--cv3-serif);line-height:1.3}
+body.cv3-gal .cv3-band .cv3-mb{max-width:40em;margin-top:0;font-family:var(--cv3-serif);line-height:1.9;color:var(--cv3-ink2)}
+@media (max-width:1199px){
+  body.cv3-gal .cv3-band h2{grid-column:1 / -1}
+  body.cv3-gal .cv3-band .cv3-mb{margin-top:var(--cv3-s4)}
+}
+@media (max-width:600px){
+  body.cv3-gal .cv3-band{margin-top:var(--cv3-s8);padding:var(--cv3-s6) 0 0}
+}
+
+/* ══ 구획 ══ 선 대신 여백 128(휴대폰 96) + 명조 구획 이름 40 / 30(시안 .sec · .sh h2) */
+body.cv3-gal .cv3-sec,
+body.cv3-gal .cv3-nf .cv3-sec,
+body.cv3-gal .cv3-dh{margin-top:var(--cv3-s9);padding-top:0;border-top:0}
+body.cv3-gal .cv3-jb{margin-top:var(--cv3-s8);padding-top:0;border-top:0}   /* 저널 본문 위 = 96(시안 .bd) */
+body.cv3-gal .cv3-home > .cv3-sec:first-child{margin-top:0;padding-top:var(--cv3-s4)}
+body.cv3-gal .cv3-sh,
+body.cv3-gal .cv3-sec-r h2,
+body.cv3-gal .cv3-rail h2,
+body.cv3-gal .cv3-nf .cv3-rail h2{font-family:var(--cv3-serif);font-size:var(--cv3-d2);line-height:1.25;letter-spacing:-.02em}
+@media (max-width:600px){
+  body.cv3-gal .cv3-sec,
+  body.cv3-gal .cv3-nf .cv3-sec,
+  body.cv3-gal .cv3-dh{margin-top:var(--cv3-s8)}
+  body.cv3-gal .cv3-jb{margin-top:var(--cv3-s7)}
+}
+
+/* ── 쪽 이름 ── 명조 56 / 34 · 1.25(시안 .ph h1 · .jh h1). 판 이름(앨범 쪽 · 홈 고른 판) · 회차 쪽 이름(이름 칸 1/3 폭에 서는 문장)은 40 그대로 · 줄 높이만 1.25 */
+body.cv3-gal .cv3-rd h1,
+body.cv3-gal .cv3-nf h1,
+body.cv3-gal .cv3-hh h1,
+body.cv3-gal .cv3-ahh h1{font-size:var(--cv3-d1);line-height:1.25;letter-spacing:-.02em}
+body.cv3-gal.cv3-skin.cv3-skin.cv3-skin.cv3-skin :is(h1,.dp-h1){font-size:var(--cv3-d1) !important;line-height:1.25 !important}
+body.cv3-gal .cv3-h-al,
+body.cv3-gal .cv3-hero-tx h1,
+body.cv3-gal .cv3-shead h1{line-height:1.25}
+
+/* ── 첫 글 · 저널 본문 ── 명조 17 / 1.9(시안 .jh .dek · .bd p · .bd h2 · .note p) */
+body.cv3-gal .cv3-pgh .cv3-dek,
+body.cv3-gal .cv3-nf .cv3-pgh .cv3-dek,
+body.cv3-gal .cv3-jh .cv3-dek,
+body.cv3-gal .cv3-sdek{font-family:var(--cv3-serif);line-height:1.9}
+body.cv3-gal .cv3-body p,
+body.cv3-gal .cv3-note p{font-family:var(--cv3-serif);font-size:var(--cv3-body);line-height:1.9}
+body.cv3-gal .cv3-body h2,
+body.cv3-gal .cv3-snote h2{font-family:var(--cv3-serif);line-height:1.4}
+body.cv3-gal .cv3-body sup,
+body.cv3-gal .cv3-body p.cv3-rel,
+body.cv3-gal .cv3-body .cv3-refs p,
+body.cv3-gal .cv3-body .cv3-endrec p{font-family:var(--cv3-sans)}
+body.cv3-gal .cv3-body p.cv3-rel{font-size:var(--cv3-ui);line-height:1.6}
+body.cv3-gal .cv3-body .cv3-refs p{font-size:var(--cv3-sm);line-height:1.7}
+body.cv3-gal .cv3-body .cv3-endrec .cv3-kk{font-size:var(--cv3-sm);line-height:1.4}
+
+/* ══ 판 카드 ══ 앨범 이름 = 둘째 글 색 · 값 17 · 윗 여백 8 · 숫자 꼴 고정폭 · 「판매 완료」 13 판매 완료 색(시안 CSS2 .card .pr) */
+body.cv3-gal .cv3-card .cv3-al{color:var(--cv3-ink2)}
+body.cv3-gal .cv3-card .cv3-pr{min-height:1.3em;margin-top:var(--cv3-s2);font-size:var(--cv3-pr);line-height:1.3;
+  font-variant-numeric:tabular-nums lining-nums}
+body.cv3-gal .cv3-card .cv3-pr.cv3-so{font-size:var(--cv3-sm);line-height:1.7;color:var(--cv3-sold)}
+body.cv3-gal .cv3-card .cv3-pr .cv3-ch{font-size:var(--cv3-sm)}
+
+/* ══ 앨범 쪽 ══ 자켓 = 종이 위 720(받침 0) + 정보 칸 · 사이 64 · 가격 40 / 30 · 사는 단추 48(시안 CSS_AL2 .top · .deal .price · .buy) */
+body.cv3-gal .cv3-stage{display:block;height:auto;aspect-ratio:auto}
+body.cv3-gal .cv3-stage .cv3-zoom{width:100%;height:auto;max-width:none;aspect-ratio:1 / 1}
+body.cv3-gal .cv3-scnt{position:static;margin-top:var(--cv3-s2);text-align:right}   /* 사진 수 = 자켓 위가 아니라 그 아래 줄 — 시안 없음 */
+@media (min-width:601px){body.cv3-gal .cv3-scnt{display:block}}
+body.cv3-gal .cv3-pd .cv3-price{font-size:var(--cv3-d2);line-height:1.2;letter-spacing:-.01em;font-variant-numeric:tabular-nums lining-nums}
+body.cv3-gal .cv3-pd .cv3-buy{height:48px}
+@media (min-width:1200px){
+  body.cv3-gal .cv3-top{grid-template-columns:minmax(0,720fr) minmax(0,528fr);column-gap:var(--cv3-s7)}
+  body.cv3-gal .cv3-vw{grid-column:1}
+  body.cv3-gal .cv3-bx{grid-column:2}
+}
+@media (max-width:600px){
+  body.cv3-gal .cv3-vw{margin:0 calc(-1 * var(--cv3-m))}
+  body.cv3-gal .cv3-thumbs{padding:0 var(--cv3-m)}
+}
+
+/* ════════ 2단(2026-11-27) — 홈 구조 · 주간 입고 벽 · 저널 글 머리 ════════
+   마크업 = _tools/site_gallery_pages.py(홈 · /arrivals/) · 저널 글 = site_read_v3 의 마크업 그대로(차례만 CSS 로).
+   값 = 시안 생성기 build_gallery_v1 CSS_HOME · CSS_WEEK · CSS_JN + build_gallery_v2 CSS_HOME2. */
+
+/* ── 홈 배너(시안 .bn) ── 같은 크기 칸 · 넘김 0 · 승인된 기획전이 없으면 둘(폭만 나눔) */
+body.cv3-gal .cv3-bns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--cv3-g);padding-top:var(--cv3-s5)}
+body.cv3-gal .cv3-bns.cv3-bn2,body.cv3-gal .cv3-bns.cv3-bn1{grid-template-columns:repeat(2,minmax(0,1fr))}
+body.cv3-gal .cv3-bn{display:flex;flex-direction:column;min-width:0}
+body.cv3-gal .cv3-bjk{display:block;aspect-ratio:1 / 1;overflow:hidden;line-height:0}
+body.cv3-gal .cv3-bjk img{width:100%;height:100%;object-fit:cover}
+body.cv3-gal .cv3-bkk{margin-top:var(--cv3-s3);font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
+body.cv3-gal .cv3-bt{margin-top:var(--cv3-s2);font-family:var(--cv3-serif);font-size:var(--cv3-k2);line-height:1.4;letter-spacing:-.01em}
+body.cv3-gal .cv3-bmt{margin-top:var(--cv3-s2);font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
+@media (max-width:600px){
+  body.cv3-gal .cv3-bns,body.cv3-gal .cv3-bns.cv3-bn2,body.cv3-gal .cv3-bns.cv3-bn1{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--cv3-s4);padding-top:var(--cv3-s2)}
+  body.cv3-gal .cv3-bn:first-child{grid-column:1 / 3}
+  body.cv3-gal .cv3-bn:not(:first-child) .cv3-bt{font-size:var(--cv3-body)}
+  body.cv3-gal .cv3-bn:not(:first-child) .cv3-bmt{display:none}
+  /* 배너 둘 = 둘째 칸이 반 폭 그림 + 그 옆 글(빈 반 칸 0 — 시안 없음) */
+  body.cv3-gal .cv3-bn2 .cv3-bn:last-child{grid-column:1 / 3;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--cv3-g);align-content:start}
+  body.cv3-gal .cv3-bn2 .cv3-bn:last-child .cv3-bjk{grid-column:1;grid-row:1 / 4}
+  body.cv3-gal .cv3-bn2 .cv3-bn:last-child .cv3-bkk{margin-top:0}
+  body.cv3-gal .cv3-bn2 .cv3-bn:last-child > :not(.cv3-bjk){grid-column:2}
+}
+
+/* ── 주간 벽(시안 .sec.first · .sh · .tabs · .cards) ── 6열 192 · 휴대폰 2열 · 카드 이름 한 줄 */
+body.cv3-gal .cv3-wsec{margin-top:var(--cv3-s7)}
+body.cv3-gal .cv3-wh{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--cv3-s4);margin-bottom:var(--cv3-s5)}
+body.cv3-gal .cv3-wh .cv3-n,body.cv3-gal .cv3-wph .cv3-n{font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
+body.cv3-gal .cv3-wh .cv3-go{margin-left:auto}
+body.cv3-gal .cv3-wtabs{display:flex;gap:var(--cv3-s4);margin:0;padding:0;font-size:var(--cv3-ui);line-height:1.4;color:var(--cv3-muted)}
+body.cv3-gal .cv3-wtabs a{padding-bottom:calc(var(--cv3-s1) + 1px);white-space:nowrap}
+body.cv3-gal .cv3-wtabs a[aria-current]{padding-bottom:var(--cv3-s1);border-bottom:1px solid var(--cv3-ink);color:var(--cv3-ink)}
+body.cv3-gal .cv3-wtabs .cv3-c{margin-left:var(--cv3-s1);font-size:var(--cv3-sm);font-variant-numeric:tabular-nums}
+body.cv3-gal .cv3-wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:var(--cv3-g);row-gap:var(--cv3-s6)}
+body.cv3-gal .cv3-wc{min-width:0}
+body.cv3-gal .cv3-wsec[data-view="all"] .cv3-wc:not(.cv3-wa),
+body.cv3-gal .cv3-wsec[data-view="store"] .cv3-wc:not([data-kind="store"]),
+body.cv3-gal .cv3-wsec[data-view="online"] .cv3-wc:not([data-kind="online"]){display:none}
+body.cv3-gal .cv3-wall .cv3-card .cv3-al{display:block;min-height:0;white-space:nowrap;text-overflow:ellipsis}
+@media (max-width:1199px){body.cv3-gal .cv3-wall{grid-template-columns:repeat(4,minmax(0,1fr))}}   /* 601 ~ 1199 = 시안 없음 */
+@media (max-width:899px){body.cv3-gal .cv3-wall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:600px){
+  body.cv3-gal .cv3-wsec{margin-top:var(--cv3-s6)}
+  body.cv3-gal .cv3-wh{gap:var(--cv3-s2) var(--cv3-s3);margin-bottom:var(--cv3-s4)}
+  body.cv3-gal .cv3-wh .cv3-wtabs{order:3;flex:0 0 100%}
+  body.cv3-gal .cv3-wall{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--cv3-s5)}
+}
+
+
+/* ══ 주간 입고 쪽(/arrivals/ · 시안 .ph.wk · .wk-top · .day · .ses) ══ 한 주치 한 벽 · 날짜 = 얇은 구분 */
+body.cv3-gal .cv3-arr.cv3-wkp{display:block;padding-top:var(--cv3-s6)}
+body.cv3-gal .cv3-wph .cv3-n{margin-top:var(--cv3-s3);font-size:var(--cv3-ui)}
+body.cv3-gal .cv3-wtop{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--cv3-s6);margin-top:var(--cv3-s5)}
+body.cv3-gal .cv3-wdays{display:flex;flex-wrap:wrap;gap:var(--cv3-s2) var(--cv3-s4);margin-left:auto;font-size:var(--cv3-ui);line-height:1.4;font-variant-numeric:tabular-nums}
+body.cv3-gal .cv3-day{margin-top:var(--cv3-s8);padding-top:var(--cv3-s4);border-top:1px solid var(--cv3-line);scroll-margin-top:var(--cv3-s3)}
+body.cv3-gal .cv3-wtop + .cv3-day{margin-top:var(--cv3-s6)}
+body.cv3-gal .cv3-dayh{font-family:var(--cv3-serif);font-size:var(--cv3-k2);line-height:1.3;font-variant-numeric:tabular-nums}
+body.cv3-gal .cv3-ses{margin-top:var(--cv3-s4)}
+body.cv3-gal .cv3-ses + .cv3-ses{margin-top:var(--cv3-s7)}
+body.cv3-gal .cv3-sl{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--cv3-s3);margin-bottom:var(--cv3-s4);font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
+body.cv3-gal .cv3-slt{font-size:var(--cv3-ui);color:var(--cv3-ink)}
+body.cv3-gal .cv3-slk{white-space:nowrap}
+body.cv3-gal .cv3-wkp[data-gview="store"] .cv3-ses:not([data-kind="store"]),
+body.cv3-gal .cv3-wkp[data-gview="online"] .cv3-ses:not([data-kind="online"]),
+body.cv3-gal .cv3-wkp[data-gview="online"] .cv3-rw:not([data-kind="online"]){display:none}
+body.cv3-gal .cv3-wpast{margin-top:var(--cv3-s9);padding-top:var(--cv3-s5);border-top:1px solid var(--cv3-line)}
+@media (max-width:600px){
+  body.cv3-gal .cv3-arr.cv3-wkp{padding-top:var(--cv3-s5)}
+  body.cv3-gal .cv3-wtop{gap:var(--cv3-s3);margin-top:var(--cv3-s4)}
+  body.cv3-gal .cv3-wdays{flex:0 0 100%;margin-left:0;gap:var(--cv3-s2) var(--cv3-s3)}
+  body.cv3-gal .cv3-day{margin-top:var(--cv3-s7)}
+  body.cv3-gal .cv3-wtop + .cv3-day{margin-top:var(--cv3-s5)}
+  body.cv3-gal .cv3-ses{margin-top:var(--cv3-s3)}
+  body.cv3-gal .cv3-sl{gap:var(--cv3-s1) var(--cv3-s3);margin-bottom:var(--cv3-s3)}
+  body.cv3-gal .cv3-slt{flex:0 0 100%}
+  body.cv3-gal .cv3-wpast{margin-top:var(--cv3-s8);padding-top:var(--cv3-s4)}
+}
+
+/* ══ 저널 글 머리(시안 .jh · .jcv · .bd) ══ 가운데 한 축: 이름표 → 제목 → 첫 글 → 대표 자켓 680 → 본문 680 / 휴대폰 = 자켓(화면 폭) 먼저 */
+body.cv3-gal .cv3-jcv .cv3-im{aspect-ratio:auto}
+body.cv3-gal .cv3-jcv .cv3-im img{height:auto}
+@media (min-width:1200px){
+  body.cv3-gal .cv3-jh{display:flex;flex-direction:column;align-items:center;padding-top:var(--cv3-s7);text-align:center}
+  body.cv3-gal .cv3-jtx{order:1;width:100%}
+  body.cv3-gal .cv3-jh h1{margin-top:var(--cv3-s3)}
+  body.cv3-gal .cv3-jh .cv3-dek{max-width:36em;margin-left:auto;margin-right:auto}
+  body.cv3-gal .cv3-jcv{order:2;width:680px;max-width:100%;margin-top:var(--cv3-s6)}
+  body.cv3-gal .cv3-jcv figcaption{text-align:left}
+  body.cv3-gal .cv3-jb{display:block}
+  body.cv3-gal .cv3-body{max-width:680px;margin-left:auto;margin-right:auto}
+}
+@media (max-width:600px){
+  body.cv3-gal .cv3-jh{padding-top:0}
+  body.cv3-gal .cv3-jcv{order:1;width:auto;max-width:none;margin:0 calc(-1 * var(--cv3-m))}
+  body.cv3-gal .cv3-jcv figcaption{padding:0 var(--cv3-m)}
+  body.cv3-gal .cv3-jtx{order:2;margin-top:var(--cv3-s5)}
+}
+
+/* ════════ 3단(2026-11-27) — 앨범 쪽: 「이 판」 구획(글 680 명조 · 트랙리스트 | 사양 · 문) · 추가 사진 줄 ════════
+   마크업 = _tools/site_gallery_album.py. 값 = 시안 생성기 build_gallery_v2 CSS_AL2(.dg · .note · .tl · .facts · .doors · .more). */
+body.cv3-gal .cv3-th h2{font-family:var(--cv3-serif);font-size:var(--cv3-d2);line-height:1.25;letter-spacing:-.02em}
+body.cv3-gal .cv3-sec.cv3-this{display:block}
+body.cv3-gal .cv3-dg{display:grid;grid-template-columns:minmax(0,1fr);row-gap:var(--cv3-s6);margin-top:var(--cv3-s6);align-items:start}
+body.cv3-gal .cv3-dgl,body.cv3-gal .cv3-dgr{min-width:0}
+body.cv3-gal .cv3-dgl .cv3-note{max-width:680px}
+body.cv3-gal .cv3-dgl .cv3-note p + p{margin-top:var(--cv3-s4)}
+body.cv3-gal .cv3-dgr .cv3-doors{max-width:none;margin-top:var(--cv3-s5)}
+body.cv3-gal .cv3-dgr .cv3-facts + .cv3-doors .cv3-door:last-child{padding-bottom:0}
+/* 트랙리스트 — 면별 묶음 두 열 · 자리표 13 흐림 + 곡 이름 15(고딕 정보 글자) */
+body.cv3-gal .cv3-trk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--cv3-g);row-gap:var(--cv3-s4);max-width:680px}
+body.cv3-gal .cv3-note + .cv3-trk{margin-top:var(--cv3-s6);padding-top:var(--cv3-s4);border-top:1px solid var(--cv3-line)}
+body.cv3-gal .cv3-trs{margin:0;padding:0;list-style:none;font-family:var(--cv3-sans);font-size:var(--cv3-ui);line-height:1.6}
+body.cv3-gal .cv3-trs li{display:grid;grid-template-columns:var(--cv3-s5) minmax(0,1fr);column-gap:var(--cv3-s2);padding:var(--cv3-s1) 0}
+body.cv3-gal .cv3-tp{font-size:var(--cv3-sm);line-height:1.9;color:var(--cv3-muted);font-variant-numeric:tabular-nums}
+body.cv3-gal .cv3-tn{min-width:0;overflow-wrap:anywhere}
+/* 추가 사진 줄 — 자켓 아래 작은 칸 여섯 열(누르면 큰 사진 = cv3-detail.js 의 넘겨 보기) */
+body.cv3-gal .cv3-gpd .cv3-thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--cv3-s3);margin-top:var(--cv3-s3)}
+body.cv3-gal .cv3-gpd .cv3-thumbs button{width:auto;height:auto;aspect-ratio:1 / 1}
+body.cv3-gal .cv3-gpd .cv3-thumbs button img{height:100%}
+@media (min-width:1200px){
+  body.cv3-gal .cv3-dg{grid-template-columns:minmax(0,720fr) minmax(0,528fr);column-gap:var(--cv3-s7)}
+}
+@media (max-width:600px){
+  body.cv3-gal .cv3-dg{margin-top:var(--cv3-s5)}
+  body.cv3-gal .cv3-trk{grid-template-columns:minmax(0,1fr)}
+  body.cv3-gal .cv3-gpd .cv3-thumbs{gap:var(--cv3-s2);grid-auto-flow:row;grid-auto-columns:auto}
+}
+
+/* ════════ 3b(2026-11-27) — PC 레이아웃: 화면 높이에 맞추는 두 자리 ════════
+   대표 261127 「반응형 PC버전 레이아웃 신경 많이써야해. 모바일로 구매하는 고객보다 PC 이용객이 많아.」
+   잰 화면 = 1280×720 · 1366×768 · 1440×900 · 1536×864 · 1680×1050 · 1920×1080 · 2560×1440(+ 1024 · 1100 · 1199). 휴대폰 꼴(600 이하)은 건드리지 않는다.
+   ① 앨범 쪽 — 자켓 한 변 = 720(쪽 폭의 720 / 1312) 과 「화면 높이 − 160」 가운데 작은 쪽 → 낮은 화면(720 · 768)에서도 자켓 전체 · 가격 · 사는 단추가 첫 화면 안.
+      160 = 머리 72 + 경로 줄 · 쪽 윗 여백 58 + 아래 숨 32 에 가까운 한 벌 값의 합(96 + 64). 자켓을 자르지 않는다(칸이 줄어든다 · 정보 칸이 그만큼 넓어진다).
+   ② 홈 배너 — 자켓 한 변 = 칸 폭과 「화면 높이 − 456」 가운데 작은 쪽(바닥 304) → 배너 아래 주간 벽의 머리와 첫 줄 자켓 윗부분이 첫 화면에 걸친다.
+      456 = 머리 72 + 윗 여백 32 + 배너 글 136 안팎 + 벽 위 64 + 벽 머리 56 + 그 아래 32 + 걸치는 높이 64. 자켓은 칸의 왼쪽 선에 서고 글은 그 아래(시안 꼴 그대로). */
+@media (min-width:1200px){
+  body.cv3-gal .cv3-top{grid-template-columns:minmax(0,max(400px,min(54.878%,calc(100vh - 160px - var(--cv3-nh))))) minmax(0,1fr)}
+}
+@media (min-width:900px){
+  body.cv3-gal .cv3-bjk{width:min(100%,max(304px,calc(100vh - 456px - var(--cv3-nh))))}
+}
+
+/* ════════ 3c(2026-11-27) — 홈 가로 배너(PC 1200 이상) ════════
+   대표 261127 「권고대로 진행」(권고 = 홈 배너를 가로 꼴로 · PC 첫 화면에 가격이 보임). 3b 의 안 2 를 덮개로 옮김.
+   자켓 왼쪽 · 글 오른쪽. 자켓 한 변 = 「칸 폭 − 272」 와 「화면 높이 − 576」 가운데 작은 쪽(바닥 304).
+     272 = 글 칸 240 + 사이 32 — 글 칸이 240 아래로 내려가지 않는다(240 = 한 벌 밖 · 3b 안 2 의 값 그대로).
+     576 = 머리 72 + 윗 여백 32 + 벽 위 64 + 벽 머리 85 + 벽 자켓 192 + 카드 글 114(= 559) + 아래 숨 16 → 벽 첫 줄 가격이 첫 화면 안(1440×900).
+     ★3d 한계 1680 — 벽 자켓이 폭을 따라 자란다(192 → 232) → 576 을 「384 + 벽 한 칸 폭」으로: 벽 한 칸 = (min(화면 폭, 한계) − 옆 128 − 사이 160) / 6.
+   900 ~ 1199 = 3b 꼴 그대로(자켓 위 · 글 아래) — 칸이 좁아 가로로 하면 배너 자켓(180 ~ 268)이 벽 자켓(214 ~ 258)보다 작아진다. 휴대폰 꼴 무변. */
+@media (min-width:1200px){
+  body.cv3-gal .cv3-bn{display:grid;grid-template-columns:min(calc(100% - 272px),max(304px,calc(100vh - 384px - var(--cv3-nh) - (min(100vw,var(--cv3-gmax)) - 288px) / 6))) minmax(0,1fr);column-gap:var(--cv3-s5);align-content:start}
+  body.cv3-gal .cv3-bjk{grid-row:1 / 5;width:auto}
+  body.cv3-gal .cv3-bkk{margin-top:0}
+}
+
+/* ════════ 3e(2026-11-27) — 회차(온라인 · 매장) · 레이블 쪽 PC 뼈대 + 1536 홈 가격 ════════
+   대표 261127 「권고대로 가자」(아트디렉터 3판 design_gallery_p3_pc_v1 — ① 머리 위 + 벽 온 폭 5열 ② 매장 회차 장르 묶음 = 한 벽 + 첫 판 위 이름표).
+   값의 출처 = 시안 생성기 build_gallery_v3 의 P3 · P3_WIDE(선택자 = 빌드 클래스 그대로 · 시안의 p3-jump · p3-gk · p3-flow → cv3-gjump · 묶음 머리 줄 자체 · cv3-gflow).
+   전부 1024 이상에서만 걸린다(휴대폰 · 1023 이하 = 지금 꼴). 레이블 쪽 아래 구획(초판 · 깊이 다룬 음반)은 건드리지 않는다.
+   · 묶음 한 벽 · 바로 가기 줄 = 동작 파일(cv3-gallery.js)이 세운다 — 쪽 문서에 글자를 더하지 않는다(회차 쪽 판 카드 · 쪽 글자는 빌드 검사
+     site_session_v3.verify_cards · 승인 글자 대조가 맞대고 있다). 스크립트가 없으면 묶음마다 머리 줄 + 5열(지금 차례 그대로).
+     이름표 = 그 묶음의 머리 줄(.cv3-sgrp-h)을 첫 판 칸 안으로 옮긴 것(새 글자 0) · 자리는 모든 칸이 같이 비워 둔다(윗 여백 32). */
+body.cv3-gal .cv3-gjump{display:none}
+@media (min-width:1024px){
+  /* 판 카드 — 앨범 이름 한 줄(1판 시안 .card .al · 이 세 쪽만) */
+  body.cv3-gal .cv3-swrap .cv3-card .cv3-al,
+  body.cv3-gal .cv3-lb .cv3-plates .cv3-card .cv3-al{display:block;min-height:1.4em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* 판 벽 5열 */
+  body.cv3-gal .cv3-scards,body.cv3-gal .cv3-smain.cv3-gflow,
+  body.cv3-gal .cv3-lb .cv3-plates .cv3-cards{grid-template-columns:repeat(5,minmax(0,1fr))}
+  /* 매장 회차 — 묶음 바로 가기 줄(벽 바로 위 · 왼쪽 선 · 13) */
+  body.cv3-gal .cv3-gflow .cv3-gjump{display:flex;flex-wrap:wrap;gap:var(--cv3-s1) var(--cv3-s4);grid-column:1 / -1;margin:0;font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
+  body.cv3-gal .cv3-gjump a{color:var(--cv3-ink2);white-space:nowrap}
+  body.cv3-gal .cv3-gjump a span{margin-left:var(--cv3-s1);color:var(--cv3-muted);font-variant-numeric:tabular-nums}
+  /* 묶음이 여럿인 벽 — 한 벽으로 잇는다(빈 칸 0) */
+  body.cv3-gal .cv3-smain.cv3-gflow{display:grid;column-gap:var(--cv3-g);row-gap:var(--cv3-s5)}
+  body.cv3-gal .cv3-gflow .cv3-sgrp,body.cv3-gal .cv3-gflow .cv3-scards{display:contents}
+  body.cv3-gal .cv3-gflow .cv3-card{position:relative;padding-top:var(--cv3-s5)}
+  body.cv3-gal .cv3-gflow .cv3-card > .cv3-sgrp-h{position:absolute;left:0;top:0;max-width:100%;margin:0;overflow:hidden;white-space:nowrap;scroll-margin-top:var(--cv3-s4)}
+  body.cv3-gal .cv3-gflow .cv3-card > .cv3-sgrp-h .cv3-sgk{min-width:0;overflow:hidden;text-overflow:ellipsis}
+  body.cv3-gal .cv3-gflow .cv3-card > .cv3-sgrp-h .cv3-sgn{flex:none}
+  /* 레이블 쪽 머리 — 이름표 · 이름 · 사실 줄 = 벽 1 ~ 2열 폭 / 소개 글 = 벽 3열 선(15 / 1.7 둘째 글 · 760 까지) · 벽 온 폭. 머리 격자 = 벽 격자 */
+  body.cv3-gal .cv3-lbp{display:block}
+  body.cv3-gal .cv3-lbp > .cv3-rail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:var(--cv3-g);align-items:start}
+  body.cv3-gal .cv3-lbp > .cv3-rail > .cv3-kk{grid-column:1 / 3;grid-row:1}
+  body.cv3-gal .cv3-lbp > .cv3-rail > h1{grid-column:1 / 3;grid-row:2}
+  body.cv3-gal .cv3-lbp > .cv3-rail > .cv3-meta{grid-column:1 / 3;grid-row:3}
+  body.cv3-gal .cv3-lbp > .cv3-rail > .cv3-p{grid-column:3 / -1;grid-row:1 / span 3;max-width:760px;margin-top:0;font-size:var(--cv3-ui);line-height:1.7;color:var(--cv3-ink2)}
+  body.cv3-gal .cv3-lbp > .cv3-main{margin-top:var(--cv3-s5)}
+}
+@media (min-width:1200px){
+  /* 회차 쪽 — 머리 위 · 벽 온 폭 · 글 아래(글 680 · 진열 안내 = 벽 4열 선) */
+  body.cv3-gal .cv3-sp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:var(--cv3-g);align-items:start}
+  body.cv3-gal .cv3-srail{display:contents}
+  body.cv3-gal .cv3-shead{grid-column:1 / -1;grid-row:1}
+  body.cv3-gal .cv3-smain{grid-column:1 / -1;grid-row:2;margin-top:var(--cv3-s5)}
+  body.cv3-gal .cv3-sdek{grid-column:1 / 4;grid-row:3;max-width:680px;margin-top:var(--cv3-s9)}
+  body.cv3-gal .cv3-snote{grid-column:1 / 4;grid-row:4;max-width:680px;margin-top:var(--cv3-s6)}
+  body.cv3-gal .cv3-swh{grid-column:4 / -1;grid-row:3 / span 2;max-width:none;margin-top:var(--cv3-s9);padding-top:0;border-top:0}
+}
+/* 화면이 넉넉히 높을 때(793 이상 = 3판 문턱 760 + 공지 줄 33 · ★3h — 매체 조건은 변수를 못 읽어 수로 적는다 · --cv3-nh 와 같이 고친다)
+   — 첫 글이 쪽 이름 옆(벽 4열 선). 그보다 낮으면 첫 글은 벽 아래 · 쪽 이름이 온 폭 */
+@media (min-width:1200px) and (min-height:793px){
+  body.cv3-gal .cv3-shead{grid-column:1 / 4}
+  body.cv3-gal .cv3-sdek{grid-column:4 / -1;grid-row:1;max-width:680px;margin-top:calc(var(--cv3-s4) + var(--cv3-s3))}
+  body.cv3-gal .cv3-snote{grid-row:3;margin-top:var(--cv3-s9);padding-top:0;border-top:0}
+  body.cv3-gal .cv3-swh{grid-row:3}
+}
+/* 1600 이상(쪽 폭 한계 1680 과 함께) — 벽 · 머리 격자 6열(자켓 219 ~ 232) */
+@media (min-width:1600px){
+  body.cv3-gal .cv3-scards,body.cv3-gal .cv3-smain.cv3-gflow,body.cv3-gal .cv3-sp,body.cv3-gal .cv3-lbp > .cv3-rail,
+  body.cv3-gal .cv3-lb .cv3-plates .cv3-cards{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+/* 홈 가로 배너 — 1441 이상 폭에서 바닥값 304 → 272. 한계 1680 뒤 1441 ~ 1679 화면은 벽 자켓이 192 보다 커져(1536 = 208) 바닥 304 로는
+   1536×864 첫 줄 가격이 15px 밖이었다(3d). 272 = 3c 가로 배너의 글 칸 몫과 같은 수(한 벌 밖). 1440 이하(1366×768 · 1440×900)는 그대로 304. */
+@media (min-width:1441px){
+  body.cv3-gal .cv3-bn{grid-template-columns:min(calc(100% - 272px),max(224px,calc(100vh - 384px - var(--cv3-nh) - (min(100vw,var(--cv3-gmax)) - 288px) / 6))) minmax(0,1fr)}
+}
+
+/* ════════ 3h(2026-11-27) — 공지 줄 높이만큼 첫 화면 식 보정 ════════
+   3g 가 공지 줄을 꺼짐 꼴 자리(머리 위 · 전 쪽)로 되돌려 모든 쪽이 33px 내려갔다 → 화면 높이를 읽는 식 전부가 --cv3-nh(공지 줄 높이 = 줄 32 + 아랫선 1 ·
+   토큰 줄에 한 값)를 뺀다: 앨범 쪽 자켓 칸 · 홈 배너 자켓(900 ~ 1199 · 1200 이상 · 1441 이상). 공지 줄은 어느 폭에서도 한 줄이다
+   (틀 v3 = 높이 32 고정 · 줄바꿈 0 · 말줄임 · 600 이하는 영업시간 숨김) → 폭별 값 0. 공지가 0건이어도 줄은 선다(틀 v3 가 늘 낸다).
+   · 1441 이상 홈 배너 바닥값 272 → 224: 1536×864 에서 33 을 빼도 바닥 272 에 걸려 첫 줄 가격이 16px 밖이었다(224 = 256 − 32 · 한 벌 값의 차).
+   · 회차 쪽 「첫 글이 쪽 이름 옆」 문턱 760 → 793(위 3e 절 · 매체 조건이라 수로).
+   · 주간 입고 쪽 — 낮은 화면(높이 799 이하 · 1200 이상 폭)에서 쪽 윗 여백 48 → 16: 1366×768 벽 첫 줄 가격이 17px 밖으로 나간 것을 되돌린다. */
+@media (min-width:1200px) and (max-height:799px){
+  body.cv3-gal .cv3-arr.cv3-wkp{padding-top:var(--cv3-s3)}
+}
+
+@media print{body.cv3-gal .cv3-mn,body.cv3-gal .cv3-q-go{display:none !important}}

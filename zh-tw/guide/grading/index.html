@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="/assets/cv-frame.css?v=121c68b12605">
 <link rel="stylesheet" href="/assets/fonts/cv3-fonts.css?v=aaa19e971a4e">
 <link rel="stylesheet" href="/assets/cv3-base.css?v=60294dcaca21">
-<style data-cv3="max">:root{--max:1440px}</style>
+<style data-cv3="max">:root{--max:1680px;--cv3-gmax:1680px}</style>
 <link rel="canonical" href="https://codedvinyls.com/zh-tw/guide/grading/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="CODEDVINYLS">
@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="/assets/fonts/cv-fonts.css?v=7312f61dab8a">
 <link rel="stylesheet" href="/assets/cv-type.css?v=9770cfffc9db">
 <link rel="stylesheet" href="/assets/cv3-info.css?v=f59b1ca7b1ab">
+<link rel="stylesheet" href="/assets/cv3-gallery.css?v=50cbba7ba076">
 <link rel="alternate" hreflang="ko" href="https://codedvinyls.com/guide/grading/">
 <link rel="alternate" hreflang="en" href="https://codedvinyls.com/en/guide/grading/">
 <link rel="alternate" hreflang="ja" href="https://codedvinyls.com/ja/guide/grading/">
@@ -34,13 +35,14 @@
 <link rel="stylesheet" href="/assets/i18n_frame.css?v=ccbc67e342cb">
 <link rel="preload" href="/assets/fonts/cv-sans-zh-tw-400.woff2" as="font" type="font/woff2" crossorigin>
 </head>
-<body class="cvf-on">
+<body class="cvf-on cv3-gal">
 <div class="page" id="top">
 
   <div class="cv3-strip"><div class="cv3-strip-in"><p class="cv3-strip-notice" data-cv-projection="cv3-notice"><a href="/notice/"><span class="cv3-k">公告</span><span></span><span aria-hidden="true">→</span></a></p><p class="cv3-strip-hours">會賢門市 · 週一、二、四、五、六 13:00–19:30 · 每週三、週日公休</p></div></div>
   <header class="cv3-hd">
     <a class="cv3-mark" href="/zh-tw/"><img src="/assets/cv_wordmark_ink.svg" alt="CODEDVINYLS" width="168" height="13"></a>
-    <nav class="cv3-nav" aria-label="選單"><a href="/album/">專輯</a><span class="cv3-two"><a href="/archive/">資料庫</a><a href="/journal/">專欄</a></span><a href="/zh-tw/store.html#visit">會賢門市</a></nav>
+    <nav class="cv3-nav" id="cv3-gnav" aria-label="選單"><a href="/album/">專輯</a><span class="cv3-two"><a href="/archive/">資料庫</a><a href="/journal/">專欄</a></span><a href="/zh-tw/store.html#visit">會賢門市</a></nav>
+    <a class="cv3-mn" href="#cv3-gnav" aria-controls="cv3-gnav" aria-expanded="false">選單</a>
     <form class="cv3-q" action="/album/" method="get" role="search"><label><span>搜尋</span><input type="search" name="q" placeholder="藝人 · 專輯 · 廠牌" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label></form>
     <a class="cv3-q-go" href="/album/">搜尋</a>
   </header>
@@ -53,7 +55,7 @@
 
   <footer class="cv3-ft">
     <div class="cv3-ft-cols">
-      <div class="cv3-ft-col cv3-ft-store"><a class="cv3-ft-mark" href="/zh-tw/"><img src="/assets/cv_wordmark_paper.svg" alt="CODEDVINYLS" width="140" height="11"></a><span>CODEDVINYLS 會賢</span><span>會賢地下購物中心 Ma-yeol 3 號</span><a href="https://www.instagram.com/codedvinyls/" target="_blank" rel="noopener">Instagram @codedvinyls</a></div>
+      <div class="cv3-ft-col cv3-ft-store"><a class="cv3-ft-mark" href="/zh-tw/"><img src="/assets/cv_wordmark_ink.svg" alt="CODEDVINYLS" width="140" height="11"></a><span>CODEDVINYLS 會賢</span><span>會賢地下購物中心 Ma-yeol 3 號</span><a href="https://www.instagram.com/codedvinyls/" target="_blank" rel="noopener">Instagram @codedvinyls</a></div>
       <div class="cv3-ft-col"><span class="cv3-ft-h">瀏覽</span><a href="/album/">專輯</a><a href="/arrivals/">到貨</a><a href="/archive/">資料庫</a><a href="/journal/">專欄</a><a href="/zh-tw/store.html#visit">會賢門市</a></div>
       <div class="cv3-ft-col"><a class="cv3-ft-h" href="/zh-tw/store.html">會賢門市</a></div>
       <div class="cv3-ft-col"><span class="cv3-ft-h">指南</span><a href="/zh-tw/guide/grading/">評級標準</a><a href="/guide/archival-standard/">保存管理標準</a><a href="/guide/glossary/">名詞解釋</a><a href="/zh-tw/store.html#online">線上購買</a><a href="/zh-tw/shipping-returns.html">運送、換貨與退款</a><a href="/terms.html">使用條款</a><a href="/privacy.html">隱私權政策</a><a href="/zh-tw/about.html">商家資訊</a><a href="/notice/">公告</a></div>
@@ -62,5 +64,6 @@
   </footer>
 </div>
 
+<script src="/assets/cv3-gallery.js?v=3ed819dd2075" defer></script>
 </body>
 </html>
