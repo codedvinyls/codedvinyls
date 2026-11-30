@@ -145,7 +145,7 @@
 {"g":"jazz","l":"ecm-records","lc":"ECM Records 23791-1 J","n":2215,"on":1,"pr":69000,"t":1,"v":"US 1st Press · 1983","y":1983},
 {"g":"jazz","l":"columbia","lc":"Columbia GP 26","n":2216,"on":1,"pr":39000,"t":1,"v":"US 1st Press · 1970","y":1970},
 {"g":"jazz","l":"a-m-records","lc":"A&M Records SP-6701","n":2217,"on":1,"pr":19000,"t":1,"v":"US Reissue · 1979","y":1979},
-{"g":"jazz","l":"verve-records","lc":"Verve Records V6-8680","n":2218,"on":1,"pr":23000,"t":1,"v":"US 1st Press · 1967","y":1967},
+{"g":"jazz","l":"verve-records","lc":"Verve Records V6-8680","n":2218,"on":0,"s":1,"t":1,"v":"US 1st Press · 1967","y":1967},
 {"g":"jazz","l":"verve-records","lc":"Verve Records V6-8732","n":2219,"on":1,"pr":23000,"t":1,"v":"US 1st Press · 1968","y":1968},
 {"g":"jazz","l":"pablo-records","lc":"Pablo Records 2310 703","n":2220,"on":1,"pr":29000,"t":1,"v":"US 1st Press · 1974","y":1974},
 {"g":"jazz","l":"mainstream-records","lc":"Mainstream Records 56019","n":2221,"on":1,"pr":12000,"t":1,"v":"US 1st Press · 1965","y":1965},
