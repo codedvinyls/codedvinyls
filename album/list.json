@@ -496,7 +496,7 @@
 {"g":"classical","l":"london-records","lc":"London Records CS 6816","n":1996,"on":1,"pr":15000,"t":1,"v":"US 1st Press · 1973","y":1973},
 {"g":"classical","l":"argo","lc":"Argo ZRG 696","n":1997,"on":0,"t":1,"v":"UK 1st Press · 1972","y":1972},
 {"g":"classical","l":"everest","lc":"Everest SDBR 3060","n":1998,"on":1,"pr":10000,"t":1,"v":"US 1st Press · 1960","y":1960},
-{"g":"classical","l":"westminster","lc":"Westminster WL 5234","n":1999,"on":1,"pr":7000,"t":1,"v":"US 1st Press · 1953","y":1953},
+{"g":"classical","l":"westminster","lc":"Westminster WL 5234","n":1999,"on":0,"s":1,"t":1,"v":"US 1st Press · 1953","y":1953},
 {"g":"classical","l":"argo","lc":"Argo ZRG 792","n":2000,"on":1,"pr":12000,"t":1,"v":"Netherlands 1st Press · 1975","y":1975},
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks WZ-2","n":2001,"on":1,"pr":15000,"t":1,"v":"US 1st Press · 1958","y":1958},
 {"g":"classical","l":"chandos","lc":"Chandos ABR 1012","n":2002,"on":1,"pr":13000,"t":1,"v":"UK 1st Press · 1980","y":1980},
