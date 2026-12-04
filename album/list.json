@@ -771,7 +771,7 @@
 {"g":"rock","l":"colossus","lc":"Colossus CGS-5000","n":1683,"on":1,"pr":19000,"t":1,"v":"US 1st Press · 1970","y":1970},
 {"g":"rock","l":"label","lc":"Мелодия С60-09247-8","n":1684,"on":1,"pr":25000,"t":1,"v":"USSR 1st Press · 1978","y":1978},
 {"g":"rock","l":"buddah-records","lc":"Buddah Records BDS 5018","n":1685,"on":1,"pr":19000,"t":1,"v":"US 1st Press · 1968","y":1968},
-{"g":"rock","l":"reprise-records","lc":"Reprise Records RS 6382","n":1686,"on":1,"pr":35000,"t":1,"v":"US Repress · 1970","y":1970},
+{"g":"rock","l":"reprise-records","lc":"Reprise Records RS 6382","n":1686,"on":0,"s":1,"t":1,"v":"US Repress · 1970","y":1970},
 {"g":"rock","l":"atco-records","lc":"Atco Records SD 33-272","n":1687,"on":1,"pr":25000,"t":1,"v":"US Reissue · 1968","y":1968},
 {"g":"rock","l":"capitol-records","lc":"Capitol Records SWCO-11593","n":1688,"on":1,"pr":35000,"t":1,"v":"US 1st Press · 1976","y":1976},
 {"g":"rock","l":"polydor","lc":"Polydor 24-4010","n":1689,"on":0,"s":1,"t":1,"v":"US 1st Press · 1970","y":1970},
