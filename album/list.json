@@ -451,7 +451,7 @@
 {"g":"jazz","l":"revelation-records","lc":"Revelation Records REV-M-2","n":2010,"on":1,"pr":19000,"t":1,"v":"US 1st Press · 1966","y":1966},
 {"g":"jazz","l":"liberty","lc":"Liberty LRP 3016","n":2011,"on":1,"pr":7000,"t":1,"v":"US 1st Press · 1956","y":1956},
 {"g":"jazz","l":"atlantic","lc":"Atlantic 1418","n":2012,"on":1,"pr":59000,"t":1,"v":"US 1st Press · 1964","y":1964},
-{"g":"jazz","l":"bainbridge-records","lc":"Bainbridge Records BT 1042","n":2013,"on":1,"pr":15000,"t":1,"v":"US Reissue · 1981","y":1981},
+{"g":"jazz","l":"bainbridge-records","lc":"Bainbridge Records BT 1042","n":2013,"on":0,"s":1,"t":1,"v":"US Reissue · 1981","y":1981},
 {"g":"jazz","l":"affinity","lc":"Affinity 32-2050","n":2014,"on":1,"pr":10000,"t":1,"v":"Spain Reissue · 1979","y":1979},
 {"g":"jazz","l":"columbia","lc":"Columbia CS 8864","n":2015,"on":1,"pr":19000,"t":1,"v":"US 1st Press · 1963","y":1963},
 {"g":"jazz","l":"mca-records","lc":"MCA Records 250 425-1","n":2016,"on":1,"pr":19000,"t":1,"v":"Europe Reissue · 1984","y":1984},
