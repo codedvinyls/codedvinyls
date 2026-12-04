@@ -215,7 +215,7 @@
 {"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2370","n":2286,"on":1,"pr":59000,"t":1,"v":"US 1st Press · 1960","y":1960},
 {"g":"classical","l":"london-records","lc":"London Records CS 6041","n":2287,"on":0,"t":1,"v":"US Reissue · 1963","y":1963},
 {"g":"classical","l":"decca","lc":"Decca SXDL 7554","n":2288,"on":0,"t":1,"v":"Germany 1st Press · 1982","y":1982},
-{"g":"classical","l":"deutsche-grammophon","lc":"Deutsche Grammophon 2530 476","n":2289,"on":1,"pr":8000,"t":1,"v":"Germany 1st Press · 1974","y":1974},
+{"g":"classical","l":"deutsche-grammophon","lc":"Deutsche Grammophon 2530 476","n":2289,"on":0,"s":1,"t":1,"v":"Germany 1st Press · 1974","y":1974},
 {"g":"classical","l":"conifer","lc":"Conifer CFC 138","n":2290,"on":0,"s":1,"t":1,"v":"UK 1st Press · 1986","y":1986},
 {"g":"classical","l":"philips","lc":"Philips 9500 066","n":2291,"on":1,"pr":17000,"t":1,"v":"Netherlands 1st Press · 1976","y":1976},
 {"g":"classical","l":"epic","lc":"EPIC LC 3154","n":2292,"on":1,"pr":19000,"t":1,"v":"US 1st Press"},
