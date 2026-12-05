@@ -124,7 +124,7 @@
 {"g":"classical","l":"westminster","lc":"Westminster XWN 18092","n":2447,"on":1,"pr":89000,"t":1,"v":"US Repress · 1956","y":1956},
 {"g":"classical","l":"westminster","lc":"Westminster XWN 18642","n":2448,"on":0,"s":1,"t":1,"v":"US 1st Press · 1957","y":1957},
 {"g":"classical","l":"westminster","lc":"Westminster WL 5212","n":2449,"on":0,"s":1,"t":1,"v":"US 1st Press · 1953","y":1953},
-{"g":"classical","l":"philips","lc":"Philips 420 187-1","n":2450,"on":1,"pr":49000,"t":1,"v":"Europe 1st Press · 1987","y":1987},
+{"g":"classical","l":"philips","lc":"Philips 420 187-1","n":2450,"on":0,"s":1,"t":1,"v":"Europe 1st Press · 1987","y":1987},
 {"g":"classical","l":"la-voix-de-son-maitre","lc":"La Voix De Son Maître FALP 544","n":2451,"on":0,"s":1,"t":1,"v":"France 1st Press · 1959","y":1959},
 {"g":"classical","l":"westminster","lc":"Westminster WN 18011","n":2452,"on":1,"pr":35000,"t":1,"v":"US 1st Press · 1955","y":1955},
 {"g":"classical","l":"disques-du-solstice","lc":"Disques Du Solstice SOL 17","n":2422,"on":1,"pr":23000,"t":1,"v":"France 1st Press · 1980","y":1980},
