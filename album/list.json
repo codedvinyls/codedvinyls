@@ -88,7 +88,7 @@
 {"g":"soul","l":"mca-records","lc":"MCA Records MCA-3071","n":2414,"on":1,"pr":10000,"t":1,"v":"US 1st Press · 1979","y":1979},
 {"l":"emi","lc":"EMI 8469-1-RL","n":2415,"on":1,"pr":15000,"t":1,"v":"US 1st Press · 1988","y":1988},
 {"g":"soul","l":"perception-records","lc":"Perception Records PLP 18","n":2416,"on":1,"pr":35000,"t":1,"v":"US 1st Press · 1971","y":1971},
-{"g":"soul","l":"power-discs","lc":"Power Discs PWR01091","n":2417,"on":1,"pr":12000,"t":1,"v":"US 1st Press · 1987","y":1987},
+{"g":"soul","l":"power-discs","lc":"Power Discs PWR01091","n":2417,"on":0,"s":1,"t":1,"v":"US 1st Press · 1987","y":1987},
 {"g":"soul","l":"epic","lc":"Epic KE 32158","n":2418,"on":1,"pr":12000,"t":1,"v":"US 1st Press · 1973","y":1973},
 {"g":"soul","l":"kalico-records","lc":"Kalico Records 0012AL","n":2419,"on":1,"pr":10000,"t":1,"v":"US 1st Press · 1984","y":1984},
 {"g":"soul","l":"motown","lc":"Motown 6229ML","n":2420,"on":1,"pr":7000,"t":1,"v":"US Repress · 1987","y":1987},
