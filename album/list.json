@@ -707,7 +707,7 @@
 {"g":"classical","l":"eterna","lc":"Eterna 8 26 326-327","n":1797,"on":0,"t":1,"v":"DDR 1st Press · 1973","y":1973},
 {"g":"classical","l":"argo","lc":"Argo ZRG 679","n":1798,"on":0,"s":1,"t":1,"v":"UK 1st Press · 1971","y":1971},
 {"g":"classical","l":"music-for-pleasure","lc":"Music For Pleasure MFP 2018","n":1799,"on":1,"pr":7000,"t":1,"v":"UK Reissue"},
-{"g":"classical","l":"telefunken","lc":"Telefunken LGX 66028","n":1800,"on":1,"pr":15000,"t":1,"v":"UK 1st Press · 1956","y":1956},
+{"g":"classical","l":"telefunken","lc":"Telefunken LGX 66028","n":1800,"on":0,"s":1,"t":1,"v":"UK 1st Press · 1956","y":1956},
 {"g":"classical","l":"omega-disk","lc":"Omega Disk OML-1009","n":1801,"on":1,"pr":12000,"t":1,"v":"US 1st Press · 1958","y":1958},
 {"g":"classical","l":"columbia","lc":"Columbia 33CX 1415","n":1748,"on":0,"s":1,"t":1,"v":"UK 1st Press · 1956","y":1956},
 {"g":"classical","l":"mcintosh-music","lc":"McIntosh Music MM 108","n":1749,"on":0,"s":1,"t":1,"v":"US 1st Press · 1955","y":1955},
