@@ -787,7 +787,7 @@
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks ML 5208","n":1754,"on":0,"t":1,"v":"US 1st Press · 1957","y":1957},
 {"g":"classical","l":"westminster","lc":"Westminster WST-14080","n":1755,"on":0,"t":1,"v":"US 1st Press · 1959","y":1959},
 {"g":"classical","l":"decca","lc":"Decca SXL 2289","n":1756,"on":0,"s":1,"t":1,"v":"UK 1st Press · 1961","y":1961},
-{"g":"classical","lc":"8 26 314","n":1757,"on":0,"s":1,"t":1,"v":"DDR 1st Press · 1973","y":1973},
+{"g":"classical","lc":"8 26 314","n":1757,"on":1,"pr":279000,"t":1,"v":"DDR 1st Press · 1973","y":1973},
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 6080","n":1758,"on":1,"pr":12000,"t":1,"v":"US Repress · 1967","y":1967},
 {"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-6066","n":1759,"on":0,"s":1,"t":1,"v":"US 1st Press · 1959","y":1959},
 {"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2125","n":1760,"on":0,"t":1,"v":"US 1st Press · 1959","y":1959},
