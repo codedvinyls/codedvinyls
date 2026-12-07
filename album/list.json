@@ -320,7 +320,7 @@
 {"g":"rock","l":"columbia","lc":"Columbia CS 9951","n":2254,"on":1,"pr":49000,"t":1,"v":"US Reissue"},
 {"l":"atco-records","lc":"ATCO Records SD 33-373","n":2255,"on":1,"pr":15000,"t":1,"v":"US 1st Press · 1971","y":1971},
 {"g":"rock","l":"arista","lc":"Arista AB 4240","n":2256,"on":1,"pr":23000,"t":1,"v":"US 1st Press · 1979","y":1979},
-{"l":"sunsplash-records","lc":"Sunsplash Records RS 8922","n":2257,"on":1,"pr":10000,"t":1,"v":"US 1st Press · 1983","y":1983},
+{"l":"sunsplash-records","lc":"Sunsplash Records RS 8922","n":2257,"on":0,"s":1,"t":1,"v":"US 1st Press · 1983","y":1983},
 {"l":"cat-production","lc":"CAT Production CAT -003","n":2258,"on":1,"pr":29000,"t":1,"v":"Sint Maarten 1st Press"},
 {"l":"columbia","lc":"Columbia FC 39877","n":2259,"on":1,"pr":13000,"t":1,"v":"US 1st Press · 1985","y":1985},
 {"l":"columbia","lc":"Columbia PC 38687","n":2260,"on":1,"pr":13000,"t":1,"v":"US 1st Press · 1983","y":1983},
