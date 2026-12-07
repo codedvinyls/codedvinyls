@@ -15,7 +15,7 @@
 {"g":"jazz","l":"blue-note","lc":"Blue Note BST 84305","n":2523,"on":1,"pr":129000,"t":1,"v":"US 1st Press · 1969","y":1969},
 {"g":"jazz","l":"original-jazz-classics","lc":"Original Jazz Classics OJC-088","n":2524,"on":1,"pr":129000,"t":1,"v":"US Reissue · 1983","y":1983},
 {"g":"jazz","l":"cti-records","lc":"CTI Records CTI 6008","n":2525,"on":1,"pr":95000,"t":1,"v":"US 1st Press · 1971","y":1971},
-{"g":"jazz","l":"verve-records","lc":"Verve Records V6-8545","n":2526,"on":1,"pr":109000,"t":1,"y":1964},
+{"g":"jazz","l":"verve-records","lc":"Verve Records V6-8545","n":2526,"on":0,"s":1,"t":1,"y":1964},
 {"g":"jazz","l":"dot-records","lc":"Dot Records DLP 25804","n":2527,"on":1,"pr":49000,"t":1,"v":"US 1st Press · 1967","y":1967},
 {"g":"jazz","l":"a-m-records","lc":"A&M Records SP-850","n":2528,"on":1,"pr":23000,"t":1,"v":"US 1st Press · 1976","y":1976},
 {"g":"jazz","l":"prestige","lc":"Prestige PRLP 7171","n":2529,"on":1,"pr":19000,"t":1,"v":"US 1st Press · 1960","y":1960},
