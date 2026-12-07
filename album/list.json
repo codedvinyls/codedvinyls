@@ -367,7 +367,7 @@
 {"g":"soul","l":"hi-records","lc":"Hi Records XSHL 32077","n":2163,"on":1,"pr":89000,"t":1,"v":"US 1st Press · 1973","y":1973},
 {"g":"soul","l":"buddah-records","lc":"Buddah Records BDS 5680","n":2164,"on":1,"pr":10000,"t":1,"v":"US 1st Press · 1976","y":1976},
 {"g":"soul","l":"polydor","lc":"Polydor PD-1-6240","n":2165,"on":0,"t":1,"v":"US 1st Press · 1979","y":1979},
-{"g":"soul","l":"blue-note","lc":"Blue Note BN-LA690-J2","n":2166,"on":0,"t":1,"y":1977},
+{"g":"soul","l":"blue-note","lc":"Blue Note BN-LA690-J2","n":2166,"on":0,"s":1,"t":1,"y":1977},
 {"g":"soul","l":"warner-bros-records","lc":"Warner Bros. Records 9 20301-0 A","n":2167,"on":1,"pr":10000,"t":1,"v":"US 1st Press · 1984","y":1984},
 {"g":"jazz","l":"verve-records","lc":"Verve Records MG V 8332","n":2139,"on":1,"pr":15000,"t":1,"v":"US 1st Press · 1959","y":1959},
 {"g":"jazz","l":"london-records","lc":"London Records LL 3495","n":2140,"on":1,"pr":12000,"t":1,"v":"US 1st Press · 1967","y":1967},
