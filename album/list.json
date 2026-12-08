@@ -1453,7 +1453,7 @@
 {"g":"classical","l":"concert-arts","lc":"Concert Arts MM522","n":56,"on":1,"pr":12000,"t":1,"v":"US 1st Press · 1972","y":1972},
 {"g":"classical","l":"philips","lc":"Philips 6500 415","n":38,"on":0,"s":1,"t":1,"v":"Netherlands 1st Press · 1973","y":1973},
 {"g":"classical","l":"philips","lc":"Philips 6500 285","n":40,"on":0,"s":1,"t":1,"v":"Netherlands 1st Press · 1972","y":1972},
-{"g":"classical","l":"philips","lc":"Philips 6500 284","n":42,"on":1,"pr":17000,"t":1,"v":"Netherlands 1st Press · 1973","y":1973},
+{"g":"classical","l":"philips","lc":"Philips 6500 284","n":42,"on":0,"s":1,"t":1,"v":"Netherlands 1st Press · 1973","y":1973},
 {"g":"classical","l":"capitol-records","lc":"Capitol Records P8367","n":48,"on":1,"pr":19000,"t":1,"v":"US 1st Press · 1957","y":1957},
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 6408","n":46,"on":1,"pr":12000,"t":1,"v":"US Reissue · 1971","y":1971},
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 6538","n":36,"on":0,"t":1,"v":"US Repress · 1965","y":1965},
