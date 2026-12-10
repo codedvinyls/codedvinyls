@@ -1453,7 +1453,7 @@
 {"g":"classical","l":"eterna","lc":"ETERNA 8 27 577-581","n":13,"on":1,"pr":109000,"t":1,"v":"DDR 1st Press · 1982","y":1982},
 {"g":"classical","l":"columbia","lc":"Columbia SAX2381-84","n":1,"on":0,"s":1,"t":1,"v":"UK 1st Press · 1961","y":1961},
 {"g":"classical","l":"telefunken","lc":"Telefunken 6.35247 HD","n":16,"on":1,"pr":79000,"t":1,"v":"Germany 1st Press · 1974","y":1974},
-{"g":"classical","l":"london-records","lc":"London Records OSA 1309","n":19,"on":1,"pr":59000,"t":1,"v":"US 1st Press · 1959","y":1959},
+{"g":"classical","l":"london-records","lc":"London Records OSA 1309","n":19,"on":0,"s":1,"t":1,"v":"US 1st Press · 1959","y":1959},
 {"g":"classical","l":"decca","lc":"Decca SXL 2160-1-2","n":4,"on":1,"pr":689000,"t":1,"v":"UK 1st Press · 1959","y":1959},
 {"g":"classical","l":"archiv-produktion","lc":"Archiv Produktion 2723 080","n":25,"on":1,"pr":59000,"t":1,"y":1973},
 {"g":"classical","l":"la-voix-de-son-maitre","lc":"La Voix De Son Maître 2C 191-11651/4","n":7,"on":0,"s":1,"t":1,"v":"France 1st Press · 1971","y":1971},
