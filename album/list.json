@@ -1230,7 +1230,7 @@
 {"l":"asylum-records","lc":"Asylum Records 6E-162","n":1332,"on":1,"pr":89000,"t":1,"v":"US 1st Press · 1978","y":1978},
 {"g":"rock","l":"warner-bros-records","lc":"Warner Bros. Records 9 W1-25264","n":1333,"on":1,"pr":45000,"t":1,"v":"US 1st Press · 1985","y":1985},
 {"g":"rock","l":"united-artists-records","lc":"United Artists Records UA-LA013-G2","n":1334,"on":1,"pr":29000,"t":1,"v":"US 1st Press · 1973","y":1973},
-{"g":"rock","l":"rso","lc":"RSO RS-2-4202","n":1335,"on":1,"pr":29000,"t":1,"v":"US 1st Press · 1980","y":1980},
+{"g":"rock","l":"rso","lc":"RSO RS-2-4202","n":1335,"on":0,"s":1,"t":1,"v":"US 1st Press · 1980","y":1980},
 {"l":"blue-thumb-records","lc":"Blue Thumb Records BTS 32","n":1336,"on":1,"pr":23000,"t":1,"v":"US 1st Press · 1971","y":1971},
 {"g":"rock","l":"shelter-records","lc":"Shelter Records SR2107","n":1337,"on":1,"pr":79000,"t":1,"v":"US 1st Press · 1974","y":1974},
 {"g":"rock","l":"reprise-records","lc":"Reprise Records MS 2065","n":1338,"on":0,"s":1,"t":1,"v":"US 1st Press · 1972","y":1972},
