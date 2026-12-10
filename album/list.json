@@ -826,7 +826,7 @@
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 6016","n":1769,"on":1,"pr":12000,"t":1,"v":"US Reissue"},
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 6043","n":1770,"on":1,"pr":15000,"t":1,"v":"US Reissue · 1962","y":1962},
 {"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2234","n":1771,"on":1,"pr":49000,"t":1,"v":"US 1st Press · 1958","y":1958},
-{"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2455","n":1772,"on":1,"pr":19000,"t":1,"v":"US 1st Press · 1960","y":1960},
+{"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2455","n":1772,"on":0,"s":1,"t":1,"v":"US 1st Press · 1960","y":1960},
 {"g":"jazz","l":"verve-records","lc":"Verve Records MGV-8004","n":1582,"on":1,"pr":79000,"t":1,"v":"US Reissue · 1957","y":1957},
 {"g":"jazz","l":"atlantic","lc":"Atlantic SD 1382","n":1735,"on":1,"pr":59000,"t":1,"v":"US Reissue · 1976","y":1976},
 {"g":"jazz","l":"original-jazz-classics","lc":"Original Jazz Classics OJC 029","n":1736,"on":1,"pr":49000,"t":1,"v":"Germany Reissue · 1982","y":1982},
