@@ -823,7 +823,7 @@
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 6118","n":1766,"on":0,"t":1,"v":"US 1st Press · 1959","y":1959},
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 7096","n":1767,"on":0,"t":1,"v":"US Reissue · 1965","y":1965},
 {"g":"classical","l":"deutsche-grammophon","lc":"Deutsche Grammophon SLPM 138 707","n":1768,"on":1,"pr":8000,"t":1,"v":"Germany Reissue · 1966","y":1966},
-{"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 6016","n":1769,"on":1,"pr":12000,"t":1,"v":"US Reissue"},
+{"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 6016","n":1769,"on":0,"s":1,"t":1,"v":"US Reissue"},
 {"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks MS 6043","n":1770,"on":1,"pr":15000,"t":1,"v":"US Reissue · 1962","y":1962},
 {"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2234","n":1771,"on":1,"pr":49000,"t":1,"v":"US 1st Press · 1958","y":1958},
 {"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2455","n":1772,"on":0,"s":1,"t":1,"v":"US 1st Press · 1960","y":1960},
