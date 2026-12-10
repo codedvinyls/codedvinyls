@@ -290,7 +290,7 @@
 {"g":"classical","l":"telarc","lc":"Telarc DG-10039","n":2268,"on":0,"t":1,"v":"US Repress · 1983","y":1983},
 {"g":"classical","l":"telarc","lc":"Telarc DG-10055","n":2269,"on":0,"t":1,"v":"US 1st Press · 1981","y":1981},
 {"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2419","n":2270,"on":0,"t":1,"v":"US 1st Press · 1960","y":1960},
-{"g":"classical","l":"decca","lc":"Decca DL710137","n":2271,"on":1,"pr":12000,"t":1,"v":"US 1st Press · 1967","y":1967},
+{"g":"classical","l":"decca","lc":"Decca DL710137","n":2271,"on":0,"s":1,"t":1,"v":"US 1st Press · 1967","y":1967},
 {"g":"classical","l":"deutsche-grammophon","lc":"Deutsche Grammophon 2532 006","n":2272,"on":1,"pr":12000,"t":1,"v":"Germany 1st Press · 1980","y":1980},
 {"g":"classical","l":"capitol-records","lc":"Capitol Records SP8540","n":2273,"on":1,"pr":19000,"t":1,"v":"US 1st Press · 1961","y":1961},
 {"g":"classical","l":"westminster","lc":"Westminster WP 6062","n":2274,"on":1,"pr":25000,"t":1,"v":"US 1st Press"},
