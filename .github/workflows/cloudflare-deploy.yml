@@ -15,8 +15,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      # 261214 GPT 검수 — 이 실행을 일으킨 커밋이 아니라 지금 main 끝을 배포한다(옛 실행 재실행 · 다른 ref 수동 실행이
+      # 최신을 덮지 않게). 동시 실행 그룹(하나씩)과 합쳐 마지막 배포 = 최신 main.
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 1
           lfs: false
       - uses: actions/setup-node@v4
