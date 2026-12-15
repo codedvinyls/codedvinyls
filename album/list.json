@@ -1413,7 +1413,7 @@
 {"g":"rock","l":"island-records","lc":"Island Records 90571-1","n":1246,"on":1,"pr":15000,"t":1,"v":"US 1st Press · 1987","y":1987},
 {"g":"rock","l":"united-artists-records","lc":"United Artists Records UAG 30199","n":1247,"on":0,"t":1,"v":"UK 1st Press · 1978","y":1978},
 {"g":"jazz","l":"contemporary-records","lc":"Contemporary Records M3563","n":1156,"on":0,"s":1,"t":1,"v":"US 1st Press · 1959","y":1959},
-{"g":"jazz","l":"verve-records","lc":"Verve Records MGV 8188-2","n":1157,"on":1,"pr":59000,"t":1,"v":"US Reissue · 1957","y":1957},
+{"g":"jazz","l":"verve-records","lc":"Verve Records MGV 8188-2","n":1157,"on":0,"s":1,"t":1,"v":"US Reissue · 1957","y":1957},
 {"g":"jazz","l":"milestone","lc":"Milestone MSP-9045","n":1158,"on":0,"s":1,"t":1,"v":"US 1st Press · 1973","y":1973},
 {"g":"jazz","l":"blue-note","lc":"Blue Note BN-LA-532-H2","n":1159,"on":0,"t":1,"v":"US Reissue · 1975","y":1975},
 {"g":"jazz","l":"argo","lc":"Argo LPS-691","n":1160,"on":0,"s":1,"t":1,"v":"US 1st Press · 1962","y":1962},
