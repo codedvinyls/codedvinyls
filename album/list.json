@@ -1650,7 +1650,7 @@
 {"g":"rock","l":"united-artists-records","lc":"United Artists Records UXS-80","n":1005,"on":1,"pr":29000,"t":1,"v":"US 1st Press · 1971","y":1971},
 {"g":"rock","l":"charisma","lc":"Charisma CHC 23","n":1006,"on":1,"pr":25000,"t":1,"v":"UK Reissue · 1984","y":1984},
 {"g":"rock","l":"atlantic","lc":"Atlantic SD 7263","n":1007,"on":1,"pr":39000,"t":1,"v":"US Repress · 1973","y":1973},
-{"g":"rock","l":"reprise-records","lc":"Reprise Records RS 6430","n":1008,"on":1,"pr":23000,"t":1,"v":"US 1st Press · 1971","y":1971},
+{"g":"rock","l":"reprise-records","lc":"Reprise Records RS 6430","n":1008,"on":0,"s":1,"t":1,"v":"US 1st Press · 1971","y":1971},
 {"g":"rock","l":"vanguard","lc":"Vanguard VRS-9157","n":1009,"on":1,"pr":29000,"t":1,"v":"US 1st Press · 1965","y":1965},
 {"g":"rock","l":"sire","lc":"Sire SASD-7522","n":1010,"on":1,"pr":29000,"t":1,"v":"US Reissue · 1976","y":1976},
 {"g":"rock","l":"atco-records","lc":"ATCO Records SD 38-118","n":1011,"on":1,"pr":29000,"t":1,"v":"US 1st Press · 1979","y":1979},
