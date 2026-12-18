@@ -1,0 +1,61 @@
+/* CODEDVINYLS 앨범 목록 v3 — 분류 나무 · 필터 다섯 칸 (2026-12-10 · 스위치 CV_SITE_ALBUM_TREE · 꺼짐 기본 — 켜짐일 때만 cv3-album.css 뒤에 건다)
+   마크업 = _tools/site_album_tree.py(rail_html) · _tools/site_album_v3.py(_rail_tree) · 동작 = assets/cv3-album-tree.js.
+   기준 = cv3-album.css 와 같은 토큰(--cv3-…) · 상자 칩 0 · 굵은 글자 0 · 노랑 0 · 고른 것 = 잉크 밑줄(감도 S55-2 · S55-4) · 전환 · 그림자 · 둥근 모서리 0.
+   가지 · 칸 값 옆 수 = 숫자만 · 이름 오른쪽 끝 맞춤 · 같은 크기 · 같은 굵기. */
+
+/* ── 왼쪽 단 다섯 칸 ── */
+.cv3-ax{display:block;margin:var(--cv3-s5) 0 0;padding:0}
+.cv3-ax .cv3-k{display:block;margin-bottom:var(--cv3-s2);font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
+.cv3-tree,.cv3-tree ul,.cv3-ul{margin:0;padding:0;list-style:none}
+.cv3-tree ul{margin:0 0 0 var(--cv3-s3)}
+.cv3-tree li,.cv3-ul li{margin:0;padding:0}
+.cv3-tree button,.cv3-ul button{display:flex;align-items:baseline;justify-content:space-between;gap:var(--cv3-s3);width:100%;padding:var(--cv3-s1) 0;
+  font-size:var(--cv3-ui);line-height:1.4;color:var(--cv3-muted);text-align:left}
+.cv3-tn{min-width:0;box-shadow:none}
+.cv3-tc{flex:none;min-width:2ch;font-size:var(--cv3-ui);font-weight:400;font-variant-numeric:tabular-nums;text-align:right;color:var(--cv3-muted)}
+.cv3-tree button[aria-pressed="true"],.cv3-ul button[aria-pressed="true"]{color:var(--cv3-ink)}
+.cv3-tree button[aria-pressed="true"] .cv3-tn,.cv3-ul button[aria-pressed="true"] .cv3-tn{box-shadow:inset 0 -1px 0 var(--cv3-ink)}
+.cv3-tree button[aria-disabled="true"],.cv3-ul button[aria-disabled="true"]{color:var(--cv3-line);cursor:default}
+.cv3-tree button[aria-disabled="true"] .cv3-tc,.cv3-ul button[aria-disabled="true"] .cv3-tc{color:var(--cv3-line)}
+
+/* ── 고른 조건 줄(목록 위) ── 머리 글자 0 · 칩 = 이름 + × */
+.cv3-sl{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 var(--cv3-s3);margin:0 0 var(--cv3-s4);padding:0}
+.cv3-sl[hidden]{display:none}
+.cv3-xs{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 var(--cv3-s3)}
+.cv3-xc{display:inline-flex;align-items:baseline;gap:var(--cv3-s1);padding:var(--cv3-s1) 0;font-size:var(--cv3-ui);line-height:1.4;color:var(--cv3-ink);white-space:nowrap}
+.cv3-xn{box-shadow:inset 0 -1px 0 var(--cv3-ink)}
+.cv3-xx{font-size:var(--cv3-sm);color:var(--cv3-muted)}
+.cv3-sw{display:inline-flex;gap:var(--cv3-s3)}
+.cv3-sw button{padding:var(--cv3-s1) 0;font-size:var(--cv3-ui);line-height:1.4;color:var(--cv3-muted)}
+.cv3-sw button[aria-pressed="true"]{color:var(--cv3-ink);box-shadow:inset 0 -1px 0 var(--cv3-ink)}
+.cv3-sw button[aria-disabled="true"]{color:var(--cv3-line);cursor:default}
+
+/* 긴 나무 = 이름 칸이 목록을 따라 내려올 때 화면보다 길면 안에서 넘긴다 */
+@media (min-width:1200px){
+  .cv3-list .cv3-rail{max-height:calc(100vh - var(--cv3-s5) * 2);overflow-y:auto;overscroll-behavior:contain;padding-bottom:var(--cv3-s5)}
+}
+
+/* ── 601 ~ 1199 ── 한 열 · 나무는 그대로 아래로 · 레이블 · 국가 = 반반 */
+@media (max-width:1199px){
+  .cv3-ax{margin-top:var(--cv3-s3)}
+  .cv3-ax.cv3-flt{display:inline-flex;margin-top:var(--cv3-s3)}
+  .cv3-sht,.cv3-shx,.cv3-shh{display:none}
+}
+
+/* ── 600 이하(휴대폰) ── 다섯 칸을 한 장 시트로(같은 칸 · 같은 순서) */
+.cv3-sht,.cv3-shx,.cv3-shh{display:none}
+@media (max-width:600px){
+  .cv3-list .cv3-sht{display:block;margin:var(--cv3-s3) 0 0;padding:var(--cv3-s1) 0;font-size:var(--cv3-ui);line-height:1.4;box-shadow:inset 0 -1px 0 var(--cv3-ink)}
+  .cv3-list .cv3-sht[hidden]{display:none !important}
+  .cv3-sheet{display:none}
+  .cv3-sheet-open .cv3-sheet{display:block;position:fixed;left:0;right:0;bottom:0;top:var(--cv3-s5);z-index:40;overflow-y:auto;
+    box-sizing:border-box;padding:var(--cv3-s4) var(--cv3-m) var(--cv3-s7);background:var(--cv3-paper);color:var(--cv3-ink);
+    border-top:1px solid var(--cv3-ink)}
+  .cv3-sheet .cv3-shh{display:flex;justify-content:space-between;align-items:baseline;position:sticky;top:0;margin:0 0 var(--cv3-s3);padding:var(--cv3-s1) 0;
+    font-size:var(--cv3-ui);line-height:1.4;background:var(--cv3-paper);box-shadow:inset 0 -1px 0 var(--cv3-ink)}
+  .cv3-sheet .cv3-shn{font-weight:400}
+  .cv3-sheet .cv3-shx{display:block;margin:0;padding:0;font-size:inherit;line-height:inherit}
+  .cv3-sheet .cv3-shx[hidden]{display:none !important}
+  .cv3-sheet .cv3-ax:first-of-type{margin-top:0}
+  .cv3-ax.cv3-flt.cv3-half{display:flex;width:100%}
+}
