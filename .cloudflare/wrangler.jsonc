@@ -6,6 +6,8 @@
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "preview_urls": false,
+  // 261214 대표 D-H2 「셋 다 끄기」 — Workers 로그(방문자 IP · 주소 기록) 끔(법무 판정 Q5-c)
+  "observability": { "enabled": false },
   "assets": {
     "directory": "..",
     "binding": "ASSETS",
