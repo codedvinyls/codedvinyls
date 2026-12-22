@@ -1210,7 +1210,7 @@
 {"b":[0,15],"c":0,"g":"jazz","l":"columbia","lc":"Columbia CL 1079","n":1468,"on":1,"pr":23000,"t":1,"v":"US 1st Press · 1957","y":1957},
 {"b":[0,15,16],"c":0,"g":"jazz","l":"capitol-records","lc":"Capitol Records T1793","n":1469,"on":1,"pr":25000,"t":1,"v":"US 1st Press · 1962","y":1962},
 {"b":[0,15],"c":0,"g":"jazz","l":"liberty","lc":"Liberty LST-7392","n":1470,"on":1,"pr":45000,"t":1,"v":"US 1st Press · 1965","y":1965},
-{"b":[0,12,13,15],"c":0,"g":"jazz","l":"mca-records-29040-impulse","lc":"MCA Records – 29040, Impulse! AS 74","n":1471,"on":1,"pr":29000,"t":1,"v":"US Reissue · 1980","y":1980},
+{"b":[0,12,13,15],"c":0,"g":"jazz","l":"mca-records","lc":"MCA Records – 29040, Impulse! AS 74","n":1471,"on":1,"pr":29000,"t":1,"v":"US Reissue · 1980","y":1980},
 {"b":[0,1],"c":0,"g":"jazz","l":"pablo-records","lc":"Pablo Records 2308 203","n":1472,"on":1,"pr":25000,"t":1,"v":"US 1st Press · 1977","y":1977},
 {"b":[0],"c":0,"g":"jazz","l":"riverside-records","lc":"Riverside Records RLP 9402","n":1473,"on":1,"pr":29000,"t":1,"v":"US 1st Press · 1962","y":1962},
 {"b":[0,1,2],"c":0,"g":"jazz","l":"coral","lc":"Coral CRL 57173","n":1474,"on":1,"pr":29000,"t":1,"v":"US 1st Press · 1957","y":1957},
