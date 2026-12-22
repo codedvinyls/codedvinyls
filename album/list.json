@@ -533,7 +533,7 @@
 {"b":[45],"c":3,"l":"cbs","lc":"CBS CBS 64909","n":2191,"on":1,"pr":7000,"t":1,"v":"France 1st Press · 1972","y":1972},
 {"b":[44],"c":1,"l":"mooncrest","lc":"Mooncrest CREST 9","n":2192,"on":1,"pr":15000,"t":1,"v":"UK Reissue · 1976","y":1976},
 {"b":[44],"c":0,"l":"island-records","lc":"Island Records SW 9327","n":2193,"on":0,"s":1,"t":1,"v":"US 1st Press · 1973","y":1973},
-{"b":[17,22],"c":0,"l":"columbia","lc":"Columbia CS 9781","n":2194,"on":1,"pr":35000,"t":1,"v":"US 1st Press · 1969","y":1969},
+{"b":[17,22],"c":0,"l":"columbia","lc":"Columbia CS 9781","n":2194,"on":0,"s":1,"t":1,"v":"US 1st Press · 1969","y":1969},
 {"b":[17,22],"c":0,"g":"rock","l":"london-records","lc":"London Records PS 573","n":2195,"on":1,"pr":39000,"t":1,"v":"US 1st Press · 1970","y":1970},
 {"b":[17,30],"c":0,"l":"watt","lc":"WATT WATT/ 4","n":2196,"on":1,"pr":59000,"t":1,"v":"US 1st Press · 1976","y":1976},
 {"b":[0,15],"c":0,"g":"jazz","l":"fantasy","lc":"Fantasy F-9489","n":2104,"on":1,"pr":59000,"t":1,"v":"US 1st Press · 1975","y":1975},
