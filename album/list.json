@@ -656,7 +656,7 @@
 {"b":[0,14],"c":0,"g":"jazz","l":"verve-records","lc":"Verve Records V-8492","n":2022,"on":1,"pr":12000,"t":1,"v":"US 1st Press · 1962","y":1962},
 {"b":[0,16],"c":0,"g":"jazz","l":"rca-victor","lc":"RCA Victor LSP-2198","n":2023,"on":1,"pr":29000,"t":1,"v":"US 1st Press · 1960","y":1960},
 {"b":[0,4],"c":0,"g":"jazz","l":"mercury","lc":"Mercury MG-21011","n":2024,"on":0,"s":1,"t":1,"v":"US 1st Press · 1965","y":1965},
-{"b":[45],"c":0,"l":"united-artists-records","lc":"United Artists Records UAS 6276","n":2025,"on":1,"pr":35000,"t":1,"v":"US 1st Press · 1963","y":1963},
+{"b":[45],"c":0,"l":"united-artists-records","lc":"United Artists Records UAS 6276","n":2025,"on":0,"s":1,"t":1,"v":"US 1st Press · 1963","y":1963},
 {"b":[0,12],"c":0,"g":"jazz","l":"rca-victor","lc":"RCA Victor LSP-2104","n":2026,"on":1,"pr":15000,"t":1,"v":"US 1st Press · 1960","y":1960},
 {"b":[0,14],"c":15,"g":"jazz","l":"rca-victor","lc":"RCA Victor NL-45906","n":2027,"on":1,"pr":10000,"t":1,"v":"Spain Reissue · 1984","y":1984},
 {"b":[0,16],"c":0,"g":"jazz","l":"rca-victor","lc":"RCA Victor LPM-3428","n":2028,"on":1,"pr":25000,"t":1,"v":"US 1st Press · 1965","y":1965},
