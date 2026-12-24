@@ -219,7 +219,7 @@
 {"b":[35,37],"c":1,"g":"classical","l":"decca","lc":"Decca LXT 5373","n":2460,"on":1,"pr":39000,"t":1,"v":"UK Reissue · 1957","y":1957},
 {"b":[35],"c":2,"g":"classical","l":"emi-classics","lc":"EMI Classics 7 54302 1","n":2461,"on":0,"s":1,"t":1,"v":"Germany 1st Press · 1991","y":1991},
 {"b":[35,37],"c":1,"g":"classical","l":"decca","lc":"Decca SXL 2155","n":2462,"on":1,"pr":1090000,"t":1,"v":"UK 1st Press · 1960","y":1960},
-{"b":[35,38],"c":1,"g":"classical","l":"decca","lc":"Decca SXL 2260","n":2463,"on":1,"pr":549000,"t":1,"v":"UK 1st Press · 1961","y":1961},
+{"b":[35,38],"c":1,"g":"classical","l":"decca","lc":"Decca SXL 2260","n":2463,"on":0,"s":1,"t":1,"v":"UK 1st Press · 1961","y":1961},
 {"b":[35,37],"c":1,"g":"classical","l":"decca","lc":"Decca SXL 6291","n":2464,"on":1,"pr":25000,"t":1,"v":"UK Reissue"},
 {"b":[35],"c":1,"g":"classical","l":"decca","lc":"Decca SXL 6018","n":2465,"on":1,"pr":199000,"t":1,"v":"UK 1st Press · 1962","y":1962},
 {"b":[35],"c":1,"g":"classical","l":"columbia","lc":"Columbia 33CX 1829","n":2466,"on":1,"pr":109000,"t":1,"v":"UK 1st Press · 1963","y":1963},
