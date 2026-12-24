@@ -1152,7 +1152,7 @@
 {"b":[35],"c":6,"g":"classical","l":"label","lc":"Мелодия М10-45921","n":1505,"on":0,"t":1,"v":"USSR 1st Press · 1984","y":1984},
 {"b":[35],"c":6,"g":"classical","l":"label","lc":"Мелодия 33 С 10—05079-80","n":1506,"on":0,"t":1,"v":"USSR 1st Press · 1974","y":1974},
 {"b":[35,38],"c":6,"g":"classical","l":"label","lc":"Мелодия C 10—17429-30","n":1507,"on":0,"t":1,"v":"USSR 1st Press · 1982","y":1982},
-{"b":[35,37],"c":0,"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks ML 4550","n":1508,"on":1,"pr":15000,"t":1,"v":"US Reissue · 1952","y":1952},
+{"b":[35,37],"c":0,"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks ML 4550","n":1508,"on":0,"s":1,"t":1,"v":"US Reissue · 1952","y":1952},
 {"b":[35,36],"c":0,"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LM-1818","n":1509,"on":1,"pr":7000,"t":1,"v":"US Reissue · 1959","y":1959},
 {"b":[35,38],"c":0,"g":"classical","l":"mercury","lc":"Mercury SR90002","n":1510,"on":0,"s":1,"t":1,"v":"US Reissue"},
 {"b":[35],"c":2,"g":"classical","l":"archive-production","lc":"Archive Production 14070 APM","n":1511,"on":1,"pr":19000,"t":1,"v":"Germany Repress · 1957","y":1957},
