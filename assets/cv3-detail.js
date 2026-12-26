@@ -8,13 +8,14 @@
   var vw = document.querySelector('.cv3-vw[data-photos]');
   if (!vw) return;
   var bs = [].slice.call(vw.querySelectorAll('.cv3-thumbs button'));
-  var a = vw.querySelector('.cv3-zoom'), im = a && a.querySelector('img'), cnt = vw.querySelector('.cv3-scnt'), i = 0;
+  var a = vw.querySelector('.cv3-zoom'), im = a && a.querySelector('img'), cnt = vw.querySelector('.cv3-scnt'), i = 0, alt0 = im ? im.alt : '';
   if (!im || bs.length < 2) return;
   function go(k) {
     i = (k + bs.length) % bs.length;
     var src = bs[i].getAttribute('data-src');
     im.removeAttribute('srcset');
     im.src = src;
+    im.alt = i ? bs[i].querySelector('img').alt : alt0;
     a.href = src;
     bs.forEach(function (b, j) { b.setAttribute('aria-current', j === i ? 'true' : 'false'); });
     if (cnt) cnt.textContent = (i + 1) + ' / ' + bs.length;
