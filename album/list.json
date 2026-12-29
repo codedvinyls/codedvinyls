@@ -154,7 +154,7 @@
 {"b":[0,7],"c":0,"g":"jazz","l":"blue-note","lc":"Blue Note BN-LA460-H2","n":2521,"on":1,"pl":"s","pr":109000,"t":1,"v":"US 1st Press · 1976","y":1976},
 {"b":[0,7],"c":0,"g":"jazz","l":"blue-note","lc":"Blue Note BN-LA457-H2","n":2522,"on":1,"pl":"s","pr":139000,"t":1,"v":"US 1st Press · 1975","y":1975},
 {"b":[0,7],"c":0,"g":"jazz","l":"blue-note","lc":"Blue Note BST 84305","n":2523,"on":1,"pl":"s","pr":129000,"t":1,"v":"US 1st Press · 1969","y":1969},
-{"b":[0,7],"c":0,"g":"jazz","l":"original-jazz-classics","lc":"Original Jazz Classics OJC-088","n":2524,"on":1,"pl":"s","pr":129000,"t":1,"v":"US Reissue · 1983","y":1983},
+{"b":[0,7],"c":0,"g":"jazz","l":"original-jazz-classics","lc":"Original Jazz Classics OJC-088","n":2524,"on":0,"s":1,"t":1,"v":"US Reissue · 1983","y":1983},
 {"b":[0,12],"c":0,"g":"jazz","l":"cti-records","lc":"CTI Records CTI 6008","n":2525,"on":1,"pl":"s","pr":95000,"t":1,"v":"US 1st Press · 1971","y":1971},
 {"b":[0,12,13],"c":0,"g":"jazz","l":"verve-records","lc":"Verve Records V6-8545","n":2526,"on":0,"s":1,"t":1,"y":1964},
 {"b":[0,12,13],"c":0,"g":"jazz","l":"dot-records","lc":"Dot Records DLP 25804","n":2527,"on":1,"pl":"s","pr":49000,"t":1,"v":"US 1st Press · 1967","y":1967},
