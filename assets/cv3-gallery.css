@@ -160,8 +160,24 @@ body.cv3-gal .cv3-card .cv3-pr .cv3-ch{font-size:var(--cv3-sm)}
 /* ══ 앨범 쪽 ══ 자켓 = 종이 위 720(받침 0) + 정보 칸 · 사이 64 · 가격 40 / 30 · 사는 단추 48(시안 CSS_AL2 .top · .deal .price · .buy) */
 body.cv3-gal .cv3-stage{display:block;height:auto;aspect-ratio:auto}
 body.cv3-gal .cv3-stage .cv3-zoom{width:100%;height:auto;max-width:none;aspect-ratio:1 / 1}
-body.cv3-gal .cv3-scnt{position:static;margin-top:var(--cv3-s2);text-align:right}   /* 사진 수 = 자켓 위가 아니라 그 아래 줄 — 시안 없음 */
-@media (min-width:601px){body.cv3-gal .cv3-scnt{display:block}}
+body.cv3-gal .cv3-scnt{position:static;display:block;margin-top:var(--cv3-s2);text-align:right;font-variant-numeric:tabular-nums}   /* 사진 수 = 자켓 위가 아니라 그 아래 줄(휴대폰도) — 시안 없음 */
+/* 밀어서 넘기는 칸(★261229 dg-1490) — 화살표도 자켓 위가 아니라 종이 위에만 선다: 601 이상 = 자켓 아래 수 줄에 「← 1 / 5 →」 /
+   앨범 쪽(main.cv3-gpd) 1200 이상 = 자켓 양옆 여백 64 의 한가운데(8 + 48 + 8 · 높이는 자켓의 가운데 → 낮은 화면에서도 첫 화면 안) / 600 이하 = 없음(손가락).
+   목록에 겹쳐 띄운 조각(main 이 아님)은 폭이 좁아 늘 수 줄 꼴이다 */
+@media (min-width:601px){
+  body.cv3-gal .cv3-vw[data-photos] .cv3-stage{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end}
+  body.cv3-gal .cv3-pics{flex:0 0 100%}
+  body.cv3-gal .cv3-vw[data-photos] .cv3-scnt{min-width:3em;margin:0;text-align:center}   /* 「9 / 10」 → 「10 / 10」 에서도 ← 가 움직이지 않게 */
+  body.cv3-gal .cv3-pgo{position:static;margin:0}
+  body.cv3-gal .cv3-pgo-n{margin-right:calc(-1 * (var(--cv3-s2) + var(--cv3-s1)))}
+}
+@media (min-width:1200px){
+  body.cv3-gal main.cv3-gpd .cv3-vw[data-photos] .cv3-stage{display:block}
+  body.cv3-gal main.cv3-gpd .cv3-vw[data-photos] .cv3-scnt{margin-top:var(--cv3-s2);text-align:right}
+  body.cv3-gal main.cv3-gpd .cv3-pgo{position:absolute;bottom:calc(var(--cv3-s2) + 1.4 * var(--cv3-sm));margin:auto 0}
+  body.cv3-gal main.cv3-gpd .cv3-pgo-p{left:calc(-1 * (var(--cv3-s6) + var(--cv3-s2)))}
+  body.cv3-gal main.cv3-gpd .cv3-pgo-n{right:calc(-1 * (var(--cv3-s6) + var(--cv3-s2)))}
+}
 body.cv3-gal .cv3-pd .cv3-price{font-size:var(--cv3-d2);line-height:1.2;letter-spacing:-.01em;font-variant-numeric:tabular-nums lining-nums}
 body.cv3-gal .cv3-pd .cv3-buy{height:48px}
 @media (min-width:1200px){
@@ -172,6 +188,8 @@ body.cv3-gal .cv3-pd .cv3-buy{height:48px}
 @media (max-width:600px){
   body.cv3-gal .cv3-vw{margin:0 calc(-1 * var(--cv3-m))}
   body.cv3-gal .cv3-thumbs{padding:0 var(--cv3-m)}
+  body.cv3-gal .cv3-scnt{padding-right:var(--cv3-m)}
+  body.cv3-gal .cv3-pgo{display:none}
 }
 
 /* ════════ 2단(2026-11-27) — 홈 구조 · 주간 입고 벽 · 저널 글 머리 ════════
@@ -294,13 +312,20 @@ body.cv3-gal .cv3-tn{min-width:0;overflow-wrap:anywhere}
 body.cv3-gal .cv3-gpd .cv3-thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--cv3-s3);margin-top:var(--cv3-s3)}
 body.cv3-gal .cv3-gpd .cv3-thumbs button{width:auto;height:auto;aspect-ratio:1 / 1}
 body.cv3-gal .cv3-gpd .cv3-thumbs button img{height:100%}
+@media (min-width:601px) and (max-width:1199px){body.cv3-gal .cv3-gpd .cv3-thumbs{margin-top:0}}   /* 위의 수 줄이 48 높이라 그 안에 숨이 있다 */
 @media (min-width:1200px){
   body.cv3-gal .cv3-dg{grid-template-columns:minmax(0,720fr) minmax(0,528fr);column-gap:var(--cv3-s7)}
 }
 @media (max-width:600px){
   body.cv3-gal .cv3-dg{margin-top:var(--cv3-s5)}
   body.cv3-gal .cv3-trk{grid-template-columns:minmax(0,1fr)}
-  body.cv3-gal .cv3-gpd .cv3-thumbs{gap:var(--cv3-s2);grid-auto-flow:row;grid-auto-columns:auto}
+  /* ★261229 휴대폰 = 늘 한 줄. 6장까지 = 여섯 칸이 폭에 딱 맞는다 · 7장부터 = 옆으로 밀리는 줄, 일곱째가 반쯤 보인다(지금 장은 스크립트가 줄 가운데로 데려온다) */
+  body.cv3-gal .cv3-gpd .cv3-thumbs{display:flex;flex-wrap:nowrap;gap:var(--cv3-s2);margin-top:var(--cv3-s2);
+    overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:none}
+  body.cv3-gal .cv3-gpd .cv3-thumbs::-webkit-scrollbar{display:none}
+  body.cv3-gal .cv3-gpd .cv3-thumbs button{flex:0 0 calc((100% - 5 * var(--cv3-s2)) / 6)}
+  body.cv3-gal .cv3-gpd .cv3-thumbs button:first-child:nth-last-child(n + 7),
+  body.cv3-gal .cv3-gpd .cv3-thumbs button:first-child:nth-last-child(n + 7) ~ button{flex-basis:calc((100% + var(--cv3-m) - 6 * var(--cv3-s2)) / 6.5)}
 }
 
 /* ════════ 3b(2026-11-27) — PC 레이아웃: 화면 높이에 맞추는 두 자리 ════════
