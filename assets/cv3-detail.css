@@ -62,6 +62,7 @@
 .cv3-story{margin-top:var(--cv3-s4);padding-top:var(--cv3-s4);border-top:1px solid var(--cv3-line)}
 .cv3-note p{font-size:var(--cv3-body);line-height:1.7}
 .cv3-note p + p{margin-top:var(--cv3-s3)}
+.cv3-note .nb{white-space:nowrap}
 .cv3-lisq{display:flex;gap:var(--cv3-s3);align-items:baseline;font-size:var(--cv3-ui);line-height:1.6}
 .cv3-note + .cv3-lisq{margin-top:var(--cv3-s3)}
 .cv3-kk{flex:0 0 auto;font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
