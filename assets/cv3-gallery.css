@@ -355,7 +355,6 @@ body.cv3-gal .cv3-gjump{display:none}
   body.cv3-gal .cv3-gflow .cv3-card{position:relative;padding-top:var(--cv3-s5)}
   body.cv3-gal .cv3-gflow .cv3-card > .cv3-sgrp-h{position:absolute;left:0;top:0;max-width:100%;margin:0;overflow:hidden;white-space:nowrap;scroll-margin-top:var(--cv3-s4)}
   body.cv3-gal .cv3-gflow .cv3-card > .cv3-sgrp-h .cv3-sgk{min-width:0;overflow:hidden;text-overflow:ellipsis}
-  body.cv3-gal .cv3-gflow .cv3-card > .cv3-sgrp-h .cv3-sgn{flex:none}
   /* 레이블 쪽 머리 — 이름표 · 이름 · 사실 줄 = 벽 1 ~ 2열 폭 / 소개 글 = 벽 3열 선(15 / 1.7 둘째 글 · 760 까지) · 벽 온 폭. 머리 격자 = 벽 격자 */
   body.cv3-gal .cv3-lbp{display:block}
   body.cv3-gal .cv3-lbp > .cv3-rail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:var(--cv3-g);align-items:start}

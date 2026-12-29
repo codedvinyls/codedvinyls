@@ -85,7 +85,6 @@
 .cv3-sgrp + .cv3-sgrp{margin-top:var(--cv3-s6)}
 .cv3-sgrp-h{display:flex;align-items:baseline;gap:var(--cv3-s3);margin-bottom:var(--cv3-s3);line-height:1.4}
 .cv3-sgrp-h .cv3-sgk{font-size:var(--cv3-ui);font-weight:500;line-height:1.4;letter-spacing:0}
-.cv3-sgn{font-size:var(--cv3-sm);color:var(--cv3-muted)}
 .cv3-scards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--cv3-g);row-gap:var(--cv3-s6)}
 
 /* ── 회차 꼬리 칸(공유 투영 cv3-tail · site_session_v3) ── 늘 서는 빈 칸 = 상자 0 · 안에 서는 「이 판들이 나오는 글」의 모양은 cv-links.css 그대로 */

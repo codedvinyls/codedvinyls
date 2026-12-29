@@ -35,7 +35,7 @@
 .cv3-hero-deal{align-self:stretch;display:flex;align-items:baseline;justify-content:space-between;gap:var(--cv3-s3);
   margin-top:auto;padding-top:var(--cv3-s3);border-top:1px solid var(--cv3-line)}
 .cv3-price{font-size:var(--cv3-k2);font-weight:500;line-height:1.3;font-variant-numeric:tabular-nums}
-.cv3-price .cv3-ch{font-size:var(--cv3-ui);font-weight:400;color:var(--cv3-muted)}
+.cv3-price .cv3-ch{margin-left:var(--cv3-s1);font-size:var(--cv3-ui);font-weight:400;color:var(--cv3-ink2)}
 .cv3-price.cv3-so{font-size:var(--cv3-ui);font-weight:400;color:var(--cv3-sold)}
 .cv3-hero-deal .cv3-go{margin-left:auto}
 

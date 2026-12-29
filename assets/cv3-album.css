@@ -1,19 +1,18 @@
-/* CODEDVINYLS 판 카드 한 벌 + 앨범 목록 v3 (2026-11-22 · 구현 ②)
-   기준 = 261121 디자인 기준 문서 design_standard_blank_v1 (§4 이름 칸형 · §6-2 판 카드 · §6-6 거르기 레일 · §6-7 날짜 묶음 · 틱 · §6-9 「더 보기」)
-   마크업 = _tools/site_card.py(카드) · _tools/site_album_v3.py(목록) · 브라우저 쪽 칸 = assets/cv3-album.js.
-   스위치 = site_frame.json "albums3": "v3"(틀 v3 위에서만 — 토큰 --cv3-… 은 cv3-base.css 가 정한다).
-   · 클래스 = cv3- · 전환 · 애니메이션 · 그림자 · 둥근 모서리 0 · 외부 주소 0.
-   · 판 카드 · 틱 두 절은 assets/cv3-card.css 로 옮겼다(★261122 구현 ④ · 앨범 쪽과 함께 쓴다) — 이 파일 앞에 그 파일을 건다. */
+/* CODEDVINYLS 앨범 목록 v3 (2026-11-22 구현 ② · ★2026-12-26 다시 짬)
+   기준 = 편집장 규격 dg-1467(앨범 목록 v1 · 대표 챗 261226 「앨범 필터가 너무과도하게 자리를 차지해. 그리고 가독성도 떨어져.」)
+   · 왼쪽 거르기 칸 · 날짜 묶음 머리 0 → 쪽 이름 줄(.cv3-lh) 하나 + 그 아래 전부 판.
+   · 낱말의 꼴 셋 = 잉크 글자(누를 수 있음) · 잉크 1px 밑줄(지금 고른 것) · 흐린 글자(누를 수 없음 = 이름표 · 0장 낱말).
+   마크업 = _tools/site_album_v3.py(_head · _cell) · _tools/site_card.py(카드) · 동작 = assets/cv3-album.js · 분류 나무 = cv3-album-tree.css · .js(이 파일 뒤).
+   스위치 = site_frame.json "albums3": "v3"(틀 v3 위에서만 — 토큰 --cv3-… 은 cv3-base.css). 끊는 점 = 1600 · 1200 · 900 · 601.
+   · 클래스 = cv3- · 전환 · 애니메이션 · 그림자 · 둥근 모서리 0 · 외부 주소 0 · 판 카드 = assets/cv3-card.css(이 파일 앞). */
 
-/* ── 카드 격자 ── PC 한 줄 4장 · 휴대폰 2장(§4) */
-/*   줄 사이 48 = 격자 줄 사이 16 + 칸 아래 32 — 날짜 묶음 머리(한 줄 전체)와 그 아래 첫 줄 사이는 16 이어야 해서 둘로 나눈다 */
-.cv3-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--cv3-g);row-gap:var(--cv3-s3);
-  margin:0;padding:0;list-style:none}
-.cv3-cell{min-width:0;margin:0;padding:0 0 var(--cv3-s5)}
+/* ── 판 격자 ── 1600 이상 6 · 1200 이상 5 · 900 이상 4 · 601 이상 3 · 600 이하 2 */
+.cv3-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:var(--cv3-g);row-gap:var(--cv3-s6);margin:0;padding:0;list-style:none}
+.cv3-cell{min-width:0;margin:0;padding:0}
+.cv3-js .cv3-cell.is-off,.cv3-js .cv3-cell.is-later{display:none}
 
-/* ── 앨범 목록(§4 이름 칸형) ── 왼쪽 1/3 = 이름 · 거르기 / 오른쪽 2/3 = 판 */
-.cv3-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--cv3-g);box-sizing:border-box;
-  width:auto;max-width:none;margin:0;padding:var(--cv3-s5) var(--cv3-m) 0;background:var(--cv3-paper);color:var(--cv3-ink);
+/* ── 바탕 ── */
+.cv3-list{display:block;box-sizing:border-box;width:auto;max-width:none;margin:0;padding:var(--cv3-s5) var(--cv3-m) 0;background:var(--cv3-paper);color:var(--cv3-ink);
   font-family:var(--cv3-sans);font-size:var(--cv3-ui);font-weight:400;font-style:normal;font-synthesis:none;line-height:1.4;
   letter-spacing:0;text-align:left;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
 .cv3-list *{box-sizing:border-box}
@@ -22,42 +21,43 @@
 .cv3-list button,.cv3-list select,.cv3-list input{-webkit-appearance:none;appearance:none;margin:0;border:0;border-radius:0;background:none;
   box-shadow:none;font:inherit;color:inherit;letter-spacing:0;text-align:left}
 .cv3-list button{cursor:pointer}
-.cv3-rail{grid-column:1;min-width:0}
-.cv3-main{grid-column:2 / 4;min-width:0}
-.cv3-js .cv3-cell.is-off,.cv3-js .cv3-cell.is-later{display:none}
 
-/* ── 거르기 레일(§6-6) ── 상자 칩 0 · 고른 것 = 글자 색 + 아래 1px 선 */
+/* ── 쪽 이름 줄 ── 이름 · 보기 | 조건 · 정렬. 모두 이름과 같은 글자 밑선 */
+.cv3-lh{display:flex;flex-wrap:wrap;align-items:baseline;margin:0 0 var(--cv3-s4)}
+.cv3-lh:has(.cv3-chs:not([hidden])){margin-bottom:var(--cv3-s3)}
 .cv3-hh h1{margin:0;padding:0;font-family:var(--cv3-serif);font-size:var(--cv3-d2);font-weight:400;line-height:1.18;letter-spacing:-.02em}
-.cv3-cnt{display:block;min-height:1.4em;margin-top:var(--cv3-s2);font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
-.cv3-tabs{display:flex;gap:var(--cv3-s4);margin:var(--cv3-s5) 0 0;padding:0}
-.cv3-tabs a,.cv3-chips a,.cv3-chips button,.cv3-chips span,.cv3-fp{display:block;padding:var(--cv3-s1) 0;
-  font-size:var(--cv3-ui);line-height:1.4;color:var(--cv3-muted);white-space:nowrap}
-.cv3-tabs a[aria-current],.cv3-chips [aria-current],.cv3-fp[aria-pressed="true"]{color:var(--cv3-ink);box-shadow:inset 0 -1px 0 var(--cv3-ink)}
-.cv3-chips [aria-disabled="true"]{color:var(--cv3-line);cursor:default}
-.cv3-flt{display:block;margin:var(--cv3-s5) 0 0;padding:0}
-.cv3-flt .cv3-k{display:block;margin-bottom:var(--cv3-s2);font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
-.cv3-chips{display:flex;flex-direction:column;align-items:flex-start}
-/*   고르는 칸 = 보이는 글자(.cv3-sel-v · 고른 값) 위에 투명한 select 를 덮는다 — 글자 폭만큼만 자리를 잡는다(시안 「전체 ▾」) */
-.cv3-sel{position:relative;display:inline-block;max-width:100%;vertical-align:top}
-.cv3-sel-v{display:block;padding:var(--cv3-s1) 0;font-size:var(--cv3-ui);line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cv3-sel-v::after{content:"▾";margin-left:var(--cv3-s1);font-size:var(--cv3-sm)}
-.cv3-sel select{position:absolute;left:0;top:0;width:100%;height:100%;padding:0;opacity:0;font-size:var(--cv3-ui);cursor:pointer}
-.cv3-sel:focus-within{outline:2px solid var(--cv3-ink);outline-offset:2px}
-.cv3-flt.cv3-fq{display:none}
-.cv3-fq input{display:block;width:100%;padding:var(--cv3-s1) 0;border-bottom:1px solid var(--cv3-ink);font-size:var(--cv3-ui);line-height:1.4;outline:0}
+.cv3-tabs{display:flex;gap:var(--cv3-s4);margin-left:var(--cv3-s5)}
+
+/*   낱말 하나 — 누르는 높이 37(1199 이하 44) */
+.cv3-tabs a,.cv3-chips > *,.cv3-list .cv3-sht,.cv3-list .cv3-fp,.cv3-pk,.cv3-list .cv3-clear{display:inline-block;padding:var(--cv3-s2) 0;font-size:var(--cv3-ui);line-height:1.4;
+  color:var(--cv3-ink);white-space:nowrap}
+.cv3-tabs a[aria-current],.cv3-chips [aria-current],.cv3-fp[aria-pressed="true"] .cv3-k,.is-on > .cv3-k{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.cv3-chips [aria-disabled="true"]{color:var(--cv3-muted);cursor:default}
+.cv3-chips{display:flex;flex-wrap:wrap;gap:0 var(--cv3-s5);margin-left:auto}
+
+/*   고르는 칸 — 이름 + 고른 값 위에 투명한 select 를 덮는다. 레이블 · 발매 국가 = 이름만 보인다(고른 값은 고른 조건 줄) · 정렬 = 고른 값만 보인다 */
+.cv3-pk{position:relative}
+.cv3-pk::after{content:"▾";content:"▾" / "";margin-left:var(--cv3-s1);font-size:var(--cv3-sm)}
+.cv3-pk .cv3-sel-v{display:none}
+.cv3-pk select{position:absolute;left:0;top:0;width:100%;height:100%;padding:0;opacity:0;font-size:var(--cv3-body);cursor:pointer}
+.cv3-pk:focus-within{outline:2px solid var(--cv3-ink);outline-offset:2px}
+.cv3-sort .cv3-k{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cv3-sort .cv3-sel-v{display:inline}
+.cv3-fl,.cv3-list .cv3-fp{margin-left:var(--cv3-s5)}
+.cv3-sort{margin-left:var(--cv3-s6)}
+
+/*   찾기 줄 — 머리에 찾기 칸이 서지 않는 폭(899 이하)에서만 */
+.cv3-fq{display:none}
+.cv3-fq .cv3-k{flex:none;font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
+.cv3-fq input{flex:1 1 auto;min-width:0;width:auto;padding:var(--cv3-s1) 0;border-bottom:1px solid var(--cv3-ink);font-size:var(--cv3-body);line-height:1.4;outline:0}
 .cv3-fq input::placeholder{color:var(--cv3-muted);opacity:1}
 .cv3-fq input::-webkit-search-decoration,.cv3-fq input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
-.cv3-fn{margin:var(--cv3-s5) 0 0;padding:0}
-.cv3-clear{display:inline-block;padding:var(--cv3-s1) 0;font-size:var(--cv3-ui);line-height:1.4;box-shadow:inset 0 -1px 0 var(--cv3-line)}
 
-/* ── 날짜 묶음 머리(§6-7) ── 날짜 13 → 틱 + 이름 15/500 → 수 13 흐림 · 아래 16 · 묶음 사이 = 줄 사이 48 */
-.cv3-grp-h{grid-column:1 / -1;display:flex;align-items:baseline;gap:var(--cv3-s3);min-width:0;margin:0;padding:0;line-height:1.4}
-.cv3-grp-h .cv3-d,.cv3-grp-h .cv3-gn{font-size:var(--cv3-sm)}
-.cv3-grp-h .cv3-gn{color:var(--cv3-muted)}
-.cv3-grp-h .cv3-gk{font-size:var(--cv3-ui);font-weight:500}
+/*   고른 조건 줄 — 조건이 있을 때만 · 이름 줄(또는 펼친 칸) 아래 온 폭 */
+.cv3-chs{order:4;flex:0 0 100%;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 var(--cv3-s4);margin-top:var(--cv3-s2)}
 
 /* ── 「더 보기」(§6-9) ── 글자 한 줄 · 상자 단추 아님 */
-.cv3-list .cv3-more{display:block;width:100%;margin:var(--cv3-s3) 0 0;padding:var(--cv3-s3) 0 0;border-top:1px solid var(--cv3-line);
+.cv3-list .cv3-more{display:block;width:100%;margin:var(--cv3-s6) 0 0;padding:var(--cv3-s3) 0 0;border-top:1px solid var(--cv3-line);
   font-size:var(--cv3-ui);line-height:1.4}
 .cv3-empty{margin:0;padding:0;font-size:var(--cv3-ui);line-height:1.7;color:var(--cv3-ink2)}
 .cv3-empty:empty{display:none}
@@ -71,39 +71,34 @@
 /* ── 초점 테두리(틀 v3 과 같은 값) ── */
 .cv3-list a:focus-visible,.cv3-list button:focus-visible,.cv3-fq input:focus-visible{outline:2px solid var(--cv3-ink);outline-offset:2px}
 
-/* 이름 칸은 목록을 따라 내려온다(§6-6) — 이름 칸이 옆에 설 때만 */
-@media (min-width:1200px){
-  .cv3-rail{position:sticky;top:var(--cv3-s5);align-self:start}
-}
+@media (min-width:1600px){.cv3-cards{grid-template-columns:repeat(6,minmax(0,1fr))}}
 
-/* ── 601 ~ 1199(시안 없음 · 기준 §4 제안 ② · 끊는 점 = 틀 v3 머리와 같은 1199) ── 한 열: 이름 · 거르기 위 · 판 아래 · 옆 여백 48 · 판 카드 4열
-   (이름 칸을 옆에 둔 채 1024 까지 내리면 카드 폭이 135 가 되어 가격 줄의 판매처 글자가 잘린다 — 화면 확인) */
+/* ── 1199 이하 ── 이름 줄 · 조건 줄 두 줄(차례 = 이름 · 보기 → 찾기 → 조건 · 정렬 → 펼친 칸 → 고른 조건) */
 @media (max-width:1199px){
-  .cv3-list{grid-template-columns:minmax(0,1fr);padding-top:var(--cv3-s4)}
-  .cv3-rail,.cv3-main{grid-column:1}
-  .cv3-hh{display:flex;align-items:baseline;justify-content:space-between;gap:var(--cv3-s3)}
-  .cv3-cnt{margin-top:0;flex:none}
-  .cv3-tabs{margin-top:var(--cv3-s3)}
-  .cv3-flt{display:flex;align-items:baseline;gap:var(--cv3-s3);margin-top:var(--cv3-s3)}
-  .cv3-flt .cv3-k{flex:none;margin-bottom:0}
-  .cv3-chips{flex-direction:row;flex-wrap:wrap;gap:0 var(--cv3-s3)}
-  .cv3-flt.cv3-half{display:inline-flex;width:49%;vertical-align:top}
-  .cv3-half .cv3-sel{min-width:0;flex:0 1 auto}
-  .cv3-fn{margin-top:var(--cv3-s3)}
-  .cv3-main{margin-top:var(--cv3-s4);padding-top:var(--cv3-s4);border-top:1px solid var(--cv3-line)}
+  .cv3-list{padding-top:var(--cv3-s4)}
+  .cv3-cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cv3-lh{margin-bottom:var(--cv3-s3)}
+  .cv3-lh::after{content:"";order:1;flex:0 0 100%;height:var(--cv3-s2)}
+  .cv3-tabs{margin-left:auto}
+  .cv3-tabs a,.cv3-chips > *,.cv3-list .cv3-sht,.cv3-list .cv3-fp,.cv3-pk,.cv3-list .cv3-clear{padding:12px 0 11px}
+  .cv3-chips,.cv3-pk,.cv3-list .cv3-fp{order:2}
+  .cv3-chips{gap:0 var(--cv3-s4);margin-left:0}
+  .cv3-fl,.cv3-list .cv3-fp{margin-left:var(--cv3-s4)}
+  .cv3-sort{margin-left:auto}
 }
-
-/* 601 ~ 767 = 3열(4열이면 카드 폭 108 ~ 150 — 가격 줄의 판매처 글자가 잘린다 · 시안 없음) */
-@media (max-width:767px){
+@media (max-width:899px){
   .cv3-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cv3-lh::after{height:0}
+  .cv3-fq{order:1;flex:0 0 100%;min-width:0;display:flex;align-items:center;gap:var(--cv3-s3);height:44px;margin-top:var(--cv3-s2)}
 }
 
-/* ── 600 이하 = 시안(390) ── 판 카드 2열 · 줄 사이 32 · 찾기 칸(머리의 찾기 칸이 숨는 폭) */
+/* ── 600 이하(휴대폰) ── 판 2열 · 줄 사이 32 */
 @media (max-width:600px){
-  .cv3-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .cv3-cell{padding-bottom:var(--cv3-s3)}
-  .cv3-flt.cv3-fq{display:flex}
-  .cv3-fq input{flex:1 1 auto;min-width:0;width:auto}
+  .cv3-list{padding-top:var(--cv3-s3)}
+  .cv3-cards{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--cv3-s5)}
+  .cv3-tabs,.cv3-chips{gap:0 var(--cv3-s3)}
+  .cv3-fq{margin-top:0}
+  .cv3-list .cv3-more{margin-top:var(--cv3-s5)}
 }
 
-@media print{.cv3-tabs,.cv3-flt,.cv3-fn,.cv3-list .cv3-more{display:none !important}}
+@media print{.cv3-tabs,.cv3-fq,.cv3-chips,.cv3-pk,.cv3-chs,.cv3-list .cv3-more{display:none !important}}

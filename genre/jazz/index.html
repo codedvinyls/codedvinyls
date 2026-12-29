@@ -28,105 +28,13 @@
 </script>
 <link rel="stylesheet" href="/assets/fonts/cv-fonts.css?v=7312f61dab8a">
 <link rel="stylesheet" href="/assets/cv-type.css?v=9770cfffc9db">
-<style>
-:root{
-  --paper:#f7f4ec; --surface:#fffdf8; --ink:#1f1e1b; --muted:#817b70;
-  --line:#e4dcd0; --yellow:#ffcd00; --max:1440px;
-  --sans:"Pretendard","Apple SD Gothic Neo",Arial,sans-serif;
-  --mono:"Courier New",monospace;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-text-size-adjust:100%}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.page{max-width:var(--max);margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
-.mono{font-family:var(--mono);font-size:12px;line-height:1.5;color:var(--muted);letter-spacing:.02em}
-.tick{display:inline-block;width:26px;height:3px;background:var(--yellow);vertical-align:middle;flex:none}
-
-.top-grid{display:grid;grid-template-columns:260px repeat(4,1fr);border-bottom:1px solid var(--line);background:var(--surface)}
-.logo-cell{min-height:104px;padding:26px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:14px}
-.logo-cell img{width:188px;height:auto}
-.logo-sub{font-family:var(--mono);font-size:11px;color:var(--muted)}
-.nav-cell{min-height:104px;border-right:1px solid var(--line);padding:26px 18px;font-family:var(--mono);font-size:12.5px;letter-spacing:.05em;display:flex;align-items:flex-start;justify-content:space-between}
-.nav-cell:last-child{border-right:0}
-.nav-dot{width:9px;height:9px;border:1px solid var(--line)}
-.nav-cell:hover .nav-dot,.nav-cell.active .nav-dot{background:var(--yellow);border-color:var(--yellow)}
-.nav-cell.store{background:var(--yellow);color:var(--ink);font-weight:700}
-.nav-cell.store .nav-dot{background:var(--ink);border-color:var(--ink)}
-.nav-cell.store:hover{background:var(--ink);color:var(--paper)}
-
-.crumb{border-bottom:1px solid var(--line);background:var(--surface);padding:16px 26px;font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.05em;display:flex;gap:10px;align-items:center}
-.crumb a:hover{color:var(--ink)}
-
-.art-hero{padding:clamp(48px,6vw,96px) clamp(24px,4vw,56px) clamp(36px,4vw,56px);border-bottom:1px solid var(--line);background:var(--paper)}
-.art-hero .wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
-.art-hero .kicker{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em}
-.art-hero h1{margin:0;font-size:clamp(28px,4.2vw,46px);line-height:1.16;font-weight:800;letter-spacing:-.01em}
-.art-hero .dek{font-size:clamp(16px,1.8vw,18px);line-height:1.7;color:var(--muted)}
-
-.prose{max-width:760px;margin:0 auto;padding:clamp(40px,5vw,72px) clamp(24px,4vw,56px)}
-.prose h2{margin:46px 0 14px;font-size:clamp(20px,2.6vw,26px);font-weight:800;line-height:1.25;display:flex;align-items:center;gap:12px}
-.prose h2:first-child{margin-top:0}
-.prose p{margin:0 0 18px;font-size:16px;line-height:1.9;color:#2c2a26}
-.prose .lead{font-size:18px;line-height:1.85;color:var(--ink)}
-.prose b{font-weight:700;color:var(--ink)}
-
-.nodes{margin-top:10px;border-top:1px solid var(--line)}
-.node{padding:26px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:168px 1fr;gap:24px}
-.node .ny b{display:block;font-size:15px;font-weight:800;line-height:1.5;color:var(--ink)}
-.node .ny .nd{display:block;margin-top:6px;font-family:var(--mono);font-size:11.5px;color:#3a372f;letter-spacing:.03em;line-height:1.6}
-.node .nb p{margin:0 0 14px;font-size:15.5px;line-height:1.85;color:#2c2a26}
-.node .nb p:last-child{margin-bottom:0}
-
-.archive{max-width:1080px;margin:0 auto;padding:clamp(28px,3.5vw,48px) clamp(20px,3vw,40px) clamp(40px,5vw,72px)}
-.archive .ah{display:flex;align-items:baseline;justify-content:space-between;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:12px;flex-wrap:wrap}
-.archive .ah h2{margin:0;font-size:clamp(18px,2.2vw,23px);font-weight:800}
-.archive .ah .n{font-family:var(--mono);font-size:12px;color:#3a372f;letter-spacing:.05em}
-.cplace{margin:26px 0 0;font-size:15.5px;line-height:1.9;color:#3a372f;max-width:680px}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0;margin-top:0}
-.ccard{padding:24px 2px 24px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px;margin-right:28px}
-a.ccard:hover .ct{color:var(--muted)}
-.ccard .ct{font-size:17px;font-weight:800;line-height:1.35}
-.ccard .cm{font-family:var(--mono);font-size:11.5px;color:#3a372f;letter-spacing:.05em;line-height:1.6}
-.ccard .cn{font-size:14px;line-height:1.7;color:#3a372f;flex:1}
-.ccard .cfn{font-family:var(--mono);font-size:11px;color:#3a372f;letter-spacing:.02em}
-.ccard .cgo{font-family:var(--mono);font-size:12px;color:var(--ink);border-bottom:1px solid var(--yellow);padding-bottom:2px;align-self:flex-start}
-
-.callout{margin:8px 0 26px;padding:22px 24px;background:var(--ink);color:var(--paper);border-left:3px solid var(--yellow)}
-.callout p{margin:0;font-size:15.5px;line-height:1.8;color:rgba(247,244,236,.9)}
-.callout a{color:var(--yellow);border-bottom:1px solid var(--yellow);padding-bottom:1px}
-
-footer{background:var(--ink);color:var(--paper)}
-.footer-docs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid rgba(247,244,236,.18)}
-.footer-docs a{padding:22px 26px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;display:flex;justify-content:space-between;border-right:1px solid rgba(247,244,236,.18)}
-.footer-docs a:last-child{border-right:0}
-.footer-docs a:hover{color:var(--yellow)}
-.footer-base{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px 26px;font-family:var(--mono);font-size:12px;flex-wrap:wrap}
-
-@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
-@media(max-width:1080px){
-  .top-grid{grid-template-columns:1fr 1fr}
-  .logo-cell{grid-column:1/3;border-right:0;border-bottom:1px solid var(--line)}
-  .nav-cell:nth-child(even){border-right:0}
-}
-@media(max-width:680px){
-  .page{border-left:0;border-right:0}
-  .nav-cell{min-height:60px;padding:16px 14px;font-size:11.5px}
-  .node{grid-template-columns:1fr;gap:10px;padding:22px 0}
-  .ccard{margin-right:0}
-  .footer-docs{grid-template-columns:1fr}
-  .footer-docs a{border-right:0;border-bottom:1px solid rgba(247,244,236,.18)}
-  .footer-base{flex-direction:column;gap:8px;align-items:flex-start}
-}
-</style>
-<link rel="stylesheet" href="/assets/cv-album.css?v=2211d9c3a345">
-<link rel="stylesheet" href="/assets/cv-links.css?v=5db51e54fc8e">
-<link rel="stylesheet" href="/assets/cv-body.css?v=91537a25a6aa">
-<link rel="stylesheet" href="/assets/cv3-skin.css?v=97bfc58078f5">
-<link rel="stylesheet" href="/assets/cv3-gallery.css?v=50cbba7ba076">
+<link rel="stylesheet" href="/assets/cv3-card.css?v=28c813cca375">
+<link rel="stylesheet" href="/assets/cv3-read.css?v=612aa76ea075">
+<link rel="stylesheet" href="/assets/cv3-info.css?v=f59b1ca7b1ab">
+<link rel="stylesheet" href="/assets/cv3-gallery.css?v=8ff20ee4a5c3">
+<link rel="stylesheet" href="/assets/cv3-rest.css?v=4c92752fca63">
 </head>
-<body class="cvf-on cvb-on cvb-gen cv3-skin cv3-gal">
+<body class="cvf-on cv3-gal">
 <div class="page" id="top">
 
   <div class="cv3-strip"><div class="cv3-strip-in"><p class="cv3-strip-notice" data-cv-projection="cv3-notice"><a href="/notice/"><span class="cv3-k">공지</span><span>매장 오픈 일정 안내 외 2건</span><span aria-hidden="true">→</span></a></p><p class="cv3-strip-hours">회현동 매장 · 화·금·토 13:00–19:30 · 월·수·목·일 정기 휴무</p></div></div>
@@ -137,179 +45,12 @@ footer{background:var(--ink);color:var(--paper)}
     <form class="cv3-q" action="/album/" method="get" role="search"><label><span>찾기</span><input type="search" name="q" placeholder="아티스트 · 앨범 · 레이블" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label></form>
     <a class="cv3-q-go" href="/album/">찾기</a>
   </header>
-
-  <nav class="crumb" aria-label="경로"><a href="/archive/">아카이브</a></nav>
-
-  <article>
-    <div class="art-hero">
-      <div class="wrap">
-        <h1>재즈 초판은 레이블에서 갈립니다</h1>
-        <p class="dek">코디드바이닐즈의 재즈는 미국에서 찍힌 오리지널 초반을 중심으로 모읍니다. 1950년대 <a class="entity-link" href="/label/blue-note/">블루노트</a>부터 1970년대 <a class="entity-link" href="/label/pablo-records/">파블로</a>까지, 시기는 레이블마다 다릅니다. 라벨과 런아웃으로 초판을 가려 기록합니다.</p>
-      </div>
-    </div>
-
-    <section class="cva cval cvl is-first"><ul class="cval-grid"><li class="cval-cell"><a href="/album/lou-donaldson-quintet-wailing-with-lou-2650/"><span class="cval-img"><img src="/assets/arrivals/ar-261218-18-003.jpg" alt="Lou Donaldson Quintet 〈Wailing With Lou〉 자켓" width="1040" height="1040" decoding="async"></span></a></li><li class="cval-cell"><a href="/album/sonny-rollins-sonny-rollins-vol-2-2651/"><span class="cval-img"><img src="/assets/arrivals/ar-261218-18-009.jpg" alt="Sonny Rollins 〈Sonny Rollins Vol. 2〉 자켓" width="1040" height="1040" decoding="async"></span></a></li><li class="cval-cell"><a href="/album/thad-jones-the-magnificent-thad-jones-volume-3-2652/"><span class="cval-img"><img src="/assets/arrivals/ar-261218-18-011.jpg" alt="Thad Jones 〈The Magnificent Thad Jones Volume 3〉 자켓" width="1040" height="1040" decoding="async"></span></a></li><li class="cval-cell"><a href="/album/thad-jones-detroit-new-york-junction-2653/"><span class="cval-img"><img src="/assets/arrivals/ar-261218-18-024.jpg" alt="Thad Jones 〈Detroit-New York Junction〉 자켓" width="1040" height="1040" decoding="async"></span></a></li></ul><p class="cvl-go"><a href="/album/jazz/">재즈 판 →</a></p></section>
-
-    <div class="prose">
-      <h2><span class="tick"></span>시대로 보기</h2>
-      <p class="lead">코디드바이닐즈가 다뤄 온 판으로 미국 재즈의 흐름을 짚습니다. 시대마다 판이 남은 레이블이 다릅니다.</p>
-
-      <div class="nodes">
-        <div class="node">
-          <div class="ny"><b>비밥(Bebop)</b><span class="nd">1940년대 초~</span></div>
-          <div class="nb"><p>스윙 빅밴드에서 1941년 무렵 갈라져 나온 소편성 연주입니다. 찰리 파커(Charlie Parker), 디지 길레스피(Dizzy Gillespie), 셀로니어스 몽크(Thelonious Monk)가 설계자로 꼽힙니다. 1942년부터 1944년까지 이어진 미국음악가연맹(AFM)의 녹음 금지로, 초기 비밥은 음반에 드물게 남았습니다.</p></div>
-        </div>
-        <div class="node">
-          <div class="ny"><b>쿨(Cool Jazz)</b><span class="nd">1948~</span></div>
-          <div class="nb"><p>시작점은 1948년, 마일스 데이비스(Miles Davis)의 9인조 'Birth of the Cool' 세션입니다. 이 결은 서부의 웨스트코스트 재즈로 이어졌고, 우리가 여러 판본으로 다뤄 온 데이브 브루벡(Dave Brubeck) 콰르텟의 <a class="entity-link" href="/journal/dave-brubeck-time-out/">Time Out</a>이 그 언저리에 있습니다. 웨스트코스트를 기록한 레이블로는 1951년 로스앤젤레스의 <a class="entity-link" href="/label/contemporary-records/">컨템포러리(Contemporary)</a>가 있습니다.</p></div>
-        </div>
-        <div class="node">
-          <div class="ny"><b>하드밥(Hard Bop)</b><span class="nd">1950년대 중반~</span></div>
-          <div class="nb"><p>1950년대 중반, 비밥에 리듬 앤 블루스와 가스펠, 블루스를 다시 들인 흐름입니다. 부분적으로는 쿨재즈의 클래식 경사에 대한 반동이었습니다. 출발점으로는 아트 블레이키(Art Blakey)와 호레이스 실버(Horace Silver)의 재즈 메신저스(Jazz Messengers)가 꼽힙니다 — 1955년 <a class="entity-link" href="/journal/jazz-messengers-cafe-bohemia-vol1/">카페 보헤미아 실황</a>은 우리가 저널로 자세히 본 판이기도 합니다. 존 콜트레인(John Coltrane)의 Blue Train까지, 이 시대의 판이 가장 두껍게 남은 곳이 <a class="entity-link" href="/label/blue-note/">블루노트(Blue Note)</a>와 <a class="entity-link" href="/label/prestige/">프레스티지(Prestige)</a>입니다.</p></div>
-        </div>
-        <div class="node">
-          <div class="ny"><b>모달(Modal Jazz)</b><span class="nd">1959</span></div>
-          <div class="nb"><p>기준점은 1959년, 마일스 데이비스의 Kind of Blue입니다. 우리가 가장 자주 다시 들인 재즈 음반이기도 합니다 — 판본을 바꿔 가며 거듭 다뤘습니다. 판은 <a class="entity-link" href="/label/columbia/">컬럼비아(Columbia)</a>에서 나왔습니다.</p></div>
-        </div>
-        <div class="node">
-          <div class="ny"><b>소울재즈(Soul Jazz)</b><span class="nd">1950년대 중반~1960년대</span></div>
-          <div class="nb"><p>하드밥에서 갈라져 블루스와 가스펠, R&amp;B 쪽으로 더 기운 흐름입니다. 해먼드 B3 오르간이 편성의 중심에 있고, 전성기는 1960년대 중후반이었습니다. 지미 스미스(Jimmy Smith)가 오르간을, 스탠리 터렌타인(Stanley Turrentine)이 테너를 맡은 1960년 <a class="entity-link" href="/label/blue-note/">블루노트</a> 세션 'Back at the Chicken Shack'이 대표 녹음으로 꼽힙니다. 두 사람의 판은 우리도 거듭 다뤘습니다.</p></div>
-        </div>
-        <div class="node">
-          <div class="ny"><b>포스트밥(Post-Bop)</b><span class="nd">1960년대 초중반</span></div>
-          <div class="nb"><p>밥과 모달, 프리재즈의 어법을 섞은 1960년대 초중반의 소편성 재즈를 묶어 부르는 말입니다. 경계가 또렷한 양식이라기보다, 나중에 붙은 우산 같은 이름입니다. 마일스 데이비스 두 번째 퀸텟의 Miles Smiles, 허비 행콕(Herbie Hancock)의 Maiden Voyage가 이 자리에 놓입니다 — 둘 다 우리가 여러 번 다룬 판입니다.</p></div>
-        </div>
-        <div class="node">
-          <div class="ny"><b>보사노바(Bossa Nova)</b><span class="nd">1963–64 미국 유입</span></div>
-          <div class="nb"><p>리우데자네이루에서 삼바와 쿨재즈가 만난 브라질의 흐름입니다. 창시자로는 안토니우 카를루스 조빙(Antônio Carlos Jobim)과 주앙 지우베르투(João Gilberto)가 꼽힙니다. 미국에 자리 잡은 분수령은 스탠 게츠(Stan Getz)와 함께한 Getz/Gilberto — 1963년 3월 뉴욕에서 녹음돼 이듬해 <a class="entity-link" href="/label/verve-records/">버브(Verve)</a>에서 나왔고, 1965년 그래미 '올해의 앨범'까지 올랐습니다. 이 판 역시 우리가 여러 번 다뤘습니다.</p></div>
-        </div>
-        <div class="node">
-          <div class="ny"><b>퓨전·크로스오버(Fusion)</b><span class="nd">1969~</span></div>
-          <div class="nb">
-            <p>흔히 1970년의 Bitches Brew를 퓨전의 시작으로 꼽지만, 문을 연 판은 한 해 앞선 In a Silent Way(1969)입니다. 둘 다 마일스 데이비스입니다. Bitches Brew는 우리가 거듭 다룬 판이기도 합니다.</p>
-            <p>1970년대는 코디드바이닐즈 재즈 서가에서 가장 두터운 시대입니다. <a class="entity-link" href="/person/creed-taylor/">크리드 테일러</a>(Creed Taylor)의 <a class="entity-link" href="/label/cti-records/">CTI</a>는 크로스오버를 상업의 궤도에 올린 레이블입니다. 데오다토(Deodato)의 1973년 빌보드 Hot 100 2위가 그 증거입니다. 조지 벤슨(George Benson)의 Breezin', 그로버 워싱턴 주니어(Grover Washington, Jr.)의 Winelight — 이 계보에서 우리가 거듭 다룬 판들입니다.</p>
-            <p>같은 1970년대의 반대편 결도 있습니다. <a class="entity-link" href="/person/norman-granz/">노먼 그란츠</a>(Norman Granz)가 1973년 세운 <a class="entity-link" href="/label/pablo-records/">파블로(Pablo)</a>는 스윙과 밥 시대 거장들의 만년을 기록했습니다. 같은 10년 안에 크로스오버와 거장들의 만년 기록이 나란히 있습니다 — 우리 1970년대 서가가 두터운 이유입니다.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="archive">
-      <div class="ah"><h2>레이블로 보기</h2></div>
-      <p class="cplace">초판 표식도, 녹음의 결도 레이블에서 갈립니다. 카드의 숫자는 지금 파는 장수가 아니라, 우리가 식별해 기록한 음반의 수입니다.</p>
-      <div class="cgrid">
-        <a class="ccard" href="/label/blue-note/">
-          <div class="ct">블루노트(Blue Note)</div>
-          <div class="cm">설립 1939 · 다룬 음반 333종</div>
-          <div class="cn">알프레드 라이언(Alfred Lion)이 세운 하드밥·소울재즈의 본진입니다. 초판 표식이 가장 촘촘하게 정리된 레이블이기도 합니다.</div>
-          <span class="cgo">블루노트(Blue Note) →</span>
-        </a>
-        <a class="ccard" href="/label/verve-records/">
-          <div class="ct">버브(Verve)</div>
-          <div class="cm">설립 1956 · 311종</div>
-          <div class="cn">노먼 그란츠가 세웠습니다. JATP 실황과 보컬, 그리고 Getz/Gilberto가 여기서 나왔습니다.</div>
-          <span class="cgo">버브(Verve) →</span>
-        </a>
-        <a class="ccard" href="/label/prestige/">
-          <div class="ct">프레스티지(Prestige)</div>
-          <div class="cm">설립 1949 · 173종</div>
-          <div class="cn">밥 와인스톡(Bob Weinstock)의 레이블. 1950년대 하드밥 블로윙 세션이 두껍고, 이 시기 녹음 다수가 루디 반 겔더(Rudy Van Gelder)의 손을 거쳤습니다.</div>
-          <span class="cgo">프레스티지(Prestige) →</span>
-        </a>
-        <a class="ccard" href="/label/impulse/">
-          <div class="ct">임펄스(Impulse!)</div>
-          <div class="cm">설립 1960 · 첫 발매 1961 · 167종</div>
-          <div class="cn">'The House That Trane Built' — 존 콜트레인의 집으로 불립니다. 스피리추얼 재즈의 자리입니다.</div>
-          <span class="cgo">임펄스(Impulse!) →</span>
-        </a>
-        <a class="ccard" href="/label/atlantic/">
-          <div class="ct">애틀랜틱(Atlantic)</div>
-          <div class="cm">재즈 부문 1955 · 410종*</div>
-          <div class="cn">1955년 네수히 에르테군(Nesuhi Ertegun)이 합류하며 재즈 부문이 섰습니다. 콜트레인의 Giant Steps, 찰스 밍거스(Charles Mingus), 모던 재즈 콰르텟(MJQ)이 여기 있습니다.</div>
-          <div class="cfn">* 종수는 소울·록을 포함한 레이블 전체 기록입니다.</div>
-          <span class="cgo">애틀랜틱(Atlantic) →</span>
-        </a>
-        <a class="ccard" href="/label/riverside-records/">
-          <div class="ct">리버사이드(Riverside)</div>
-          <div class="cm">설립 1953 · 115종</div>
-          <div class="cn">오린 킵뉴스(Orrin Keepnews)가 셀로니어스 몽크와 빌 에반스(Bill Evans)를 다시 세운 레이블입니다.</div>
-          <span class="cgo">리버사이드(Riverside) →</span>
-        </a>
-        <a class="ccard" href="/label/pablo-records/">
-          <div class="ct">파블로(Pablo)</div>
-          <div class="cm">설립 1973 · 84종</div>
-          <div class="cn">노먼 그란츠의 후기 레이블 — 거장들의 만년 기록입니다.</div>
-          <span class="cgo">파블로(Pablo) →</span>
-        </a>
-        <a class="ccard" href="/label/contemporary-records/">
-          <div class="ct">컨템포러리(Contemporary)</div>
-          <div class="cm">설립 1951 · 62종</div>
-          <div class="cn">레스터 코에니그(Lester Koenig)의 할리우드 레이블. 웨스트코스트 재즈의 축이지만, 거기에만 매이지 않았습니다.</div>
-          <span class="cgo">컨템포러리(Contemporary) →</span>
-        </a>
-        <a class="ccard" href="/label/cti-records/">
-          <div class="ct">CTI</div>
-          <div class="cm">설립 1967 · 독립 1970 · 60종</div>
-          <div class="cn">크리드 테일러의 레이블. A&amp;M 산하에서 시작해 1970년 독립했습니다. 1970년대 크로스오버의 한 축입니다.</div>
-          <span class="cgo">CTI →</span>
-        </a>
-        <div class="ccard">
-          <div class="ct">모자이크(Mosaic)</div>
-          <div class="cm">설립 1982 · 첫 발매 1983</div>
-          <div class="cn">마이클 쿠스쿠나(Michael Cuscuna)가 메이저 카탈로그를 빌려 약 5,000장 한정 박스셋으로 엮은 리이슈 레이블입니다.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="prose">
-      <h2><span class="tick"></span>초판을 어떻게 가리나</h2>
-      <p>레이블마다 초판 표식이 다릅니다. 블루노트는 라벨의 주소 표기(NY USA 등), Plastylite 'ear' 각인, 런아웃의 <a class="entity-link" href="/person/rudy-van-gelder/">Van Gelder</a> 스탬프를 함께 봅니다. 라벨 색과 런아웃 각인을 맞춰 보면 초반을 가려낼 수 있습니다. 딥그루브는 시대의 표식이지 음질의 보증이 아닙니다 — 이런 구분까지 가려서 기록합니다. 시대별 표식이 어떻게 갈리는지는 <a class="entity-link" href="/label/">각 레이블 페이지</a>에 정리해 두었습니다.</p>
-      <div class="callout"><p>코디드바이닐즈는 라벨과 런아웃을 직접 판독해 초판을 식별하고 판본으로 기록합니다. → <a href="/guide/original-pressing/">도금과 프레싱</a> · <a href="/guide/grading/">등급 기준</a> · <a href="/person/rudy-van-gelder/">Rudy Van Gelder</a></p></div>
-    </div>
-
-    <div class="archive">
-      <div class="ah"><h2>자세히 본 음반</h2><span class="n">한 장씩 깊게 들여다본 기록입니다</span></div>
-      <div class="cgrid">
-        <a class="ccard" href="/journal/john-coltrane-time/">
-          <div class="ct">콜트레인의 시간</div>
-          <div class="cn">1963·1966·1974 — 세 해에 나뉘어 나온 콜트레인의 임펄스 세 장</div>
-          <span class="cgo">읽기 →</span>
-        </a>
-        <a class="ccard" href="/journal/jazz-messengers-cafe-bohemia-vol1/">
-          <div class="ct">The Jazz Messengers, At The Cafe Bohemia Vol.1</div>
-          <div class="cn">하드밥이 시작된 1955년 실황</div>
-          <span class="cgo">읽기 →</span>
-        </a>
-        <a class="ccard" href="/journal/dave-brubeck-time-out/">
-          <div class="ct">The Dave Brubeck Quartet — Time Out</div>
-          <div class="cn">시판된 적 없는 1959 화이트 프로모, 컬럼비아 모노 초판</div>
-          <span class="cgo">읽기 →</span>
-        </a>
-        <a class="ccard" href="/journal/gigi-gryce-jazz-lab-quintet/">
-          <div class="ct">Gigi Gryce and the Jazz Lab Quintet</div>
-          <div class="cn">스테레오가 새것이던 시기의 리버사이드 첫 프레스</div>
-          <span class="cgo">읽기 →</span>
-        </a>
-        <a class="ccard" href="/journal/wes-montgomery-incredible-jazz-guitar/">
-          <div class="ct">The Incredible Jazz Guitar of Wes Montgomery</div>
-          <div class="cn">엄지로 친 옥타브 주법, 1960 스테레오 초판</div>
-          <span class="cgo">읽기 →</span>
-        </a>
-        <a class="ccard" href="/journal/george-braith-soul-stream/">
-          <div class="ct">George Braith, Soul Stream</div>
-          <div class="cn">블루노트 오리지널을 가리는 세 가지</div>
-          <span class="cgo">읽기 →</span>
-        </a>
-      </div>
-    </div>
-
-    <div class="prose" style="padding-top:0">
-      <p style="margin:0">그날의 재고는 매장과 온라인에서 바뀝니다. 재즈 초판을 <a href="https://smartstore.naver.com/codedvinyls/category/123b8e87c2bd42d3b5f71e025ca13836" target="_blank" rel="noopener" style="border-bottom:1px solid var(--yellow)">코디드바이닐즈에서 만나보세요</a>.</p>
-    </div>
-  
-</article>
-
-  <footer class="cv3-ft">
+<nav class="crumb" aria-label="경로"><a href="/archive/">아카이브</a></nav><main class="cv3-rd cv3-nf cv3-rs"><div class="cv3-pgh cv3-t3"><h1>재즈</h1><p class="cv3-r-lead">재즈 초판은 레이블에서 갈립니다</p><p class="cv3-dek">코디드바이닐즈의 재즈는 미국에서 찍힌 오리지널 초반을 중심으로 모읍니다. 1950년대 <a data-cv-auto="entity" href="/label/blue-note/">블루노트</a>부터 1970년대 <a data-cv-auto="entity" href="/label/pablo-records/">파블로</a>까지, 시기는 레이블마다 다릅니다. 라벨과 런아웃으로 초판을 가려 기록합니다.</p></div><section class="cv3-sec"><h2 class="cv3-r-hd"><a href="/album/?g=jazz">재즈 판 →</a></h2><div class="cv3-r-w6 cv3-r-one"><a class="cv3-card" href="/album/thad-jones-the-magnificent-thad-jones-volume-3-2652/"><span class="cv3-jk"><img src="/media/home/arrivals/ar-261218-18-011-480.webp" srcset="/media/home/arrivals/ar-261218-18-011-256.webp 256w, /media/home/arrivals/ar-261218-18-011-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Thad Jones 〈The Magnificent Thad Jones Volume 3〉 자켓" decoding="async"></span><span class="cv3-ar">Thad Jones</span><span class="cv3-al">The Magnificent Thad Jones Volume 3</span><span class="cv3-ed">US 1st Press · 1957</span><span class="cv3-pr">₩2,890,000 <span class="cv3-ch">매장</span></span></a><a class="cv3-card" href="/album/ella-fitzgerald-sings-the-cole-porter-song-book-585/"><span class="cv3-jk"><img src="/media/home/online/op-260821-jazz-03-480.webp" srcset="/media/home/online/op-260821-jazz-03-256.webp 256w, /media/home/online/op-260821-jazz-03-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Ella Fitzgerald 〈Sings The Cole Porter Song Book〉 자켓" decoding="async"></span><span class="cv3-ar">Ella Fitzgerald</span><span class="cv3-al">Sings The Cole Porter Song Book</span><span class="cv3-ed">US 1st Press · 1956</span><span class="cv3-pr">₩89,000 <span class="cv3-ch">온라인 창고</span></span></a><a class="cv3-card" href="/album/miles-davis-19-orchestra-under-miles-ahead-1355/"><span class="cv3-jk"><img src="/media/home/online/op-261030-jazz2-05-480.webp" srcset="/media/home/online/op-261030-jazz2-05-256.webp 256w, /media/home/online/op-261030-jazz2-05-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Miles Davis + 19 - Orchestra Under The Direction Of Gil Evans 〈Miles Ahead〉 자켓" decoding="async"></span><span class="cv3-ar">Miles Davis + 19 - Orchestra Under The Direction Of Gil Evans</span><span class="cv3-al">Miles Ahead</span><span class="cv3-ed">US 1st Press · 1957</span><span class="cv3-pr">₩179,000 <span class="cv3-ch">온라인 창고</span></span></a><a class="cv3-card" href="/album/lou-donaldson-the-natural-soul-2662/"><span class="cv3-jk"><img src="/media/home/arrivals/ar-261218-18-006-480.webp" srcset="/media/home/arrivals/ar-261218-18-006-256.webp 256w, /media/home/arrivals/ar-261218-18-006-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Lou Donaldson 〈The Natural Soul〉 자켓" decoding="async"></span><span class="cv3-ar">Lou Donaldson</span><span class="cv3-al">The Natural Soul</span><span class="cv3-ed">US 1st Press · 1963</span><span class="cv3-pr">₩549,000 <span class="cv3-ch">매장</span></span></a><a class="cv3-card" href="/album/mccoy-tyner-trio-with-roy-reaching-fourth-2127/"><span class="cv3-jk"><img src="/media/home/arrivals/ar-261124-06-008-480.webp" srcset="/media/home/arrivals/ar-261124-06-008-256.webp 256w, /media/home/arrivals/ar-261124-06-008-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="McCoy Tyner Trio With Roy Haynes And Henry Grimes 〈Reaching Fourth〉 자켓" loading="lazy" decoding="async"></span><span class="cv3-ar">McCoy Tyner Trio With Roy Haynes And Henry Grimes</span><span class="cv3-al">Reaching Fourth</span><span class="cv3-ed">US 1st Press · 1963</span><span class="cv3-pr">₩290,000 <span class="cv3-ch">매장</span></span></a><a class="cv3-card" href="/album/lee-morgan-cornbread-595/"><span class="cv3-jk"><img src="/media/home/online/op-260821-jazz-16-480.webp" srcset="/media/home/online/op-260821-jazz-16-256.webp 256w, /media/home/online/op-260821-jazz-16-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Lee Morgan 〈Cornbread〉 자켓" loading="lazy" decoding="async"></span><span class="cv3-ar">Lee Morgan</span><span class="cv3-al">Cornbread</span><span class="cv3-ed">US 1st Press · 1967</span><span class="cv3-pr">₩539,000 <span class="cv3-ch">온라인 창고</span></span></a></div></section><section class="cv3-sec cv3-t3"><div class="cv3-rail"><h2>시대로 보기</h2></div><div class="cv3-main"><p class="cv3-r-in">코디드바이닐즈가 다뤄 온 판으로 미국 재즈의 흐름을 짚습니다. 시대마다 판이 남은 레이블이 다릅니다.</p><div class="cv3-r-grp"><div class="cv3-r-ln"><div class="cv3-r-k">비밥<span class="nb">(Bebop)</span><small>1940년대 초~</small></div><div class="cv3-r-v"><p>스윙 빅밴드에서 1941년 무렵 갈라져 나온 소편성 연주입니다. 찰리 파커<span class="nb">(Charlie</span> <span class="nb">Parker),</span> 디지 길레스피<span class="nb">(Dizzy</span> <span class="nb">Gillespie),</span> 셀로니어스 몽크<span class="nb">(Thelonious</span> <span class="nb">Monk)가</span> 설계자로 꼽힙니다. 1942년부터 1944년까지 이어진 미국음악가연맹<span class="nb">(AFM)의</span> 녹음 금지로, 초기 비밥은 음반에 드물게 남았습니다.</p></div></div><div class="cv3-r-ln"><div class="cv3-r-k">쿨<span class="nb">(Cool</span> <span class="nb">Jazz)</span><small>1948~</small></div><div class="cv3-r-v"><p>시작점은 1948년, 마일스 데이비스<span class="nb">(Miles</span> <span class="nb">Davis)의</span> 9인조 <span class="nb">'Birth</span> of the <span class="nb">Cool'</span> 세션입니다. 이 결은 서부의 웨스트코스트 재즈로 이어졌고, 우리가 여러 판본으로 다뤄 온 데이브 브루벡<span class="nb">(Dave</span> <span class="nb">Brubeck)</span> 콰르텟의 <a href="/journal/dave-brubeck-time-out/">Time Out</a>이 그 언저리에 있습니다. 웨스트코스트를 기록한 레이블로는 1951년 로스앤젤레스의 <a href="/label/contemporary-records/">컨템포러리<span class="nb">(Contemporary)</span></a>가 있습니다.</p></div></div><div class="cv3-r-ln"><div class="cv3-r-k">하드밥<span class="nb">(Hard</span> <span class="nb">Bop)</span><small>1950년대 중반~</small></div><div class="cv3-r-v"><p>1950년대 중반, 비밥에 리듬 앤 블루스와 가스펠, 블루스를 다시 들인 흐름입니다. 부분적으로는 쿨재즈의 클래식 경사에 대한 반동이었습니다. 출발점으로는 아트 블레이키<span class="nb">(Art</span> <span class="nb">Blakey)와</span> 호레이스 실버<span class="nb">(Horace</span> <span class="nb">Silver)의</span> 재즈 메신저스<span class="nb">(Jazz</span> <span class="nb">Messengers)가</span> 꼽힙니다 — 1955년 <a href="/journal/jazz-messengers-cafe-bohemia-vol1/">카페 보헤미아 실황</a>은 우리가 저널로 자세히 본 판이기도 합니다. 존 콜트레인<span class="nb">(John</span> <span class="nb">Coltrane)의</span> Blue Train까지, 이 시대의 판이 가장 두껍게 남은 곳이 <a href="/label/blue-note/">블루노트<span class="nb">(Blue</span> <span class="nb">Note)</span></a>와 <a href="/label/prestige/">프레스티지<span class="nb">(Prestige)</span></a>입니다.</p></div></div><div class="cv3-r-ln"><div class="cv3-r-k">모달<span class="nb">(Modal</span> <span class="nb">Jazz)</span><small>1959</small></div><div class="cv3-r-v"><p>기준점은 1959년, 마일스 데이비스의 Kind of Blue입니다. 우리가 가장 자주 다시 들인 재즈 음반이기도 합니다 — 판본을 바꿔 가며 거듭 다뤘습니다. 판은 <a href="/label/columbia/">컬럼비아<span class="nb">(Columbia)</span></a>에서 나왔습니다.</p></div></div><div class="cv3-r-ln"><div class="cv3-r-k">소울재즈<span class="nb">(Soul</span> <span class="nb">Jazz)</span><small>1950년대 중반~1960년대</small></div><div class="cv3-r-v"><p>하드밥에서 갈라져 블루스와 가스펠, R&amp;B 쪽으로 더 기운 흐름입니다. 해먼드 B3 오르간이 편성의 중심에 있고, 전성기는 1960년대 중후반이었습니다. 지미 스미스<span class="nb">(Jimmy</span> <span class="nb">Smith)가</span> 오르간을, 스탠리 터렌타인<span class="nb">(Stanley</span> <span class="nb">Turrentine)이</span> 테너를 맡은 1960년 <a data-cv-auto="entity" href="/label/blue-note/">블루노트</a> 세션 <span class="nb">'Back</span> at the Chicken <span class="nb">Shack'이</span> 대표 녹음으로 꼽힙니다. 두 사람의 판은 우리도 거듭 다뤘습니다.</p></div></div><div class="cv3-r-ln"><div class="cv3-r-k">포스트밥<span class="nb">(Post-Bop)</span><small>1960년대 초중반</small></div><div class="cv3-r-v"><p>밥과 모달, 프리재즈의 어법을 섞은 1960년대 초중반의 소편성 재즈를 묶어 부르는 말입니다. 경계가 또렷한 양식이라기보다, 나중에 붙은 우산 같은 이름입니다. 마일스 데이비스 두 번째 퀸텟의 Miles Smiles, 허비 행콕<span class="nb">(Herbie</span> <span class="nb">Hancock)의</span> Maiden Voyage가 이 자리에 놓입니다 — 둘 다 우리가 여러 번 다룬 판입니다.</p></div></div><div class="cv3-r-ln"><div class="cv3-r-k">보사노바<span class="nb">(Bossa</span> <span class="nb">Nova)</span><small>1963–64 미국 유입</small></div><div class="cv3-r-v"><p>리우데자네이루에서 삼바와 쿨재즈가 만난 브라질의 흐름입니다. 창시자로는 안토니우 카를루스 조빙<span class="nb">(Antônio</span> Carlos <span class="nb">Jobim)과</span> 주앙 지우베르투<span class="nb">(João</span> <span class="nb">Gilberto)가</span> 꼽힙니다. 미국에 자리 잡은 분수령은 스탠 게츠<span class="nb">(Stan</span> <span class="nb">Getz)와</span> 함께한 Getz/Gilberto — 1963년 3월 뉴욕에서 녹음돼 이듬해 <a href="/label/verve-records/">버브<span class="nb">(Verve)</span></a>에서 나왔고, 1965년 그래미 <span class="nb">'올해의</span> <span class="nb">앨범'까지</span> 올랐습니다. 이 판 역시 우리가 여러 번 다뤘습니다.</p></div></div><div class="cv3-r-ln"><div class="cv3-r-k">퓨전·크로스오버<span class="nb">(Fusion)</span><small>1969~</small></div><div class="cv3-r-v">
+            <p>흔히 1970년의 Bitches Brew를 퓨전의 시작으로 꼽지만, 문을 연 판은 한 해 앞선 In a Silent Way<span class="nb">(1969)입니다.</span> 둘 다 마일스 데이비스입니다. Bitches Brew는 우리가 거듭 다룬 판이기도 합니다.</p>
+            <p>1970년대는 코디드바이닐즈 재즈 서가에서 가장 두터운 시대입니다. <a data-cv-auto="entity" href="/person/creed-taylor/">크리드 테일러</a><span class="nb">(Creed</span> <span class="nb">Taylor)의</span> <a data-cv-auto="entity" href="/label/cti-records/">CTI</a>는 크로스오버를 상업의 궤도에 올린 레이블입니다. 데오다토<span class="nb">(Deodato)의</span> 1973년 빌보드 Hot 100 2위가 그 증거입니다. 조지 벤슨<span class="nb">(George</span> <span class="nb">Benson)의</span> <span class="nb">Breezin',</span> 그로버 워싱턴 주니어<span class="nb">(Grover</span> Washington, <span class="nb">Jr.)의</span> Winelight — 이 계보에서 우리가 거듭 다룬 판들입니다.</p>
+            <p>같은 1970년대의 반대편 결도 있습니다. <a data-cv-auto="entity" href="/person/norman-granz/">노먼 그란츠</a><span class="nb">(Norman</span> <span class="nb">Granz)가</span> 1973년 세운 <a href="/label/pablo-records/">파블로<span class="nb">(Pablo)</span></a>는 스윙과 밥 시대 거장들의 만년을 기록했습니다. 같은 10년 안에 크로스오버와 거장들의 만년 기록이 나란히 있습니다 — 우리 1970년대 서가가 두터운 이유입니다.</p>
+          </div></div></div></div></section><section class="cv3-sec cv3-t3"><div class="cv3-rail"><h2>레이블로 보기</h2></div><div class="cv3-main"><p class="cv3-r-in">초판 표식도, 녹음의 결도 레이블에서 갈립니다.</p><div class="cv3-r-two"><div><a class="cv3-r-nm" href="/label/blue-note/">블루노트<span class="nb">(Blue</span> <span class="nb">Note)</span> →</a><p class="cv3-r-mt">설립 1939</p><p class="cv3-r-tx">알프레드 라이언<span class="nb">(Alfred</span> <span class="nb">Lion)이</span> 세운 하드밥·소울재즈의 본진입니다. 초판 표식이 가장 촘촘하게 정리된 레이블이기도 합니다.</p></div><div><a class="cv3-r-nm" href="/label/verve-records/">버브<span class="nb">(Verve)</span> →</a><p class="cv3-r-mt">설립 1956</p><p class="cv3-r-tx">노먼 그란츠가 세웠습니다. JATP 실황과 보컬, 그리고 Getz/Gilberto가 여기서 나왔습니다.</p></div><div><a class="cv3-r-nm" href="/label/prestige/">프레스티지<span class="nb">(Prestige)</span> →</a><p class="cv3-r-mt">설립 1949</p><p class="cv3-r-tx">밥 와인스톡<span class="nb">(Bob</span> <span class="nb">Weinstock)의</span> 레이블. 1950년대 하드밥 블로윙 세션이 두껍고, 이 시기 녹음 다수가 루디 반 겔더<span class="nb">(Rudy</span> Van <span class="nb">Gelder)의</span> 손을 거쳤습니다.</p></div><div><a class="cv3-r-nm" href="/label/impulse/">임펄스<span class="nb">(Impulse!)</span> →</a><p class="cv3-r-mt">설립 1960&nbsp;· 첫 발매 1961</p><p class="cv3-r-tx"><span class="nb">'The</span> House That Trane <span class="nb">Built'</span> — 존 콜트레인의 집으로 불립니다. 스피리추얼 재즈의 자리입니다.</p></div><div><a class="cv3-r-nm" href="/label/atlantic/">애틀랜틱<span class="nb">(Atlantic)</span> →</a><p class="cv3-r-mt">재즈 부문 1955</p><p class="cv3-r-tx">1955년 네수히 에르테군<span class="nb">(Nesuhi</span> <span class="nb">Ertegun)이</span> 합류하며 재즈 부문이 섰습니다. 콜트레인의 Giant Steps, 찰스 밍거스<span class="nb">(Charles</span> <span class="nb">Mingus),</span> 모던 재즈 콰르텟<span class="nb">(MJQ)이</span> 여기 있습니다.</p></div><div><a class="cv3-r-nm" href="/label/riverside-records/">리버사이드<span class="nb">(Riverside)</span> →</a><p class="cv3-r-mt">설립 1953</p><p class="cv3-r-tx">오린 킵뉴스<span class="nb">(Orrin</span> <span class="nb">Keepnews)가</span> 셀로니어스 몽크와 빌 에반스<span class="nb">(Bill</span> <span class="nb">Evans)를</span> 다시 세운 레이블입니다.</p></div><div><a class="cv3-r-nm" href="/label/pablo-records/">파블로<span class="nb">(Pablo)</span> →</a><p class="cv3-r-mt">설립 1973</p><p class="cv3-r-tx">노먼 그란츠의 후기 레이블 — 거장들의 만년 기록입니다.</p></div><div><a class="cv3-r-nm" href="/label/contemporary-records/">컨템포러리<span class="nb">(Contemporary)</span> →</a><p class="cv3-r-mt">설립 1951</p><p class="cv3-r-tx">레스터 코에니그<span class="nb">(Lester</span> <span class="nb">Koenig)의</span> 할리우드 레이블. 웨스트코스트 재즈의 축이지만, 거기에만 매이지 않았습니다.</p></div><div><a class="cv3-r-nm" href="/label/cti-records/">CTI →</a><p class="cv3-r-mt">설립 1967&nbsp;· 독립 1970</p><p class="cv3-r-tx">크리드 테일러의 레이블. A&amp;M 산하에서 시작해 1970년 독립했습니다. 1970년대 크로스오버의 한 축입니다.</p></div><div><span class="cv3-r-nm">모자이크<span class="nb">(Mosaic)</span></span><p class="cv3-r-mt">설립 1982&nbsp;· 첫 발매 1983</p><p class="cv3-r-tx">마이클 쿠스쿠나<span class="nb">(Michael</span> <span class="nb">Cuscuna)가</span> 메이저 카탈로그를 빌려 약 <span class="nb">5,000장</span> 한정 박스셋으로 엮은 리이슈 레이블입니다.</p></div></div></div></section><section class="cv3-sec cv3-t3"><div class="cv3-rail"><h2>초판을 어떻게 가리나</h2></div><div class="cv3-main"><div class="cv3-dx"><p>레이블마다 초판 표식이 다릅니다. 블루노트는 라벨의 주소 표기<span class="nb">(NY</span> USA <span class="nb">등),</span> Plastylite <span class="nb">'ear'</span> 각인, 런아웃의 <a data-cv-auto="entity" href="/person/rudy-van-gelder/">Van Gelder</a> 스탬프를 함께 봅니다. 라벨 색과 런아웃 각인을 맞춰 보면 초반을 가려낼 수 있습니다. 딥그루브는 시대의 표식이지 음질의 보증이 아닙니다 — 이런 구분까지 가려서 기록합니다. 시대별 표식이 어떻게 갈리는지는 <a href="/label/">각 레이블 페이지</a>에 정리해 두었습니다.</p><div class="cv3-cl cv3-cl5"><p>코디드바이닐즈는 라벨과 런아웃을 직접 판독해 초판을 식별하고 판본으로 기록합니다.</p><p class="cv3-r-nav2"><a href="/guide/original-pressing/">도금과 프레싱</a><a href="/guide/grading/">등급 기준</a><a href="/person/rudy-van-gelder/">Rudy Van Gelder</a></p></div></div></div></section><section class="cv3-sec"><h2 class="cv3-r-hd">저널</h2><div class="cv3-r-w6"><a class="cv3-r-jc" href="/journal/john-coltrane-time/"><span class="cv3-r-im"><img src="/media/home/journal-hub-john-coltrane-time-480.webp" srcset="/media/home/journal-hub-john-coltrane-time-256.webp 256w, /media/home/journal-hub-john-coltrane-time-480.webp 480w" sizes="(max-width:860px) 34vw, 17vw" width="480" height="480" alt="" loading="lazy" decoding="async"></span><span class="cv3-r-nm">콜트레인의 시간</span></a><a class="cv3-r-jc" href="/journal/jazz-messengers-cafe-bohemia-vol1/"><span class="cv3-r-im"><img src="/media/home/jazzmessengers-480.webp" srcset="/media/home/jazzmessengers-256.webp 256w, /media/home/jazzmessengers-480.webp 480w" sizes="(max-width:860px) 34vw, 17vw" width="480" height="480" alt="" loading="lazy" decoding="async"></span><span class="cv3-r-nm">함께 머무는 밴드</span></a><a class="cv3-r-jc" href="/journal/dave-brubeck-time-out/"><span class="cv3-r-im"><img src="/media/home/brubeck-480.webp" srcset="/media/home/brubeck-256.webp 256w, /media/home/brubeck-480.webp 480w" sizes="(max-width:860px) 34vw, 17vw" width="480" height="480" alt="" loading="lazy" decoding="async"></span><span class="cv3-r-nm">춤출 수 없는 박자</span></a><a class="cv3-r-jc" href="/journal/gigi-gryce-jazz-lab-quintet/"><span class="cv3-r-im"><img src="/media/home/gigi-gryce-jazz-lab-quintet-480.webp" srcset="/media/home/gigi-gryce-jazz-lab-quintet-256.webp 256w, /media/home/gigi-gryce-jazz-lab-quintet-480.webp 480w" sizes="(max-width:860px) 34vw, 17vw" width="480" height="480" alt="" loading="lazy" decoding="async"></span><span class="cv3-r-nm">새 옷을 입은 오랜 친구</span></a><a class="cv3-r-jc" href="/journal/wes-montgomery-incredible-jazz-guitar/"><span class="cv3-r-im"><img src="/media/home/wes-montgomery-cover-480.webp" srcset="/media/home/wes-montgomery-cover-256.webp 256w, /media/home/wes-montgomery-cover-480.webp 480w" sizes="(max-width:860px) 34vw, 17vw" width="480" height="480" alt="" loading="lazy" decoding="async"></span><span class="cv3-r-nm">조용히 치려던 기타</span></a><a class="cv3-r-jc" href="/journal/george-braith-soul-stream/"><span class="cv3-r-im"><img src="/media/home/braith-480.webp" srcset="/media/home/braith-256.webp 256w, /media/home/braith-480.webp 480w" sizes="(max-width:860px) 34vw, 17vw" width="480" height="480" alt="" loading="lazy" decoding="async"></span><span class="cv3-r-nm">마디 없이 쓴 슬픔</span></a></div></section><section class="cv3-sec cv3-t3"><div class="cv3-rail"></div><div class="cv3-main"><p class="cv3-drs"><a href="/album/?g=jazz">재즈 판 →</a></p></div></section></main>
+<footer class="cv3-ft">
     <div class="cv3-ft-cols">
       <div class="cv3-ft-col cv3-ft-store"><a class="cv3-ft-mark" href="/"><img src="/assets/cv_wordmark_ink.svg" alt="코디드바이닐즈" width="140" height="11"></a><span>코디드바이닐즈 회현</span><span>회현 지하쇼핑센터 마열 3호</span><a href="https://www.instagram.com/codedvinyls/" target="_blank" rel="noopener">인스타그램 @codedvinyls</a></div>
       <div class="cv3-ft-col"><span class="cv3-ft-h">둘러보기</span><a href="/album/">앨범</a><a href="/arrivals/">입고</a><a href="/archive/">아카이브</a><a href="/journal/">저널</a><a href="/store.html#visit">회현동 매장</a></div>
@@ -320,6 +61,6 @@ footer{background:var(--ink);color:var(--paper)}
   </footer>
 </div>
 
-<script src="/assets/cv3-gallery.js?v=3ed819dd2075" defer></script>
+<script src="/assets/cv3-gallery.js?v=d82d68dd28e7" defer></script>
 </body>
 </html>

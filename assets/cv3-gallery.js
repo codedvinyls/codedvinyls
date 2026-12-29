@@ -4,7 +4,7 @@
    가르기 낱말 = 마크업 site_gallery_pages.py(nav.cv3-wtabs a[data-view] · 홈 section.cv3-wsec[data-view] · 목록 main.cv3-wkp[data-gview]).
    스크립트가 없으면 홈 = 「전체」 꼴 그대로 · 목록 = 전부 보이고, 낱말은 제 주소(입고 목록)로 간다.
    ③ 3e — 레이블 쪽 첫 보기 장수 = 벽 열 수 × 3줄(「더 보기」 걸음 = 열 수 × 6) · 회차 쪽 묶음 한 벽(묶음이 둘 이상 · 1024 이상):
-      묶음 머리 줄(.cv3-sgrp-h)을 그 묶음 첫 판 칸 안으로 옮기고(이름표 · 새 글자 0) 벽 위에 묶음 바로 가기 줄(nav.cv3-gjump — 낱말 = 묶음 이름 · 장수 그대로 · 낭독 이름 「묶음」 = 편집장 dg-1234)을 세운다.
+      묶음 머리 줄(.cv3-sgrp-h)을 그 묶음 첫 판 칸 안으로 옮기고(이름표 · 새 글자 0) 벽 위에 묶음 바로 가기 줄(nav.cv3-gjump — 낱말 = 묶음 이름 · 낭독 이름 「묶음」 = 편집장 dg-1234)을 세운다.
       1023 이하로 줄면 머리 줄을 제자리로 돌린다. 이 파일은 cv3-read.js 보다 먼저 실린다(site_gallery.apply — 그 파일이 data-n 을 읽기 전). */
 (function () {
   var hd = document.querySelector("header.cv3-hd");
@@ -71,12 +71,11 @@
   nav.className = "cv3-gjump";
   nav.setAttribute("aria-label", "묶음");   /* 낭독 이름 = 편집장 dg-1234(원천 = 매장 회차 설명 글이 이 칸을 부르는 낱말) */
   groups.forEach(function (x, i) {
-    var k = x.h.querySelector(".cv3-sgk"), n = x.h.querySelector(".cv3-sgn");
+    var k = x.h.querySelector(".cv3-sgk");
     x.h.id = "cv3-g" + i;
     var a = document.createElement("a");
     a.href = "#cv3-g" + i;
     a.textContent = k ? k.textContent : "";
-    if (n) { var c = document.createElement("span"); c.textContent = n.textContent; a.appendChild(c); }
     nav.appendChild(a);
   });
   var mq = window.matchMedia("(min-width:1024px)");

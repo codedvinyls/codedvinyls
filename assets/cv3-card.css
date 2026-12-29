@@ -3,7 +3,7 @@
    마크업 = _tools/site_card.py. 거는 쪽 = 앨범 목록(site_album_v3 · cv3-album.css 앞) · 앨범 쪽(site_album_detail_v3 · cv3-detail.css 앞).
    토큰 --cv3-… 은 cv3-base.css 가 정한다(틀 v3 위에서만). 전환 · 애니메이션 · 그림자 · 둥근 모서리 0 · 외부 주소 0. */
 
-/* ── 판 카드(§6-2) ── 받침 정사각 · 글 넉 줄 · 가격 줄은 늘 같은 높이 */
+/* ── 판 카드(§6-2) ── 받침 정사각 · 글 넉 줄 · 가격 줄 = 가격 + 위치 글자(「매장」/「온라인 창고」) */
 .cv3-card{display:flex;flex-direction:column;min-width:0;margin:0;padding:0;border:0;color:var(--cv3-ink);text-decoration:none;
   font-family:var(--cv3-sans);font-weight:400;font-style:normal;font-synthesis:none;letter-spacing:0;text-align:left;
   word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
@@ -15,9 +15,9 @@
   font-size:var(--cv3-ui);line-height:1.4}
 .cv3-card .cv3-ed{display:block;min-height:1.4em;margin-top:var(--cv3-s2);font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted);
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cv3-card .cv3-pr{display:block;min-height:1.4em;margin-top:var(--cv3-s1);font-size:var(--cv3-ui);font-weight:500;line-height:1.4;
-  font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cv3-card .cv3-pr .cv3-ch{font-weight:400;color:var(--cv3-muted)}
+.cv3-card .cv3-pr{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:var(--cv3-s2);min-height:1.4em;margin-top:var(--cv3-s1);font-size:var(--cv3-ui);font-weight:500;line-height:1.4;
+  font-variant-numeric:tabular-nums;white-space:nowrap}   /* ★261226 자르지 않는다 — 자리가 모자라면 위치 글자만 다음 줄 */
+.cv3-card .cv3-pr .cv3-ch{font-size:var(--cv3-sm);font-weight:400;color:var(--cv3-ink2)}
 .cv3-card .cv3-pr.cv3-so{font-weight:400;color:var(--cv3-sold)}
 .cv3-card:focus-visible{outline:2px solid var(--cv3-ink);outline-offset:2px}
 /* 회차 쪽 꼴(site_card.split) — 카드 껍데기 = div · 늘인 고리(a.cv3-go)가 카드 전체를 덮는다 · 감싼 칸(span.cv3-var = 공유 투영)은 상자를 만들지 않는다 */

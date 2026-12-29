@@ -28,87 +28,13 @@
 </script>
 <link rel="stylesheet" href="/assets/fonts/cv-fonts.css?v=7312f61dab8a">
 <link rel="stylesheet" href="/assets/cv-type.css?v=9770cfffc9db">
-<style>
-:root{
-  --paper:#f7f4ec; --surface:#fffdf8; --ink:#1f1e1b; --muted:#817b70;
-  --line:#e4dcd0; --yellow:#ffcd00; --max:1440px;
-  --sans:"Pretendard","Apple SD Gothic Neo",Arial,sans-serif;
-  --mono:"Courier New",monospace;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-text-size-adjust:100%}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.page{max-width:var(--max);margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
-.mono{font-family:var(--mono);font-size:12px;line-height:1.5;color:var(--muted);letter-spacing:.02em}
-
-.top-grid{display:grid;grid-template-columns:260px repeat(4,1fr);border-bottom:1px solid var(--line);background:var(--surface)}
-.logo-cell{min-height:104px;padding:26px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:14px}
-.logo-cell img{width:188px;height:auto}
-.logo-sub{font-family:var(--mono);font-size:11px;color:var(--muted)}
-.nav-cell{min-height:104px;border-right:1px solid var(--line);padding:26px 18px;font-family:var(--mono);font-size:12.5px;letter-spacing:.05em;display:flex;align-items:flex-start;justify-content:space-between}
-.nav-cell:last-child{border-right:0}
-.nav-dot{width:9px;height:9px;border:1px solid var(--line)}
-.nav-cell:hover .nav-dot,.nav-cell.active .nav-dot{background:var(--yellow);border-color:var(--yellow)}
-.nav-cell.store{background:var(--yellow);color:var(--ink);font-weight:700}
-.nav-cell.store .nav-dot{background:var(--ink);border-color:var(--ink)}
-.nav-cell.store:hover{background:var(--ink);color:var(--paper)}
-
-.crumb{border-bottom:1px solid var(--line);background:var(--surface);padding:16px 26px;font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.05em;display:flex;gap:10px;align-items:center}
-.crumb a:hover{color:var(--ink)}
-
-.art-hero{padding:clamp(48px,6vw,96px) clamp(24px,4vw,56px) clamp(36px,4vw,56px);border-bottom:1px solid var(--line);background:var(--paper)}
-.art-hero .wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
-.art-hero .kicker{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em}
-.art-hero h1{margin:0;font-size:clamp(28px,4.2vw,46px);line-height:1.16;font-weight:800;letter-spacing:-.01em}
-.art-hero .dek{font-size:clamp(16px,1.8vw,18px);line-height:1.7;color:var(--muted)}
-.art-hero .byline{font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.05em;border-top:1px solid var(--line);padding-top:16px;display:flex;gap:16px;flex-wrap:wrap}
-
-.prose{max-width:760px;margin:0 auto;padding:clamp(40px,5vw,72px) clamp(24px,4vw,56px)}
-.prose h2{margin:46px 0 14px;font-size:clamp(20px,2.6vw,26px);font-weight:800;line-height:1.25}
-.prose h2:first-child{margin-top:0}
-.prose p{margin:0 0 18px;font-size:16px;line-height:1.9;color:#2c2a26}
-.prose b{font-weight:700;color:var(--ink)}
-
-.labels{border:1px solid var(--line);margin:8px 0 26px}
-.labels div{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;gap:16px;font-size:14px}
-.labels div:last-child{border-bottom:0}
-.labels span{font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.05em;min-width:64px;flex:none;padding-top:3px}
-.labels b{color:var(--ink);font-weight:600;line-height:1.6}
-
-.callout{margin:8px 0 26px;padding:22px 24px;background:var(--ink);color:var(--paper);border-left:3px solid var(--yellow)}
-.callout p{margin:0;font-size:15.5px;line-height:1.8;color:rgba(247,244,236,.9)}
-.callout a{color:var(--yellow);border-bottom:1px solid var(--yellow);padding-bottom:1px}
-
-footer{background:var(--ink);color:var(--paper)}
-.footer-docs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid rgba(247,244,236,.18)}
-.footer-docs a{padding:22px 26px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;display:flex;justify-content:space-between;border-right:1px solid rgba(247,244,236,.18)}
-.footer-docs a:last-child{border-right:0}
-.footer-docs a:hover{color:var(--yellow)}
-.footer-base{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px 26px;font-family:var(--mono);font-size:12px;flex-wrap:wrap}
-
-@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
-@media(max-width:1080px){
-  .top-grid{grid-template-columns:1fr 1fr}
-  .logo-cell{grid-column:1/3;border-right:0;border-bottom:1px solid var(--line)}
-  .nav-cell:nth-child(even){border-right:0}
-}
-@media(max-width:680px){
-  .page{border-left:0;border-right:0}
-  .nav-cell{min-height:60px;padding:16px 14px;font-size:11.5px}
-  .footer-docs{grid-template-columns:1fr}
-  .footer-docs a{border-right:0;border-bottom:1px solid rgba(247,244,236,.18)}
-  .footer-base{flex-direction:column;gap:8px;align-items:flex-start}
-}
-</style>
-<link rel="stylesheet" href="/assets/cv-album.css?v=2211d9c3a345">
-<link rel="stylesheet" href="/assets/cv-links.css?v=5db51e54fc8e">
-<link rel="stylesheet" href="/assets/cv-body.css?v=91537a25a6aa">
-<link rel="stylesheet" href="/assets/cv3-skin.css?v=97bfc58078f5">
-<link rel="stylesheet" href="/assets/cv3-gallery.css?v=50cbba7ba076">
+<link rel="stylesheet" href="/assets/cv3-card.css?v=28c813cca375">
+<link rel="stylesheet" href="/assets/cv3-read.css?v=612aa76ea075">
+<link rel="stylesheet" href="/assets/cv3-info.css?v=f59b1ca7b1ab">
+<link rel="stylesheet" href="/assets/cv3-gallery.css?v=8ff20ee4a5c3">
+<link rel="stylesheet" href="/assets/cv3-rest.css?v=4c92752fca63">
 </head>
-<body class="cvf-on cvb-on cvb-gen cv3-skin cv3-gal">
+<body class="cvf-on cv3-gal">
 <div class="page" id="top">
 
   <div class="cv3-strip"><div class="cv3-strip-in"><p class="cv3-strip-notice" data-cv-projection="cv3-notice"><a href="/notice/"><span class="cv3-k">공지</span><span>매장 오픈 일정 안내 외 2건</span><span aria-hidden="true">→</span></a></p><p class="cv3-strip-hours">회현동 매장 · 화·금·토 13:00–19:30 · 월·수·목·일 정기 휴무</p></div></div>
@@ -119,40 +45,8 @@ footer{background:var(--ink);color:var(--paper)}
     <form class="cv3-q" action="/album/" method="get" role="search"><label><span>찾기</span><input type="search" name="q" placeholder="아티스트 · 앨범 · 레이블" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label></form>
     <a class="cv3-q-go" href="/album/">찾기</a>
   </header>
-
-  <nav class="crumb" aria-label="경로"><a href="/archive/">아카이브</a></nav>
-
-  <article>
-    <div class="art-hero">
-      <div class="wrap">
-        <h1>소울은 레이블마다 색이 다릅니다</h1>
-        <p class="dek">코디드바이닐즈의 소울은 1970년대를 중심으로 모읍니다. 디트로이트 <a class="entity-link" href="/label/motown/">모타운</a>, 멤피스 스택스, 뉴욕 <a class="entity-link" href="/label/atlantic/">애틀랜틱</a> — 레이블마다 사운드의 색이 다릅니다.</p>
-        </div>
-    </div>
-
-    <section class="cva cval cvl is-first"><ul class="cval-grid"><li class="cval-cell"><a href="/album/diana-ross-all-the-great-hits-2645/"><span class="cval-img"><img src="/assets/arrivals/ar-261218-17-028.jpg" alt="Diana Ross 〈All The Great Hits〉 자켓" width="1040" height="1040" decoding="async"></span></a></li><li class="cval-cell"><a href="/album/tom-browne-love-approach-2389/"><span class="cval-img"><img src="/assets/arrivals/ar-261201-13-027.jpg" alt="Tom Browne 〈Love Approach〉 자켓" width="1040" height="1040" decoding="async"></span></a></li><li class="cval-cell"><a href="/album/diana-ross-diana-2390/"><span class="cval-img"><img src="/assets/arrivals/ar-261201-13-014.jpg" alt="Diana Ross 〈Diana〉 자켓" width="1040" height="1040" decoding="async"></span></a></li><li class="cval-cell"><a href="/album/little-anthony-the-imperials-little-anthony-the-imperials-2391/"><span class="cval-img"><img src="/assets/arrivals/ar-261201-13-011.jpg" alt="Little Anthony &amp; The Imperials 〈Little Anthony &amp; The Imperials〉 자켓" width="1040" height="1040" decoding="async"></span></a></li></ul><p class="cvl-go"><a href="/album/soul/">소울 판 →</a></p></section>
-
-    <div class="prose">
-      <h2>무엇을 취급하나</h2>
-      <p>특정 목록이 아니라 결로 모읍니다. 무엇이 들고 나는지는 계속 바뀌지만, 다루는 축은 일정합니다.</p>
-      <div class="labels">
-        <div><span>레이블</span><b><a class="entity-link" href="/label/motown/">모타운</a> · 탐라 · 고디 · <a class="entity-link" href="/label/atlantic/">애틀랜틱</a> · 스택스 · <a class="entity-link" href="/label/columbia/">컬럼비아</a> · <a class="entity-link" href="/label/epic/">에픽</a></b></div>
-        <div><span>레퍼토리</span><b>소울 · 펑크 · 디스코 · R&B — 1970년대 중심</b></div>
-      </div>
-      <p>그날의 재고는 매장과 온라인에서 바뀝니다. 소울을 <a href="https://smartstore.naver.com/codedvinyls/category/3849896855e24dd1861519122763d84d" target="_blank" rel="noopener" style="border-bottom:1px solid var(--yellow)">코디드바이닐즈에서 만나보세요</a>.</p>
-
-      <h2>레이블이 곧 사운드입니다</h2>
-      <p>디트로이트 모타운은 팝에 가까운 매끈한 소울, 멤피스 스택스는 거친 서던 소울, 뉴욕 애틀랜틱은 그 사이를 오갑니다. 같은 시기 음반도 어느 레이블에서 나왔느냐에 따라 결이 다릅니다. 라벨·런아웃·매트릭스로 초판을 가립니다.</p>
-      <div class="callout"><p>코디드바이닐즈는 라벨과 런아웃을 직접 판독해 초판을 식별하고 판본으로 기록합니다. → <a href="/guide/original-pressing/">도금과 프레싱</a> · <a href="/guide/grading/">등급 기준</a></p></div>
-
-      <h2>자세히 본 음반</h2>
-      <p>한 장을 깊게 들여다본 기록입니다.</p>
-      <div class="callout"><p>'Strawberry Letter 23'의 원곡을 쓴 열일곱 살 슈기 오티스. → <a href="/journal/shuggie-otis-freedom-flight/">Shuggie Otis — Freedom Flight</a></p></div>
-    </div>
-  
-</article>
-
-  <footer class="cv3-ft">
+<nav class="crumb" aria-label="경로"><a href="/archive/">아카이브</a></nav><main class="cv3-rd cv3-nf cv3-rs"><div class="cv3-pgh cv3-t3"><h1>소울</h1><p class="cv3-r-lead">소울은 레이블마다 색이 다릅니다</p><p class="cv3-dek">코디드바이닐즈의 소울은 1970년대를 중심으로 모읍니다. 디트로이트 <a data-cv-auto="entity" href="/label/motown/">모타운</a>, 멤피스 스택스, 뉴욕 <a data-cv-auto="entity" href="/label/atlantic/">애틀랜틱</a> — 레이블마다 사운드의 색이 다릅니다.</p></div><section class="cv3-sec"><h2 class="cv3-r-hd"><a href="/album/?g=soul">소울 판 →</a></h2><div class="cv3-r-w6 cv3-r-one"><a class="cv3-card" href="/album/martha-the-vandellas-dance-party-1626/"><span class="cv3-jk"><img src="/media/home/arrivals/ar-261107-16-021-480.webp" srcset="/media/home/arrivals/ar-261107-16-021-256.webp 256w, /media/home/arrivals/ar-261107-16-021-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Martha &amp; The Vandellas 〈Dance Party〉 자켓" decoding="async"></span><span class="cv3-ar">Martha &amp; The Vandellas</span><span class="cv3-al">Dance Party</span><span class="cv3-ed">US 1st Press · 1965</span><span class="cv3-pr">₩159,000 <span class="cv3-ch">매장</span></span></a><a class="cv3-card" href="/album/donna-summer-bad-girls-2237/"><span class="cv3-jk"><img src="/media/home/arrivals/ar-261126-09-001-480.webp" srcset="/media/home/arrivals/ar-261126-09-001-256.webp 256w, /media/home/arrivals/ar-261126-09-001-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Donna Summer 〈Bad Girls〉 자켓" decoding="async"></span><span class="cv3-ar">Donna Summer</span><span class="cv3-al">Bad Girls</span><span class="cv3-ed">US 1st Press · 1979</span><span class="cv3-pr">₩35,000 <span class="cv3-ch">매장</span></span></a><a class="cv3-card" href="/album/diana-ross-and-the-supremes-love-child-2153/"><span class="cv3-jk"><img src="/media/home/online/op-261125-soul-01-480.webp" srcset="/media/home/online/op-261125-soul-01-256.webp 256w, /media/home/online/op-261125-soul-01-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Diana Ross And The Supremes 〈Love Child〉 자켓" decoding="async"></span><span class="cv3-ar">Diana Ross And The Supremes</span><span class="cv3-al">Love Child</span><span class="cv3-ed">US 1st Press · 1968</span><span class="cv3-pr">₩39,000 <span class="cv3-ch">매장</span></span></a><a class="cv3-card" href="/album/tower-of-power-urban-renewal-2162/"><span class="cv3-jk"><img src="/media/home/online/op-261125-soul-15-480.webp" srcset="/media/home/online/op-261125-soul-15-256.webp 256w, /media/home/online/op-261125-soul-15-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Tower Of Power 〈Urban Renewal〉 자켓" decoding="async"></span><span class="cv3-ar">Tower Of Power</span><span class="cv3-al">Urban Renewal</span><span class="cv3-ed">US 1st Press · 1975</span><span class="cv3-pr">₩69,000 <span class="cv3-ch">매장</span></span></a><a class="cv3-card" href="/album/the-spellbinders-the-magic-of-2160/"><span class="cv3-jk"><img src="/media/home/online/op-261125-soul-13-480.webp" srcset="/media/home/online/op-261125-soul-13-256.webp 256w, /media/home/online/op-261125-soul-13-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="The Spellbinders 〈The Magic Of〉 자켓" loading="lazy" decoding="async"></span><span class="cv3-ar">The Spellbinders</span><span class="cv3-al">The Magic Of</span><span class="cv3-ed">US 1st Press · 1966</span><span class="cv3-pr">₩89,000 <span class="cv3-ch">매장</span></span></a><a class="cv3-card" href="/album/aretha-franklin-i-never-loved-a-man-the-way-i-love-714/"><span class="cv3-jk"><img src="/media/home/online/op-260904-soul-03-480.webp" srcset="/media/home/online/op-260904-soul-03-256.webp 256w, /media/home/online/op-260904-soul-03-480.webp 480w" sizes="(max-width:600px) calc(50vw - 24px), (max-width:899px) calc(33.4vw - 48px), (max-width:1199px) calc(25vw - 42px), (max-width:1680px) calc(16.7vw - 48px), 232px" width="1040" height="1040" alt="Aretha Franklin 〈I Never Loved A Man The Way I Love You〉 자켓" loading="lazy" decoding="async"></span><span class="cv3-ar">Aretha Franklin</span><span class="cv3-al">I Never Loved A Man The Way I Love You</span><span class="cv3-ed">US 1st Press · 1967</span><span class="cv3-pr">₩49,000 <span class="cv3-ch">온라인 창고</span></span></a></div></section><section class="cv3-sec cv3-t3"><div class="cv3-rail"><h2>무엇을 취급하나</h2></div><div class="cv3-main"><p class="cv3-r-in">특정 목록이 아니라 결로 모읍니다. 무엇이 들고 나는지는 계속 바뀌지만, 다루는 축은 일정합니다.</p><div class="cv3-r-grp"><div class="cv3-r-ln"><div class="cv3-r-k">레이블</div><div class="cv3-r-v"><a data-cv-auto="entity" href="/label/motown/">모타운</a>&nbsp;· 탐라&nbsp;· 고디&nbsp;· <a data-cv-auto="entity" href="/label/atlantic/">애틀랜틱</a>&nbsp;· 스택스&nbsp;· <a data-cv-auto="entity" href="/label/columbia/">컬럼비아</a>&nbsp;· <a data-cv-auto="entity" href="/label/epic/">에픽</a></div></div><div class="cv3-r-ln"><div class="cv3-r-k">레퍼토리</div><div class="cv3-r-v">소울&nbsp;· 펑크&nbsp;· 디스코&nbsp;· R&amp;B — 1970년대 중심</div></div></div></div></section><section class="cv3-sec cv3-t3"><div class="cv3-rail"><h2>레이블이 곧 사운드입니다</h2></div><div class="cv3-main"><div class="cv3-dx"><p>디트로이트 모타운은 팝에 가까운 매끈한 소울, 멤피스 스택스는 거친 서던 소울, 뉴욕 애틀랜틱은 그 사이를 오갑니다. 같은 시기 음반도 어느 레이블에서 나왔느냐에 따라 결이 다릅니다. 라벨·런아웃·매트릭스로 초판을 가립니다.</p><div class="cv3-cl cv3-cl5"><p>코디드바이닐즈는 라벨과 런아웃을 직접 판독해 초판을 식별하고 판본으로 기록합니다.</p><p class="cv3-r-nav2"><a href="/guide/original-pressing/">도금과 프레싱</a><a href="/guide/grading/">등급 기준</a></p></div></div></div></section><section class="cv3-sec cv3-t3"><div class="cv3-rail"><h2>저널</h2></div><div class="cv3-main"><div class="cv3-r-w4"><a class="cv3-r-jc" href="/journal/shuggie-otis-freedom-flight/"><span class="cv3-r-im"><img src="/media/home/shuggie-480.webp" srcset="/media/home/shuggie-256.webp 256w, /media/home/shuggie-480.webp 480w" sizes="(max-width:860px) 34vw, 17vw" width="480" height="480" alt="" loading="lazy" decoding="async"></span><span class="cv3-r-nm">누군가 히트시켜 줄 노래</span></a></div></div></section><section class="cv3-sec cv3-t3"><div class="cv3-rail"></div><div class="cv3-main"><p class="cv3-drs"><a href="/album/?g=soul">소울 판 →</a></p></div></section></main>
+<footer class="cv3-ft">
     <div class="cv3-ft-cols">
       <div class="cv3-ft-col cv3-ft-store"><a class="cv3-ft-mark" href="/"><img src="/assets/cv_wordmark_ink.svg" alt="코디드바이닐즈" width="140" height="11"></a><span>코디드바이닐즈 회현</span><span>회현 지하쇼핑센터 마열 3호</span><a href="https://www.instagram.com/codedvinyls/" target="_blank" rel="noopener">인스타그램 @codedvinyls</a></div>
       <div class="cv3-ft-col"><span class="cv3-ft-h">둘러보기</span><a href="/album/">앨범</a><a href="/arrivals/">입고</a><a href="/archive/">아카이브</a><a href="/journal/">저널</a><a href="/store.html#visit">회현동 매장</a></div>
@@ -163,6 +57,6 @@ footer{background:var(--ink);color:var(--paper)}
   </footer>
 </div>
 
-<script src="/assets/cv3-gallery.js?v=3ed819dd2075" defer></script>
+<script src="/assets/cv3-gallery.js?v=d82d68dd28e7" defer></script>
 </body>
 </html>

@@ -98,7 +98,7 @@
 .cv3-hcard .cv3-al{font-size:var(--cv3-ui);line-height:1.4}
 .cv3-hcard .cv3-ed{margin-top:var(--cv3-s2);font-size:var(--cv3-sm);line-height:1.4;color:var(--cv3-muted)}
 .cv3-hcard .cv3-pr{margin-top:var(--cv3-s1);font-size:var(--cv3-ui);font-weight:500;line-height:1.4;font-variant-numeric:tabular-nums;white-space:nowrap}
-.cv3-hcard .cv3-pr .cv3-ch{font-weight:400;color:var(--cv3-muted)}
+.cv3-hcard .cv3-pr .cv3-ch{margin-left:var(--cv3-s1);font-size:var(--cv3-sm);font-weight:400;color:var(--cv3-ink2)}
 .cv3-hcard .cv3-pr.cv3-so{font-weight:400;color:var(--cv3-sold)}
 .cv3-hcard .cv3-ed:empty,.cv3-hcard .cv3-pr:empty{display:none}
 .cv3-endrec-c .cv3-cards{margin-top:var(--cv3-s3)}
