@@ -1,0 +1,161 @@
+/* CODEDVINYLS 고르고 담는 목록 (2026-12-29 · 시안 통과 [261226-2차]-110) — cv3-album.css · cv3-album-tree.css · cv3-detail.css 뒤.
+   마크업 = _tools/site_shoplist.py. 전부 .cv3-shl 안(스위치가 꺼지면 걸리는 것 0). 색 = cv3-base.css 토큰만 · 노랑은 매장 표시 짧은 줄 하나뿐 · 고른 것 = 1px 밑줄 · 모서리 직각 · 그림자 0.
+   끊는 점 = 899 이하(휴대폰 · 태블릿: 옆으로 미는 줄 둘 + 아래 바로 가기 줄) / 900 이상(왼쪽 장르 칸 + 위 정렬 줄 · 판 열림 = 오른쪽 칸 500). */
+.cv3-shl.cv3-list{padding-top:0;--cv3-bar:58px}
+.cv3-shl .cv3-vh{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}
+.cv3-shl ul{margin:0;padding:0;list-style:none}
+.cv3-shl .cv3-tree,.cv3-shl .cv3-tree ul{column-gap:0}
+.cv3-shl .cv3-tree li,.cv3-shl .cv3-tree ul{display:block}
+.cv3-shl .cv3-tree a,.cv3-shl .cv3-tree button,.cv3-shl .cv3-st a,.cv3-shl .cv3-sht,.cv3-shl .cv3-wl{display:inline-flex;align-items:center;height:44px;padding:0;font-family:var(--cv3-sans);font-size:var(--cv3-ui);line-height:1.4;letter-spacing:0;color:var(--cv3-muted);white-space:nowrap}
+.cv3-shl .cv3-g1 > li > a,.cv3-shl .cv3-g1 > li > button{font-size:var(--cv3-body)}
+.cv3-shl .cv3-tree [aria-current],.cv3-shl .cv3-tree button[aria-pressed="true"],.cv3-shl .cv3-st [aria-current],.cv3-shl .cv3-wl[aria-current]{color:var(--cv3-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.cv3-shl .cv3-tree [aria-disabled="true"],.cv3-shl .cv3-tree li:has(> [aria-disabled="true"]){display:none}   /* 판이 하나도 없는 갈래는 줄에서 뺀다 */
+.cv3-shl .cv3-sht,.cv3-shl .cv3-wl{color:var(--cv3-ink)}
+.cv3-shl .cv3-sht.is-on > .cv3-k,.cv3-shl .cv3-sht.is-on{text-decoration:none}
+.cv3-shl .cv3-sht.is-on::after,.cv3-shl .cv3-wl.has::after{content:"";width:6px;height:6px;margin-left:6px;border-radius:50%;background:var(--cv3-ink)}
+.cv3-shl .cv3-lh{align-items:center;margin:0;background:var(--cv3-paper);border-bottom:1px solid var(--cv3-line);z-index:6}
+.cv3-shl .cv3-lh::after{content:none}
+.cv3-shl .cv3-st{display:flex}
+.cv3-shl .cv3-sheet .cv3-tabs{margin:0;gap:var(--cv3-s4)}
+.cv3-shl .cv3-ax{grid-template-columns:auto minmax(0,1fr)}
+.cv3-shl .cv3-shc{display:none}
+.cv3-shl .cv3-lh.cv3-lh:has(> .cv3-sheet){margin-bottom:0}
+
+/* ── 판 카드 ── 찜 = 가격 줄 오른쪽 끝 44 · 담기가 서면 그 아래 한 줄 */
+.cv3-shl .cv3-cell{position:relative;display:flex;flex-direction:column}
+.cv3-shl .cv3-card .cv3-al{color:var(--cv3-ink2)}
+.cv3-shl .cv3-cell .cv3-pr{padding-right:40px;min-height:44px;align-content:center;margin-top:0}
+.cv3-do{display:none}
+.cv3-on .cv3-do{display:flex;align-items:center;justify-content:space-between}
+.cv3-on .cv3-cell .cv3-do:not(:has(.cv3-add)){position:absolute;right:-11px;bottom:-11px}
+.cv3-shl .cv3-wi{display:grid;place-items:center;width:44px;height:44px;padding:0}
+.cv3-wi::before,.cv3-ic::before{content:"";display:block;width:22px;height:22px;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.cv3-wi,.cv3-ic-w{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M12 20s-7.500-4.700-7.500-10.200A4.200 4.200 0 0 1 12 7.200a4.200 4.200 0 0 1 7.500 2.600C19.500 15.300 12 20 12 20z'/%3E%3C/svg%3E")}
+.cv3-wi[aria-pressed="true"]{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%23000' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M12 20s-7.500-4.700-7.500-10.200A4.200 4.200 0 0 1 12 7.200a4.200 4.200 0 0 1 7.500 2.600C19.500 15.300 12 20 12 20z'/%3E%3C/svg%3E")}
+.cv3-ic-a{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.4'%3E%3Ccircle cx='12' cy='12' r='8.500'/%3E%3Ccircle cx='12' cy='12' r='2.600'/%3E%3C/svg%3E")}
+.cv3-ic-q{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.500'/%3E%3Cpath d='M16 16l4.500 4.500'/%3E%3C/svg%3E")}
+.cv3-ic-b{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M5 8h14l-1.200 12H6.200zM9 8V6.500a3 3 0 0 1 6 0V8'/%3E%3C/svg%3E")}
+.cv3-shl .cv3-add{height:36px;min-width:72px;padding:0 var(--cv3-s3);border:1px solid var(--cv3-ink);font-size:14px;text-align:center}
+.cv3-shl .cv3-add[aria-pressed="true"]{background:var(--cv3-ink);color:var(--cv3-paper)}
+.cv3-shl .cv3-cell.is-now .cv3-jk{outline:1px solid var(--cv3-ink);outline-offset:3px}
+.cv3-shl .cv3-empty:not(:empty){padding:var(--cv3-s7) 0;text-align:center;color:var(--cv3-muted)}
+
+/* ── 알림 한 줄 ── */
+.cv3-shl .cv3-say{position:fixed;left:16px;right:16px;bottom:calc(var(--cv3-bar) + 12px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;justify-content:space-between;max-width:432px;min-height:48px;margin:0 auto;padding:0 var(--cv3-s3);background:var(--cv3-ink);color:var(--cv3-paper)}
+.cv3-shl .cv3-say button{flex:none;margin-left:16px;height:44px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+
+/* ── 겹쳐 보기 ── 앨범 쪽 조각을 한 줄로 세운다 */
+.cv3-shl .cv3-lay{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;background:var(--cv3-paper);outline:0}
+.cv3-lay-h{flex:none;display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 var(--cv3-m);border-bottom:1px solid var(--cv3-line)}
+.cv3-lay-h span{display:flex;gap:var(--cv3-s4)}
+.cv3-shl .cv3-lay-h button{height:44px}
+.cv3-shl .cv3-lay-h button:disabled{color:var(--cv3-line);cursor:default}
+.cv3-lay-x::before{content:"←";content:"←" / "";margin-right:6px}
+.cv3-lay-n::after{content:"→";content:"→" / "";margin-left:6px}
+.cv3-lay-s{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.cv3-lay-s::-webkit-scrollbar{display:none}
+.cv3-lay-s > div{flex:none;width:100%;height:100%;overflow-y:auto;overscroll-behavior-y:contain;scroll-snap-align:start;scroll-snap-stop:always}
+.cv3-lay-b{flex:none;display:flex;align-items:center;gap:var(--cv3-s3);min-height:64px;padding:8px var(--cv3-m) calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--cv3-line)}
+.cv3-lay-b .cv3-pr{flex:1;font-size:20px;white-space:nowrap}
+.cv3-lay-b .cv3-ch{margin-left:6px;font-size:var(--cv3-sm);color:var(--cv3-muted)}
+.cv3-shl .cv3-lay-b .cv3-do{gap:var(--cv3-s2)}
+.cv3-shl .cv3-lay-b .cv3-add{height:48px;min-width:132px;background:var(--cv3-ink);color:var(--cv3-paper)}
+.cv3-shl .cv3-lay .cv3-pd.cv3-pd{padding:0 0 var(--cv3-s5)}
+.cv3-shl .cv3-lay .cv3-top.cv3-top,.cv3-shl .cv3-lay .cv3-sec.cv3-sec{display:block}
+.cv3-shl .cv3-lay .cv3-bx,.cv3-shl .cv3-lay .cv3-sec.cv3-sec{margin:var(--cv3-s4) 0 0;padding:0 var(--cv3-m)}
+.cv3-shl .cv3-lay .cv3-sec-m{margin-top:var(--cv3-s3)}
+.cv3-shl .cv3-lay .cv3-vw.cv3-vw{margin:0}
+.cv3-shl .cv3-lay .cv3-dg.cv3-dg{grid-template-columns:minmax(0,1fr)}      /* 앨범 쪽 규칙은 화면 폭을 보고 두 단이 된다 — 이 칸은 폭 500 */
+.cv3-shl .cv3-lay .cv3-scnt{padding-right:var(--cv3-m)}
+.cv3-shl .cv3-lay .cv3-stage.cv3-stage{width:auto;height:auto;aspect-ratio:1/1;margin:0;background:none}
+.cv3-shl .cv3-lay .cv3-stage .cv3-zoom{width:100%;height:100%;max-width:none}
+.cv3-shl .cv3-lay .cv3-stage img{object-fit:cover}
+.cv3-shl .cv3-lay .cv3-pd .cv3-thumbs.cv3-thumbs{display:flex;gap:var(--cv3-s2);margin:var(--cv3-s2) 0 0;padding:0 var(--cv3-m);overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+.cv3-shl .cv3-lay .cv3-pd .cv3-thumbs button{flex:none;width:56px;height:56px}
+.cv3-shl .cv3-lay h2{margin:0;padding:0;font-weight:400;min-height:0}
+.cv3-shl .cv3-lay .cv3-h-al{font-size:26px;line-height:1.3}
+.cv3-shl .cv3-lay .cv3-sec-r h2{font-family:var(--cv3-sans);font-size:var(--cv3-sm);line-height:1.4;letter-spacing:0;color:var(--cv3-muted)}
+.cv3-shl .cv3-lay .cv3-facts{display:block}
+.cv3-shl .cv3-lay .cv3-fact.cv3-fact{display:grid;grid-template-columns:96px minmax(0,1fr);gap:var(--cv3-s3);min-height:0;padding:10px 0;border-top:1px solid var(--cv3-line)}
+.cv3-shl .cv3-lay .cv3-fact dd{margin:0}
+.cv3-shl .cv3-lay .cv3-dealb > .cv3-price{display:none}   /* 가격 = 아래 줄에 늘 서 있다 */
+
+@media (max-width:899px){
+  .cv3-shl.cv3-list{padding-bottom:var(--cv3-bar)}
+  .cv3-shl .cv3-tree{position:sticky;top:0;z-index:7;display:block;margin:0 calc(-1 * var(--cv3-m));background:var(--cv3-paper)}
+  .cv3-shl .cv3-tree ul,.cv3-shl .cv3-st{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+  .cv3-shl .cv3-tree ul::-webkit-scrollbar,.cv3-shl .cv3-st::-webkit-scrollbar{display:none}
+  .cv3-shl .cv3-tree ul{gap:0;padding:0 calc(var(--cv3-m) - 11px)}
+  .cv3-shl .cv3-tree a,.cv3-shl .cv3-tree button{padding:0 11px}
+  .cv3-shl .cv3-tree li{flex:none}
+  .cv3-shl .cv3-g2,.cv3-shl .cv3-g3{margin-top:-4px}
+  .cv3-shl .cv3-lh{position:sticky;top:var(--cv3-th,44px);flex-wrap:wrap;margin:0 calc(-1 * var(--cv3-m));padding:0 var(--cv3-m);border-top:1px solid var(--cv3-line)}
+  .cv3-shl .cv3-st{flex:1 1 0;min-width:0;gap:0;margin:0 0 0 -9px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+  .cv3-shl .cv3-st a{padding:0 9px;font-size:14px}
+  .cv3-shl .cv3-st::after{content:"";flex:none;width:12px}
+  .cv3-list.cv3-shl .cv3-sht{order:0;margin:0 calc(-1 * var(--cv3-m)) 0 0;padding:0 var(--cv3-m);font-size:14px}
+  .cv3-shl .cv3-ax-x button{min-width:44px;text-align:left}
+  .cv3-shl .cv3-wl{display:none}
+  .cv3-shl .cv3-fq{display:none}
+  .cv3-shl.cv3-find .cv3-st{flex-basis:60px}      /* 찾기 칸(한 줄 전부)과 같은 줄에 끼지 않게 */
+  .cv3-shl.cv3-find .cv3-fq{display:flex;order:-1;flex:0 0 100%;height:52px;margin:0}
+  .cv3-shl .cv3-chs{margin:0;border-top:1px solid var(--cv3-line);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .cv3-shl .cv3-xs{flex:none;flex-wrap:nowrap}
+  .cv3-shl .cv3-clear{position:sticky;right:0;margin-left:auto;padding-left:var(--cv3-s3);background:var(--cv3-paper)}
+  .cv3-shl .cv3-cards{padding-top:var(--cv3-s3)}
+  .cv3-shl .cv3-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;height:calc(var(--cv3-bar) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--cv3-paper);border-top:1px solid var(--cv3-line)}
+  .cv3-shl .cv3-bar a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:12px;line-height:1.3;color:var(--cv3-muted)}
+  .cv3-shl .cv3-bar a[aria-current]{color:var(--cv3-ink)}
+  .cv3-shl .cv3-bar a[aria-current]::after{content:"";position:absolute;top:-1px;left:0;right:0;height:1px;background:var(--cv3-ink)}
+  .cv3-shl .cv3-bar .has::before{content:"";position:absolute;top:9px;left:calc(50% + 11px);width:6px;height:6px;border-radius:50%;background:var(--cv3-ink)}
+  .cv3-over .cv3-shl .cv3-say{bottom:84px}
+  html.cv3-over{overflow:hidden}
+  body:has(.cv3-shl) footer.cv3-ft{padding-bottom:calc(58px + env(safe-area-inset-bottom) + 24px)}
+}
+@media (max-width:600px){
+  .cv3-shl.cv3-sheet-open .cv3-lh{z-index:40}
+  .cv3-shl .cv3-ax{display:block}
+  .cv3-shl.cv3-sheet-open .cv3-sheet{padding-bottom:0}
+  .cv3-shl .cv3-shc{display:block;height:44px;color:var(--cv3-muted)}
+  .cv3-list.cv3-shl .cv3-shx{position:sticky;bottom:0;display:block;width:100%;height:52px;margin:var(--cv3-s4) 0 0;padding:0;background:var(--cv3-ink);color:var(--cv3-paper);text-align:center}
+}
+@media (min-width:601px){.cv3-shl.cv3-sheet-open .cv3-shx{display:none}}      /* 위 줄의 단추가 이미 「닫기」 */
+@media (min-width:900px){
+  .cv3-shl.cv3-list{--cv3-bar:12px;display:grid;grid-template-columns:184px minmax(0,1fr);column-gap:var(--cv3-g);align-items:start}
+  .cv3-shl .cv3-bar,.cv3-shl .cv3-fq{display:none}
+  .cv3-shl .cv3-col{min-width:0}
+  .cv3-shl .cv3-tree{position:sticky;top:0;display:block;max-height:100vh;overflow-y:auto;padding:var(--cv3-s2) 0 var(--cv3-s4);scrollbar-width:thin}
+  .cv3-shl .cv3-tree a,.cv3-shl .cv3-tree button{height:40px}
+  .cv3-shl .cv3-tree .cv3-g2{padding:0 0 var(--cv3-s2) var(--cv3-s3)}
+  .cv3-shl .cv3-tree .cv3-g3{padding:0 0 var(--cv3-s1) var(--cv3-s3)}
+  .cv3-shl .cv3-tree .cv3-g2 a,.cv3-shl .cv3-tree .cv3-g2 button{height:34px;font-size:var(--cv3-ui)}
+  .cv3-shl .cv3-tree a:hover,.cv3-shl .cv3-tree button:hover,.cv3-shl .cv3-st a:hover{color:var(--cv3-ink)}
+  .cv3-shl .cv3-lh{position:sticky;top:0;min-height:56px}
+  .cv3-shl .cv3-st{gap:var(--cv3-s4)}
+  .cv3-list.cv3-shl .cv3-sht{order:0;margin:0 0 0 auto}
+  .cv3-shl .cv3-wl{margin-left:var(--cv3-s4)}
+  .cv3-shl.cv3-sheet-open .cv3-sheet{margin:0;border-bottom:0;column-gap:var(--cv3-s6)}
+  .cv3-shl .cv3-cards{grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:40px var(--cv3-s4);padding-top:var(--cv3-s4)}
+  .cv3-shl .cv3-lay{left:auto;width:500px;border-left:1px solid var(--cv3-line)}
+  .cv3-shl .cv3-lay-h,.cv3-shl .cv3-lay-b{padding-left:var(--cv3-s4);padding-right:var(--cv3-s4)}
+  .cv3-shl .cv3-lay .cv3-bx,.cv3-shl .cv3-lay .cv3-sec.cv3-sec,.cv3-shl .cv3-lay .cv3-pd .cv3-thumbs.cv3-thumbs{padding-left:var(--cv3-s4);padding-right:var(--cv3-s4)}
+  .cv3-shl .cv3-lay .cv3-stage.cv3-stage{margin:var(--cv3-s4) var(--cv3-s4) 0}
+  .cv3-shl .cv3-say{left:auto;right:24px;margin:0;width:400px}
+  .cv3-over .cv3-shl .cv3-say{right:524px}
+  .cv3-shl .cv3-add:hover{background:var(--cv3-ink);color:var(--cv3-paper)}
+}
+@media (min-width:900px) and (max-height:1000px){
+  .cv3-shl .cv3-tree a,.cv3-shl .cv3-tree button{height:36px}
+  .cv3-shl .cv3-tree .cv3-g2 a,.cv3-shl .cv3-tree .cv3-g2 button{height:30px}
+}
+@media (min-width:900px) and (max-height:760px){.cv3-shl .cv3-lay .cv3-vw.cv3-vw{max-width:calc(100vh - 292px)}}      /* 낮은 창 = 앨범 이름까지 첫 화면에 */
+@media print{.cv3-shl .cv3-tree,.cv3-shl .cv3-lh,.cv3-shl .cv3-bar,.cv3-shl .cv3-do{display:none !important}}
+
+/* 장르 쪽 경로 줄(앨범 ›) = 장르 줄의 「전체」와 같은 말 — 틀이 본문 앞에 붙이므로 여기서 가린다 */
+.crumb:has(+ .cv3-shl){display:none}
+/* 목록 끝에서 새 판이 위에 끼어들 때 브라우저가 화면을 꼬리말에 붙들지 않게(붙들면 끝없이 불러온다) */
+.cv3-shl .cv3-more,.cv3-shl .cv3-empty,body:has(.cv3-shl) footer.cv3-ft,body:has(.cv3-shl) footer.cv3-ft *{overflow-anchor:none}
+
+/* 찜한 판 화면의 한 줄 */
+.cv3-shl .cv3-wd{margin:0;padding:var(--cv3-s3) 0 var(--cv3-s2);max-width:640px;font-size:15px;line-height:1.6;color:var(--cv3-muted);word-break:keep-all}
+.cv3-shl .cv3-wd[hidden]{display:none}

@@ -4,8 +4,9 @@
    ② 「들어 보기」 줄의 영상 링크(data-yt)를 누르면 그 줄 아래에 재생기가 펼쳐진다 · 같은 링크를 다시 누르면(또는 Esc) 접힌다.
       누르기 전 = 바깥 요청 0(영상 틀 · 썸네일 없음). 주소 꼴 · 속성 = 지금 앨범 쪽 재생(album_detail.LISTEN_JS)과 같다.
       스크립트 꺼짐 · 새 창 열기 조합 키 = 링크 그대로 바깥으로. */
-(function () {
-  var vw = document.querySelector('.cv3-vw[data-photos]');
+var cv3Detail = [];   /* ★261229 겹쳐 보기(cv3-shoplist.js)가 불러온 앨범 쪽 조각에도 같은 동작을 건다 — cv3Detail.forEach(f => f(조각)) */
+cv3Detail.push(function (root) {
+  var vw = root.querySelector('.cv3-vw[data-photos]');
   if (!vw) return;
   var bs = [].slice.call(vw.querySelectorAll('.cv3-thumbs button'));
   var a = vw.querySelector('.cv3-zoom'), im = a && a.querySelector('img'), cnt = vw.querySelector('.cv3-scnt'), i = 0, alt0 = im ? im.alt : '';
@@ -26,10 +27,10 @@
     e.preventDefault();
     go(i + 1);
   });
-})();
-(function () {
+});
+cv3Detail.push(function (root) {
   var d = document, R = /^[A-Za-z0-9_-]{11}$/;
-  var q = d.querySelector('.cv3-lisq');
+  var q = root.querySelector('.cv3-lisq');
   if (!q || !q.parentNode) return;
   var ls = [].slice.call(q.querySelectorAll('a[data-yt]')).filter(function (a) { return R.test(a.getAttribute('data-yt')); });
   if (!ls.length) return;
@@ -70,4 +71,5 @@
       else if ((e.key === 'Escape' || e.key === 'Esc') && cur === a) { e.preventDefault(); shut(); }
     });
   });
-})();
+});
+cv3Detail.forEach(function (f) { f(document); });
