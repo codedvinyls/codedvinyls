@@ -134,3 +134,5 @@
 }
 
 @media print{.cv3-achips,.cv3-amore{display:none !important}}
+
+.cv3-vh{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}

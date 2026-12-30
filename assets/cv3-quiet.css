@@ -1,0 +1,14 @@
+/* CODEDVINYLS 「사진」 칸(2026-12-29) — 남의 사진 표기를 글 끝 한곳에. 펼쳐 둔다 · 크기와 색 = 참고문헌과 같다(모든 줄 같음). site_quiet.py 가 줄이 있는 쪽에만 건다. */
+.cv3-cr{grid-column:2 / 4;margin-top:var(--cv3-s6,48px);padding-top:var(--cv3-s3,16px);border-top:1px solid var(--cv3-line,#ddd8cd);font-size:var(--cv3-sm,13px);line-height:1.6;color:var(--cv3-muted,#6b655a)}
+body .cv3-cr.cv3-cr h2{margin:0;padding:0;border:0;font-size:var(--cv3-ui,15px);line-height:1.6;font-weight:400;letter-spacing:0;color:var(--cv3-ink,#1c1a17)}
+.cv3-cr ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--cv3-s2,8px) var(--cv3-s4,24px);margin:var(--cv3-s3,16px) 0 0;padding:0;list-style:none}
+.cv3-cr li{display:flex;align-items:center;gap:12px;margin:0;min-width:0;overflow-wrap:anywhere}
+body .cv3-cr.cv3-cr img{flex:0 0 48px;width:48px;height:48px;margin:0;object-fit:cover;border:0}
+.cv3-cr span{min-width:0}
+.cv3-cr a{color:inherit;border-bottom:1px solid var(--cv3-line,#ddd8cd)}
+.cv3-cr + details{margin-top:var(--cv3-s4,24px)}
+/* 옛 틀 긴 글(가이드) = 참고문헌과 같은 왼 선 · 같은 오른 여백 */
+.sw .cv3-cr{margin:var(--cv3-s6,48px) 0 0;padding-left:var(--cv3-c2,20px);padding-right:var(--cv3-m,20px)}
+body .cv3-cr.cv3-cr.cv3-cr :is(li,li span,li a){font-size:var(--cv3-sm,13px) !important;color:var(--cv3-muted,#6b655a) !important}
+.cv3-rel{display:flex;flex-wrap:wrap;gap:var(--cv3-s1,4px) var(--cv3-s3,16px)}
+@media (max-width:767px){.cv3-cr{grid-column:1}.cv3-cr ul{grid-template-columns:1fr}}

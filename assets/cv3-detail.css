@@ -174,3 +174,10 @@
 }
 
 @media print{.cv3-thumbs,.cv3-pgo,.cv3-pn,.cv3-yt{display:none !important}}
+
+/* 화면 걷어 내기(2026-12-29) — 화면에는 없고 읽어 주는 프로그램만 읽는 글자 · 설명 글이 아직 없는 판의 문 줄(레이블 · 장르 · 저널을 세 칸 한 줄로) */
+.cv3-vh{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}
+.cv3-rowd .cv3-sec-r{grid-column:1 / -1}
+.cv3-rowd .cv3-doors{display:grid;align-items:end;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--cv3-g);max-width:none;margin-top:0}
+.cv3-rowd .cv3-door{min-height:0;padding:0;border-top:0}
+@media (max-width:767px){.cv3-rowd .cv3-doors{grid-template-columns:minmax(0,1fr);row-gap:var(--cv3-s3)}}
