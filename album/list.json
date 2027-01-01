@@ -1285,7 +1285,7 @@
 {"b":[0,15],"c":0,"g":"jazz","l":"capitol-records","lc":"Capitol Records T-2096","n":1404,"on":1,"pl":"s","pr":15000,"t":1,"v":"US 1st Press · 1964","y":1964},
 {"b":[0,15],"c":0,"g":"jazz","l":"mainstream-records","lc":"Mainstream Records 56014","n":1405,"on":1,"pl":"s","pr":15000,"t":1,"v":"US 1st Press · 1965","y":1965},
 {"b":[0,15],"c":0,"g":"jazz","l":"bethlehem-records","lc":"Bethlehem Records BCP 35","n":1406,"on":1,"pl":"s","pr":29000,"t":1,"v":"US 1st Press · 1957","y":1957},
-{"b":[0,15],"c":0,"g":"jazz","l":"columbia","lc":"Columbia C2 36426","n":1407,"on":1,"pl":"s","pr":19000,"t":1,"v":"US 1st Press · 1980","y":1980},
+{"b":[0,15],"c":0,"g":"jazz","l":"columbia","lc":"Columbia C2 36426","n":1407,"on":0,"s":1,"t":1,"v":"US 1st Press · 1980","y":1980},
 {"b":[0,15],"c":0,"g":"jazz","l":"rca-victor","lc":"RCA Victor LSP 2265","n":1408,"on":0,"s":1,"t":1,"v":"US 1st Press · 1961","y":1961},
 {"b":[0,15],"c":0,"g":"jazz","l":"verve-records","lc":"Verve Records MG V-4026","n":1409,"on":0,"s":1,"t":1,"v":"US 1st Press · 1959","y":1959},
 {"b":[0,3],"c":0,"g":"jazz","l":"verve-records","lc":"Verve Records V6-8565","n":1410,"on":0,"s":1,"t":1,"v":"US 1st Press · 1963","y":1963},
