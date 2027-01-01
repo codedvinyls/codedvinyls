@@ -563,7 +563,7 @@
 {"b":[0,4],"c":0,"g":"jazz","l":"muse-records","lc":"Muse Records MR 5014","n":2111,"on":0,"s":1,"t":1,"v":"US Reissue · 1973","y":1973},
 {"b":[0,4],"c":0,"g":"jazz","l":"blue-note","lc":"Blue Note BST-84169","n":2112,"on":1,"pl":"s","pr":159000,"t":1,"v":"US Reissue · 1973","y":1973},
 {"b":[0,4],"c":0,"g":"jazz","l":"blue-note","lc":"Blue Note BST-84083","n":2113,"on":1,"pl":"s","pr":159000,"t":1,"v":"US Reissue · 1973","y":1973},
-{"b":[0,4],"c":0,"g":"jazz","l":"impulse","lc":"Impulse! A-45","n":2114,"on":1,"pl":"s","pr":179000,"t":1,"v":"US 1st Press · 1964","y":1964},
+{"b":[0,4],"c":0,"g":"jazz","l":"impulse","lc":"Impulse! A-45","n":2114,"on":0,"s":1,"t":1,"v":"US 1st Press · 1964","y":1964},
 {"b":[0,2],"c":0,"g":"jazz","l":"verve-records","lc":"Verve Records MGV-8002","n":2115,"on":1,"pl":"s","pr":25000,"t":1,"v":"US 1st Press · 1957","y":1957},
 {"b":[0,4],"c":0,"g":"jazz","l":"riverside-records","lc":"Riverside Records RS 9438","n":2116,"on":0,"s":1,"t":1,"v":"US Reissue · 1966","y":1966},
 {"b":[0,5],"c":0,"l":"philips","lc":"Philips PHS 600-298","n":2117,"on":1,"pl":"s","pr":129000,"t":1,"v":"US 1st Press · 1969","y":1969},
