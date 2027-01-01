@@ -518,7 +518,7 @@
 {"b":[0,3],"c":0,"g":"jazz","l":"contemporary-records","lc":"Contemporary Records C3533","n":2144,"on":0,"t":1,"v":"US 1st Press · 1957","y":1957},
 {"b":[0,15],"c":0,"g":"jazz","l":"stash-records-inc","lc":"Stash Records Inc. ST225","n":2145,"on":1,"pl":"s","pr":13000,"t":1,"v":"US 1st Press · 1983","y":1983},
 {"b":[0,15],"c":0,"g":"jazz","l":"solid-state-records","lc":"Solid State Records SS-18041","n":2146,"on":1,"pl":"s","pr":17000,"t":1,"v":"US 1st Press · 1968","y":1968},
-{"b":[0,15],"c":0,"g":"jazz","l":"warner-bros-seven-arts-records","lc":"Warner Bros. - Seven Arts Records WS 1837","n":2147,"on":1,"pl":"s","pr":19000,"t":1,"v":"US 1st Press · 1970","y":1970},
+{"b":[0,15],"c":0,"g":"jazz","l":"warner-bros-seven-arts-records","lc":"Warner Bros. - Seven Arts Records WS 1837","n":2147,"on":0,"s":1,"t":1,"v":"US 1st Press · 1970","y":1970},
 {"b":[0,12,15],"c":0,"g":"jazz","l":"capitol-records","lc":"Capitol Records SM-1290","n":2148,"on":1,"pl":"s","pr":13000,"t":1,"v":"US Reissue"},
 {"b":[0,2],"c":0,"g":"jazz","l":"trip","lc":"TRIP TLP-5540","n":2149,"on":1,"pl":"s","pr":15000,"t":1,"v":"US Reissue · 1974","y":1974},
 {"b":[0,1],"c":0,"g":"jazz","l":"pablo-records","lc":"Pablo Records D2310859","n":2150,"on":0,"t":1,"v":"US 1st Press · 1980","y":1980},
