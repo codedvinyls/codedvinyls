@@ -159,6 +159,10 @@ footer{background:var(--ink);color:var(--paper)}
 .rec-deal-amt{font-family:var(--sans);font-size:15px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
 .rec-deal-note{margin:0;padding:14px clamp(24px,4vw,56px);border-bottom:1px solid var(--line);font-size:13px;line-height:1.6;color:var(--muted-strong,#46413a);word-break:keep-all}
 @media(max-width:1080px){.rec-deal-amt{font-size:14px}}
+
+.gal-cap .gal-price.cv-sold,.dp-list .gal-price.cv-sold,.rec-deal .cv-sold{font-family:var(--cvf-sans,"Pretendard Variable","Pretendard",sans-serif);font-size:13px;font-weight:400;letter-spacing:0;color:var(--cvf-muted,#6b655a)}
+.rec-deal.cv-sold-row{display:flex;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:12px;line-height:1.3}
+@media(max-width:860px){.gal-cap .gal-price.cv-sold,.dp-list .gal-price.cv-sold,.rec-deal .cv-sold{font-size:12px}}
 </style>
 <link rel="stylesheet" href="/assets/cv-body.css?v=91537a25a6aa">
 <link rel="stylesheet" href="/assets/cv3-skin.css?v=97bfc58078f5">
@@ -228,7 +232,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Stereo</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="12000">₩12,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -264,7 +268,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Stereo, Misprint, Pitman Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="49000">₩49,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -282,7 +286,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Stereo, Pinckneyville Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="29000">₩29,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       </div>
@@ -328,7 +332,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Stereo, Bestway Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="29000">₩29,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -346,7 +350,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">2 x Vinyl, Original First Press, Jacksonville Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="23000">₩23,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -364,7 +368,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Stereo, Compilation, Richmond Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="15000">₩15,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -382,7 +386,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">2 x Vinyl, Original First Press, Stereo, Gatefold</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="33000">₩33,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -400,7 +404,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">2 x Vinyl, Original First Press, Stereo, Gatefold, Sonic Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="19000">₩19,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -418,7 +422,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Superior Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="49000">₩49,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       </div>
@@ -464,7 +468,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Stereo</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="149000">₩149,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -500,7 +504,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="23000">₩23,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -518,7 +522,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">2 x Vinyl, Stereo, Compilation, Gatefold</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="19000">₩19,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       </div>
@@ -546,7 +550,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Stereo, Indianapolis Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="13000">₩13,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -592,7 +596,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">2 x Vinyl, Compilation, Gatefold, Embossed</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="49000">₩49,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -610,7 +614,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Stereo</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="12000">₩12,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -628,7 +632,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">US First Press, Stereo, Specialty Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="15000">₩15,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -646,7 +650,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Repress, Stereo, Pitman Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="49000">₩49,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
@@ -682,7 +686,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Stereo, Indianapolis Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="39000">₩39,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       </div>
@@ -710,7 +714,7 @@ footer{background:var(--ink);color:var(--paper)}
           <div><span>발매 국가</span><b>US</b></div>
           </div>
           <div class="rec-press">Original First Press, Carrollton Pressing</div>
-          <div class="rec-deal"><span class="rec-deal-amt" data-krw="59000">₩59,000</span></div>
+          <div class="rec-deal cv-sold-row"><span class="cv-sold" data-sold="">판매 완료</span></div>
         </div>
       </article>
       <article class="rec">
