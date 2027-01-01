@@ -422,7 +422,7 @@
 {"b":[35,36],"c":0,"g":"classical","l":"cbs-masterworks-digital","lc":"CBS Masterworks Digital IM 37779","n":2283,"on":1,"pl":"s","pr":59000,"t":1,"v":"US 1st Press · 1982","y":1982},
 {"b":[35,36],"c":2,"g":"classical","l":"archiv-produktion","lc":"Archiv Produktion 198 187","n":2284,"on":0,"s":1,"t":1,"v":"Germany Reissue"},
 {"b":[35,37],"c":0,"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2368","n":2285,"on":1,"pl":"s","pr":49000,"t":1,"v":"US 1st Press · 1960","y":1960},
-{"b":[35,37],"c":0,"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2370","n":2286,"on":1,"pl":"s","pr":59000,"t":1,"v":"US 1st Press · 1960","y":1960},
+{"b":[35,37],"c":0,"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LSC-2370","n":2286,"on":0,"s":1,"t":1,"v":"US 1st Press · 1960","y":1960},
 {"b":[35,37],"c":0,"g":"classical","l":"london-records","lc":"London Records CS 6041","n":2287,"on":1,"pl":"s","pr":35000,"t":1,"v":"US Reissue · 1963","y":1963},
 {"b":[35],"c":2,"g":"classical","l":"decca","lc":"Decca SXDL 7554","n":2288,"on":0,"s":1,"t":1,"v":"Germany 1st Press · 1982","y":1982},
 {"b":[35,37],"c":2,"g":"classical","l":"deutsche-grammophon","lc":"Deutsche Grammophon 2530 476","n":2289,"on":0,"s":1,"t":1,"v":"Germany 1st Press · 1974","y":1974},
