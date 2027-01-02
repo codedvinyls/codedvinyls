@@ -51,7 +51,7 @@
 {"b":[0,4],"c":0,"g":"jazz","l":"impulse","lc":"Impulse! AS-20","n":2625,"on":1,"pl":"s","pr":35000,"t":1,"v":"US Reissue · 1972","y":1972},
 {"b":[0,4],"c":0,"g":"jazz","l":"rca-victor","lc":"RCA Victor LPM-1327","n":2626,"on":1,"pl":"s","pr":19000,"t":1,"v":"US 1st Press · 1956","y":1956},
 {"b":[0,4],"c":0,"g":"jazz","l":"milestone","lc":"Milestone MSP-47008","n":2627,"on":1,"pl":"s","pr":39000,"t":1,"v":"US Reissue · 1973","y":1973},
-{"b":[0,4],"c":0,"g":"jazz","l":"prestige","lc":"Prestige 7109","n":2628,"on":1,"pl":"s","pr":19000,"t":1,"v":"US Reissue · 1964","y":1964},
+{"b":[0,4],"c":0,"g":"jazz","l":"prestige","lc":"Prestige 7109","n":2628,"on":0,"s":1,"t":1,"v":"US Reissue · 1964","y":1964},
 {"b":[0,9],"c":0,"g":"jazz","l":"atlantic","lc":"Atlantic SD 1572","n":2629,"on":1,"pl":"s","pr":69000,"t":1,"v":"US 1st Press · 1970","y":1970},
 {"b":[0,9],"c":0,"g":"jazz","l":"ecm-records","lc":"ECM Records ECM-3-1035","n":2630,"on":1,"pl":"s","pr":39000,"t":1,"v":"US Repress · 1979","y":1979},
 {"b":[0,5],"c":0,"g":"jazz","l":"riverside-records","lc":"Riverside Records RS 9466","n":2631,"on":1,"pl":"s","pr":49000,"t":1,"v":"US 1st Press · 1963","y":1963},
