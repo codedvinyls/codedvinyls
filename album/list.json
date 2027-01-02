@@ -1055,7 +1055,7 @@
 {"b":[17],"c":11,"g":"rock","l":"elec-records","lc":"Elec Records ELEC-9","n":1611,"on":1,"pl":"s","pr":39000,"t":1,"v":"Japan 1st Press · 1975","y":1975},
 {"b":[45],"c":8,"l":"ensign","lc":"Ensign CHEN 26","n":1612,"on":0,"s":1,"t":1,"v":"Europe 1st Press · 1992","y":1992},
 {"b":[17],"c":5,"g":"rock","l":"philips","lc":"Philips 6323 073","n":1613,"on":1,"pl":"s","pr":59000,"t":1,"v":"Italy 1st Press · 1979","y":1979},
-{"b":[17,24],"c":0,"g":"rock","l":"capitol-records","lc":"Capitol Records ST-11337","n":1614,"on":1,"pl":"s","pr":59000,"t":1,"v":"US 1st Press · 1974","y":1974},
+{"b":[17,24],"c":0,"g":"rock","l":"capitol-records","lc":"Capitol Records ST-11337","n":1614,"on":0,"s":1,"t":1,"v":"US 1st Press · 1974","y":1974},
 {"b":[17,30],"c":0,"l":"discreet","lc":"Discreet DS 2216","n":1615,"on":1,"pl":"s","pr":79000,"t":1,"v":"US 1st Press · 1975","y":1975},
 {"b":[47],"c":2,"l":"brain","lc":"Brain 0080.023","n":1616,"on":0,"s":1,"t":1,"v":"Germany 1st Press · 1978","y":1978},
 {"b":[17,24],"c":0,"g":"rock","l":"atlantic","lc":"Atlantic SD 7298","n":1617,"on":1,"pl":"s","pr":79000,"t":1,"v":"US 1st Press · 1974","y":1974},
