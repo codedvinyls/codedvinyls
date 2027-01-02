@@ -468,7 +468,7 @@
 {"b":[49],"c":0,"l":"columbia","lc":"Columbia FC 40400","n":2261,"on":1,"pl":"s","pr":13000,"t":1,"v":"US 1st Press · 1987","y":1987},
 {"b":[0,3],"c":0,"g":"jazz","l":"atlantic","lc":"Atlantic 1238","n":2197,"on":1,"pl":"s","pr":59000,"t":1,"v":"US 1st Press · 1956","y":1956},
 {"b":[0],"c":0,"g":"jazz","l":"colgems","lc":"Colgems COMO-5005","n":2198,"on":1,"pl":"s","pr":35000,"t":1,"v":"US 1st Press · 1967","y":1967},
-{"b":[0,3],"c":0,"g":"jazz","l":"columbia","lc":"Columbia G 30622","n":2199,"on":1,"pl":"s","pr":19000,"t":1,"v":"US 1st Press · 1971","y":1971},
+{"b":[0,3],"c":0,"g":"jazz","l":"columbia","lc":"Columbia G 30622","n":2199,"on":0,"s":1,"t":1,"v":"US 1st Press · 1971","y":1971},
 {"b":[0,7],"c":0,"g":"jazz","l":"milestone","lc":"Milestone M-55005","n":2200,"on":0,"s":1,"t":1,"v":"US 1st Press · 1978","y":1978},
 {"b":[0,4],"c":0,"g":"jazz","l":"milestone","lc":"Milestone M-47025","n":2201,"on":1,"pl":"s","pr":23000,"t":1,"v":"US Reissue · 1975","y":1975},
 {"b":[0,4],"c":0,"g":"jazz","l":"prestige","lc":"Prestige P-24050","n":2202,"on":1,"pl":"s","pr":39000,"t":1,"v":"US Reissue · 1975","y":1975},
