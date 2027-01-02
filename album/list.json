@@ -271,7 +271,7 @@
 {"b":[35,37],"c":3,"g":"classical","l":"disques-du-solstice","lc":"Disques Du Solstice SOL 17","n":2422,"on":1,"pl":"s","pr":23000,"t":1,"v":"France 1st Press · 1980","y":1980},
 {"b":[35,38],"c":3,"g":"classical","l":"wergo","lc":"WERGO 34 WER 60062","n":2423,"on":1,"pl":"s","pr":35000,"t":1,"v":"France 1st Press · 1972","y":1972},
 {"b":[39,41,42],"c":0,"g":"soul","l":"arista-grp","lc":"Arista GRP GRP 5008","n":2389,"on":1,"pl":"s","pr":25000,"t":1,"v":"US 1st Press · 1980","y":1980},
-{"b":[39,41],"c":0,"g":"soul","l":"motown","lc":"Motown M8-936M1","n":2390,"on":1,"pl":"s","pr":15000,"t":1,"y":1980},
+{"b":[39,41],"c":0,"g":"soul","l":"motown","lc":"Motown M8-936M1","n":2390,"on":0,"s":1,"t":1,"y":1980},
 {"b":[39,41],"c":0,"g":"soul","l":"azzurra-music","lc":"Azzurra Music AZ 5806","n":2391,"on":1,"pl":"s","pr":8000,"t":1,"v":"US Reissue · 1983","y":1983},
 {"b":[39,41],"c":0,"g":"soul","l":"buddah-records","lc":"Buddah Records BDS 5627","n":2392,"on":1,"pl":"s","pr":15000,"t":1,"v":"US 1st Press · 1975","y":1975},
 {"b":[39,41],"c":0,"g":"soul","l":"dunhill","lc":"Dunhill DSX-50144","n":2393,"on":1,"pl":"s","pr":12000,"t":1,"v":"US 1st Press · 1973","y":1973},
