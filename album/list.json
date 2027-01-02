@@ -2396,7 +2396,7 @@
 {"b":[35,38],"c":13,"g":"classical","l":"supraphon","lc":"Supraphon SUA 10200","n":398,"on":0,"s":1,"t":1,"v":"Czechoslovakia Reissue · 1962","y":1962},
 {"b":[35],"c":0,"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks WZ-2","n":399,"on":0,"s":1,"t":1,"v":"US 1st Press · 1958","y":1958},
 {"b":[35],"c":0,"g":"classical","l":"columbia-masterworks","lc":"CBS Masterworks IM 37251","n":400,"on":0,"s":1,"t":1,"v":"US 1st Press · 1982","y":1982},
-{"b":[0,15],"c":0,"g":"jazz","l":"capitol-records","lc":"Capitol Records T 941","n":330,"on":1,"pl":"o","pr":12000,"t":1,"v":"US 1st Press · 1957","y":1957},
+{"b":[0,15],"c":0,"g":"jazz","l":"capitol-records","lc":"Capitol Records T 941","n":330,"on":1,"pl":"o","pr":12000,"t":1,"v":"US 1st Press · 1958","y":1958},
 {"b":[0,15],"c":0,"g":"jazz","l":"mercury","lc":"Mercury MG 20165","n":331,"on":1,"p":1,"pl":"o","pr":15000,"t":1,"v":"US 1st Press · 1956","y":1956},
 {"b":[0,15],"c":0,"g":"jazz","l":"decca","lc":"Decca DL 8214","n":332,"on":1,"pl":"o","pr":10000,"t":1,"v":"US 1st Press · 1956","y":1956},
 {"b":[0,1,3],"c":0,"g":"jazz","l":"cadet","lc":"Cadet LPS 4058","n":333,"on":1,"pl":"o","pr":10000,"t":1,"v":"US Reissue · 1967","y":1967},
