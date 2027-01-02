@@ -527,7 +527,7 @@
 {"b":[46],"c":0,"l":"blue-horizon","lc":"Blue Horizon BH 4805","n":2168,"on":1,"pl":"s","pr":139000,"t":1,"v":"US 1st Press · 1970","y":1970},
 {"b":[46],"c":0,"l":"rso","lc":"RSO SO 4803","n":2169,"on":1,"pl":"s","pr":109000,"t":1,"v":"US 1st Press · 1974","y":1974},
 {"b":[46],"c":0,"l":"blue-sky","lc":"Blue Sky JZ 34928","n":2170,"on":1,"pl":"s","pr":49000,"t":1,"v":"US 1st Press · 1978","y":1978},
-{"b":[17,21],"c":0,"g":"rock","l":"epic","lc":"Epic KE 30973","n":2171,"on":1,"pl":"s","pr":39000,"t":1,"v":"US 1st Press · 1971","y":1971},
+{"b":[17,21],"c":0,"g":"rock","l":"epic","lc":"Epic KE 30973","n":2171,"on":0,"s":1,"t":1,"v":"US 1st Press · 1971","y":1971},
 {"b":[17,21],"c":0,"g":"rock","l":"elektra","lc":"Elektra 7E-2005","n":2172,"on":1,"pl":"s","pr":19000,"t":1,"v":"US Reissue"},
 {"b":[46],"c":0,"l":"tomato","lc":"Tomato TOM-6002","n":2173,"on":1,"pl":"s","pr":23000,"t":1,"v":"US 1st Press · 1977","y":1977},
 {"b":[17,21],"c":0,"g":"rock","l":"atco-records","lc":"ATCO Records SD 33-300","n":2174,"on":0,"s":1,"t":1,"v":"US 1st Press · 1969","y":1969},
