@@ -413,7 +413,7 @@
 {"b":[35],"c":0,"g":"classical","l":"westminster","lc":"Westminster WP 6062","n":2274,"on":1,"pl":"s","pr":25000,"t":1,"v":"US 1st Press"},
 {"b":[35],"c":0,"g":"classical","l":"rca-victor-red-seal","lc":"RCA Victor Red Seal LM-1060","n":2275,"on":1,"pl":"s","pr":5000,"t":1,"v":"US Reissue"},
 {"b":[35,37],"c":0,"g":"classical","l":"westminster","lc":"Westminster XWN 18335","n":2276,"on":1,"pl":"s","pr":29000,"t":1,"v":"US 1st Press · 1957","y":1957},
-{"b":[35,36],"c":0,"g":"classical","l":"telarc","lc":"Telarc DG-10070","n":2277,"on":1,"pl":"s","pr":19000,"t":1,"v":"US 1st Press · 1981","y":1981},
+{"b":[35,36],"c":0,"g":"classical","l":"telarc","lc":"Telarc DG-10070","n":2277,"on":0,"s":1,"t":1,"v":"US 1st Press · 1981","y":1981},
 {"b":[35],"c":1,"g":"classical","l":"london-records","lc":"London Records OL 50090","n":2278,"on":1,"pl":"s","pr":12000,"t":1,"v":"UK 1st Press"},
 {"b":[35],"c":1,"g":"classical","l":"his-master-s-voice","lc":"His Master's Voice ASD 3652","n":2279,"on":1,"pl":"s","pr":25000,"t":1,"v":"UK 1st Press · 1979","y":1979},
 {"b":[35],"c":0,"g":"classical","l":"columbia-masterworks","lc":"Columbia Masterworks ML 5211","n":2280,"on":0,"s":1,"t":1,"v":"US 1st Press · 1957","y":1957},
